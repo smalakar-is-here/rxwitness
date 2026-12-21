@@ -1,0 +1,9 @@
+{
+ "heard_per_s_mean": 56.68831615120275,
+ "heard_per_s_p95": 98.0,
+ "heard_per_s_max": 115,
+ "bloom_bytes_fp1pct_mean": 67.92010245299248,
+ "hash32_bytes_mean": 226.753264604811,
+ "bloom_bytes_fp1pct_p95": 117.41696512275112,
+ "hash32_bytes_p95": 392.0
+}
