@@ -68,3 +68,79 @@ ax.set_xlabel("AUROC (per seed)"); ax.set_ylabel("TPR at 1% val. FPR (per seed)"
 ax.set_title("(b) five seeds", fontsize=7, loc="left"); ax.legend(frameon=False, fontsize=5.2, loc="center right", bbox_to_anchor=(1.02, 0.5), handletextpad=0.2)
 fig.tight_layout(w_pad=0.6); fig.savefig(f"{OUT}/fig_dense_seeds.pdf"); fig.savefig(f"{OUT}/fig_dense_seeds.png", dpi=200); plt.close(fig)
 print("figures done")
+
+# ---------------- figures previously drawn on the VM by analyze.py (redrawn here in the same style, TrueType fonts) ----------------
+import json
+MS = [("rxw", "RxWitness", BLUE, "o", 1.4), ("fused", "RxW+GBDT", "#6a3d9a", "D", 1.0), ("vote", "Neighbor vote", "#e6a817", "v", 0.9),
+      ("gbdt_rcv", "GBDT+rcv-dist", TEAL, "s", 0.9), ("lgbm", "LightGBM", RED, "^", 0.9), ("lstm", "LSTM", "#8c564b", "<", 0.9),
+      ("pampos", "PAMPOS-style", GREY, ">", 0.9)]
+A = pd.read_csv(f"{R}/summary_all.csv")
+# offset sweep, highway_2
+S = A[(A.scen == "ng_highway_2") & (A.family == "offset") & A.subset.str.startswith("offset=")].copy()
+S["d"] = S.subset.str.split("=").str[1].astype(float)
+fig, ax = plt.subplots(figsize=(3.5, 2.2))
+for m, mn, c, mk, lw in MS:
+    s = S[S.method == m].sort_values("d")
+    if not len(s): continue
+    if m == "rxw":
+        ax.fill_between(s.d, s.tpr_lo, s.tpr_hi, color=c, alpha=0.15, lw=0)
+    ax.plot(s.d, s.tpr, color=c, marker=mk, ms=2.8, lw=lw, label=mn)
+ax.axhline(0.01, color=GREY, lw=0.6, ls=":")
+ax.set_xscale("log"); ax.set_xticks([5, 10, 20, 50, 100, 200, 300]); ax.set_xticklabels(["5", "10", "20", "50", "100", "200", "300"])
+ax.set_xlabel("offset $\\delta$ (m)"); ax.set_ylabel("TPR at 1% val. FPR"); ax.set_ylim(-0.02, 1.0)
+ax.legend(frameon=False, ncol=2, fontsize=5.6, loc="upper left", handlelength=1.6, columnspacing=0.8)
+fig.tight_layout(); fig.savefig(f"{OUT}/fig_offset_sweep_ng_highway_2.pdf"); plt.close(fig)
+
+# ROC, official constant offset, highway_2
+RJ = json.load(open(f"{R}/raw/ng_highway_2_ds/ng_highway_2_roc.json"))
+fig, ax = plt.subplots(figsize=(3.5, 2.4))
+for m, mn, c, mk, lw in MS + [("catch", "CaTCH-style", "#17becf", "x", 0.9), ("art", "ART", "#bcbd22", "+", 0.9)]:
+    k = f"dataset:constantPositionOffset|{m}"
+    if k not in RJ: continue
+    fp, tp = RJ[k]; ax.plot(np.maximum(fp, 1e-4), tp, color=c, lw=lw, label=mn)
+ax.plot([1e-4, 1], [1e-4, 1], color=GREY, lw=0.5, ls="--")
+ax.axvline(0.01, color=GREY, lw=0.6, ls=":"); ax.set_xscale("log"); ax.set_xlim(1e-4, 1); ax.set_ylim(0, 1.0)
+ax.set_xlabel("FPR (test, log scale)"); ax.set_ylabel("TPR"); ax.legend(frameon=False, fontsize=5.6, ncol=1, loc="upper left")
+fig.tight_layout(); fig.savefig(f"{OUT}/fig_roc_ng_highway_2_dataset_constantPositionOffset.pdf"); plt.close(fig)
+
+# bound vs empirical, highway_2, simulator channel
+Bd = pd.read_csv(f"{R}/bound_vs_empirical.csv"); Bd = Bd[(Bd.src == "ng_highway_2") & (Bd.sigma == -1) & (Bd.delta > 0)]
+fig, ax = plt.subplots(figsize=(3.5, 2.2)); cols = plt.cm.viridis(np.linspace(0, 0.85, 4))
+for f_, c in zip(range(4), cols):
+    s = Bd[Bd.f == f_].sort_values("delta")
+    ax.plot(s.delta, s.pred, color=c, ls="--", lw=1)
+    ax.errorbar(s.delta, s.obs, yerr=[s.obs - s.obs_lo, s.obs_hi - s.obs], color=c, marker="o", ms=2.5, lw=0, elinewidth=0.7, label=f"$f={f_}$")
+    ax.plot(s.delta, s.disk1d, color=c, ls=":", lw=0.7)
+ax.set_xscale("log"); ax.set_xlabel("offset $\\delta$ (m)"); ax.set_ylabel("P[evade] under $C_f$"); ax.set_ylim(-0.02, 1.02)
+ax.plot([], [], color="k", ls="--", lw=1, label="T2 prediction"); ax.plot([], [], color="k", ls=":", lw=0.7, label="1-D disk bound"); ax.plot([], [], color="k", marker="o", ms=2.5, lw=0, label="observed (95% CI)")
+ax.legend(frameon=False, fontsize=5.6, ncol=2, loc="lower left")
+fig.tight_layout(); fig.savefig(f"{OUT}/fig_bound_ng_highway_2_s-1.pdf"); plt.close(fig)
+
+# colluders, highway_2
+Cd = pd.read_csv(f"{R}/colluders.csv"); Cd = Cd[Cd.src == "ng_highway_2"]
+fig, axs = plt.subplots(1, 2, figsize=(3.5, 1.8))
+for d, c in ((50, BLUE), (100, RED)):
+    s = Cd[(Cd["mode"] == "evasion") & (Cd.delta == d)].sort_values("f_trim")
+    axs[0].plot(s.f_trim, s.count_rule, color=c, marker="s", ms=2.8, lw=1, label=f"count rule, $\\delta$={d} m")
+    axs[0].plot(s.f_trim, s.rate, color=c, marker="o", ms=2.8, lw=0.8, ls="--", label=f"trimmed, $\\delta$={d} m")
+axs[0].set_xlabel("tolerance $f$"); axs[0].set_ylabel("evasion rate"); axs[0].set_ylim(-0.02, 1.05); axs[0].set_title("(a) evasion", fontsize=7, loc="left")
+axs[0].legend(frameon=False, fontsize=5, loc="lower right")
+for f_, c in zip(range(4), cols):
+    s = Cd[(Cd["mode"] == "framing") & (Cd.f_trim == f_)].sort_values("colluders")
+    axs[1].plot(s.colluders, s.count_rule, color=c, marker="o", ms=2.8, lw=1, label=f"$f={f_}$")
+axs[1].set_xlabel("framing colluders $c$"); axs[1].set_ylabel("honest sender flagged"); axs[1].set_ylim(-0.02, 1.05)
+axs[1].set_title("(b) framing, count rule", fontsize=7, loc="left"); axs[1].legend(frameon=False, fontsize=5, loc="center right")
+fig.tight_layout(w_pad=0.5); fig.savefig(f"{OUT}/fig_colluder_ng_highway_2.pdf"); plt.close(fig)
+
+# overhead
+O = pd.read_csv(f"{R}/overhead.csv").set_index("src")
+rows = [("highway, 2 AM", O.loc["ng_highway_2_ds"]), ("urban, 2 AM", O.loc["ub2_stress_v2"])]
+for sc, lab in (("highway_7", "highway, 7 AM"), ("urban_7", "urban, 7 AM")):
+    rows.append((lab, pd.Series(json.load(open(glob.glob(f"{R}/a8/runs/ng_{sc}_cpo/results/*overhead.json")[0])))))
+fig, ax = plt.subplots(figsize=(3.5, 1.9)); x = np.arange(len(rows))
+for i, (c, lab, cl) in enumerate((("bloom_bytes_fp1pct_mean", "Bloom 1%, mean", LBLUE), ("bloom_bytes_fp1pct_p95", "Bloom 1%, p95", BLUE), ("hash32_bytes_p95", "32-bit hashes, p95", RED))):
+    ax.bar(x + (i - 1) * 0.26, [r[c] for _, r in rows], 0.26, color=cl, label=lab)
+ax.set_yscale("log"); ax.set_xticks(x); ax.set_xticklabels([l for l, _ in rows]); ax.set_ylabel("bytes per 1-s beacon")
+ax.legend(frameon=False, fontsize=5.6, loc="upper left")
+fig.tight_layout(); fig.savefig(f"{OUT}/fig_overhead.pdf"); plt.close(fig)
+print("vm figures redrawn")

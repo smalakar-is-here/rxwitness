@@ -6,14 +6,14 @@ This repository holds the code, the pre-registration and the result tables for R
 
 | Path | What it is |
 |---|---|
-| `PREREG.md` | The pre-registration (frozen 2026-12-20), with dated amendments A1–A9 and the recorded outcomes |
+| `PREREG.md` | The pre-registration (frozen 2026-12-20), with dated amendments A1–A10 and the recorded outcomes |
 | `src/rxw_core.py` | Data loading, witness indexing, isotonic reception curve p(d), the RxWitness likelihood and count-rule scores, and the features |
 | `src/rxw_exp.py` | Baselines, split and tuning protocol, thresholding at 1% validation FPR, bootstrap CIs, DeLong tests |
 | `src/run_ng_data.py`, `src/run_ext_data.py` | Drivers for VeReMi NextGen and VeReMi Extension |
-| `src/adaptive.py`, `stress.py`, `stress_corr.py`, `recal.py`, `recal_robust.py`, `replay_diag.py`, `ext_defs.py`, `recal_ext.py` | Add-on drivers, one per experiment (see the table below) |
+| `src/adaptive.py`, `stress.py`, `stress_corr.py`, `recal.py`, `recal_robust.py`, `replay_diag.py`, `ext_defs.py`, `recal_ext.py`, `recal_a10.py` | Add-on drivers, one per experiment (see the table below) |
 | `src/analyze.py`, `src/analyze_a9.py`, `src/fig_pub.py` | Aggregation into summary tables, and figures |
 | `src/fetch.py` | Downloads the dataset archives from Zenodo and checks each against Zenodo's MD5 |
-| `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A9 summaries) |
+| `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A10 summaries) |
 | `results/runs/<run>/` | Per-seed raw outputs of every run (`*_main.csv`, `*_a3_main.csv`, colluder/loss CSVs, `*_data.json`, `*_overhead.json`) |
 | `SHA256SUMS` | Checksums of every file in this repository |
 
@@ -46,6 +46,7 @@ python src/fetch.py data        # several GB
 | Replay-leak ablation (A6) | `run_ng_data.py replay_diag.py` | `RXW_ATTACKS=`, `RXW_A6_VARIANTS` |
 | VeReMi Extension | `run_ext_data.py` | `RXW_EXT_ATT`, `RXW_FAMS` |
 | Extension under A3 (A7) | `ext_defs.py recal_ext.py` | `RXW_EXT_ATT`, `RXW_WMAX` |
+| Stratified threshold, cross-attack receiver learner, CaTCH without ART (A10) | `run_ng_data.py recal_a10.py` | `RXW_ATTACKS=` (empty), `RXW_SCEN`, `RXW_A10_CFGDIR` (folder of `<SCEN>_<cpo\|rpo>.csv`: the seed-0 `*_main.csv` of the same scenario and attack, used for frozen configs) |
 
 Example:
 
