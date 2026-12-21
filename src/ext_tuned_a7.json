@@ -1,0 +1,98 @@
+{
+"dataset:ConstPosOffset_1416": {
+"rxw": {
+"clip": 0.0001,
+"norm": "none",
+"glrt": true,
+"K": 10,
+"trim": 0
+},
+"lgbm": {
+"n": 100,
+"lr": 0.03,
+"leaves": 63,
+"mcs": 10,
+"col": 0.5
+}
+},
+"dataset:ConstPos_1416": {
+"rxw": {
+"clip": 0.0001,
+"norm": "sqrt",
+"glrt": false,
+"K": 10,
+"trim": 0
+},
+"lgbm": {
+"n": 200,
+"lr": 0.1,
+"leaves": 31,
+"mcs": 50,
+"col": 0.8
+}
+},
+"dataset:DataReplay_1416": {
+"rxw": {
+"clip": 0.0001,
+"norm": "sqrt",
+"glrt": false,
+"K": 10,
+"trim": 0
+},
+"lgbm": {
+"n": 100,
+"lr": 0.03,
+"leaves": 63,
+"mcs": 10,
+"col": 0.5
+}
+},
+"dataset:EventualStop_1416": {
+"rxw": {
+"clip": 0.0001,
+"norm": "sqrt",
+"glrt": true,
+"K": 1,
+"trim": 0
+},
+"lgbm": {
+"n": 100,
+"lr": 0.03,
+"leaves": 63,
+"mcs": 10,
+"col": 0.5
+}
+},
+"dataset:RandomPosOffset_1416": {
+"rxw": {
+"clip": 0.01,
+"norm": "none",
+"glrt": false,
+"K": 5,
+"trim": 0
+},
+"lgbm": {
+"n": 400,
+"lr": 0.1,
+"leaves": 63,
+"mcs": 50,
+"col": 0.8
+}
+},
+"dataset:RandomPos_1416": {
+"rxw": {
+"clip": 0.0001,
+"norm": "sqrt",
+"glrt": false,
+"K": 10,
+"trim": 0
+},
+"lgbm": {
+"n": 200,
+"lr": 0.05,
+"leaves": 127,
+"mcs": 100,
+"col": 0.5
+}
+}
+}

@@ -1,0 +1,72 @@
+# RxWitness: receiver-witness verification of V2X position claims
+
+This repository holds the code, the pre-registration and the result tables for RxWitness. RxWitness tests a vehicle's claimed position against which nearby vehicles did and did not hear its broadcast. It also holds the leakage-free evaluation that compares it with sender-stream misbehavior detectors on VeReMi NextGen and VeReMi Extension.
+
+## Contents
+
+| Path | What it is |
+|---|---|
+| `PREREG.md` | The pre-registration (frozen 2026-12-20), with dated amendments A1–A9 and the recorded outcomes |
+| `src/rxw_core.py` | Data loading, witness indexing, isotonic reception curve p(d), the RxWitness likelihood and count-rule scores, and the features |
+| `src/rxw_exp.py` | Baselines, split and tuning protocol, thresholding at 1% validation FPR, bootstrap CIs, DeLong tests |
+| `src/run_ng_data.py`, `src/run_ext_data.py` | Drivers for VeReMi NextGen and VeReMi Extension |
+| `src/adaptive.py`, `stress.py`, `stress_corr.py`, `recal.py`, `recal_robust.py`, `replay_diag.py`, `ext_defs.py`, `recal_ext.py` | Add-on drivers, one per experiment (see the table below) |
+| `src/analyze.py`, `src/analyze_a9.py`, `src/fig_pub.py` | Aggregation into summary tables, and figures |
+| `src/fetch.py` | Downloads the dataset archives from Zenodo and checks each against Zenodo's MD5 |
+| `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A9 summaries) |
+| `results/runs/<run>/` | Per-seed raw outputs of every run (`*_main.csv`, `*_a3_main.csv`, colluder/loss CSVs, `*_data.json`, `*_overhead.json`) |
+| `SHA256SUMS` | Checksums of every file in this repository |
+
+The per-message bound dumps (`*_bound_raw.csv`, about 250 MB) and the ROC point files are not included. The drivers regenerate them.
+
+## Data
+
+The datasets are not redistributed here. `src/fetch.py` downloads them:
+
+- **VeReMi NextGen:** Zenodo record 19665762. Scenarios `highway_2`, `urban_2` (2 AM) and `highway_7`, `urban_7` (7 AM).
+- **VeReMi Extension:** Zenodo record 20090854, the `*_1416` archives.
+
+```bash
+pip install -r requirements.txt
+python src/fetch.py data        # several GB
+```
+
+## Running
+
+`run.sh` concatenates `rxw_core.py`, `rxw_exp.py` and the named drivers into one script, then runs it with the given environment variables. Results go to `runs/<tag>/results/`.
+
+| Experiment | Drivers | Main variables |
+|---|---|---|
+| Official attacks, NextGen | `run_ng_data.py` | `RXW_SCEN=highway_2` (or `urban_2`, `highway_7`, `urban_7`), `RXW_ATTACKS`, `RXW_METHODS` |
+| Adaptive suite (A1) | `run_ng_data.py adaptive.py` | `RXW_ATTACKS=` (empty), `RXW_FAMS=offset,replay,drift` |
+| Shadowing stress (A2) | `run_ng_data.py stress.py` | `RXW_ATTACKS=`, `RXW_SIGMAS=2,6,10` |
+| Deployment-local calibration and fused detector (A3) | `run_ng_data.py recal.py` | `RXW_A3_ATTACKS`, `RXW_A3_ADAPTIVE` |
+| Colluders and loss under A3 (A4) | `run_ng_data.py recal_robust.py` | `RXW_ATTACKS= RXW_FAMS=` |
+| Correlated shadowing (A5) | `run_ng_data.py stress_corr.py` | `RXW_ATTACKS=`, `RXW_SIGMAS`, `RXW_DC` |
+| Replay-leak ablation (A6) | `run_ng_data.py replay_diag.py` | `RXW_ATTACKS=`, `RXW_A6_VARIANTS` |
+| VeReMi Extension | `run_ext_data.py` | `RXW_EXT_ATT`, `RXW_FAMS` |
+| Extension under A3 (A7) | `ext_defs.py recal_ext.py` | `RXW_EXT_ATT`, `RXW_WMAX` |
+
+Example:
+
+```bash
+./run.sh ng_highway_2 run_ng_data.py "RXW_SCEN=highway_2 RXW_SEEDS=0,1,2"
+```
+
+Common variables:
+
+- `RXW_SEEDS`: seed list. The paper uses `0,1,2`; amendment A9 uses `0,1,2,3,4`.
+- `RXW_NJ`: parallel jobs.
+- `RXW_MAXF`: cap on files, for a quick probe.
+- `RXW_DEVICE=cuda`: train the LSTM on a GPU.
+
+A full NextGen scenario needs about 16–30 GB RAM and a few CPU hours.
+
+## Verifying the results
+
+```bash
+sha256sum -c SHA256SUMS
+python src/analyze_a9.py results   # expects the layout of the original results folder; see the script header
+```
+
+Every number in the paper comes from the files in `results/`. The aggregated tables are in `results/summary/`, and the per-seed values they come from are in `results/runs/`.
