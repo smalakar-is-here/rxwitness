@@ -12,7 +12,7 @@ This repository holds the code, the pre-registration and the result tables for R
 | `src/run_ng_data.py`, `src/run_ext_data.py` | Drivers for VeReMi NextGen and VeReMi Extension |
 | `src/adaptive.py`, `stress.py`, `stress_corr.py`, `recal.py`, `recal_robust.py`, `replay_diag.py`, `ext_defs.py`, `recal_ext.py`, `recal_a10.py`, `dense_adv.py`, `robust_a12.py`, `density_a13.py` | Add-on drivers, one per experiment (see the table below) |
 | `src/analyze.py`, `src/analyze_a9.py`, `src/analyze_a11.py`, `src/analyze_a12.py`, `src/analyze_a13.py`, `src/fig_pub.py` | Aggregation into summary tables, and figures |
-| `src/run_1billion_campaign.c` | Monte Carlo checks of the bounds T2$'$, T3, Remark 1 and a shared-erasure model ($10^9$ synthetic Poisson trials; Supplementary Section S-XI) |
+| `src/run_1billion_campaign.c` | Monte Carlo checks of the bounds T2$'$, T3, Remark 1 and a shared-erasure model ($10^9$ synthetic Poisson trials; Supplementary Section S-IX) |
 | `src/fetch.py` | Downloads the dataset archives from Zenodo and checks each against Zenodo's MD5 |
 | `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A13 summaries) |
 | `results/montecarlo/` | Output of `run_1billion_campaign.c`: our run (`h200_*`, 16-core Xeon, gcc 13.3) and an independent run on another machine (`gemini_sandbox_*`) |
