@@ -1,0 +1,33 @@
+=== 1,000,000,000-TRIAL (1 BILLION) C/OPENMP CAMPAIGN COMPLETE in 1.69s ===
+TOTAL_TRIALS = 1000000000
+
+--- B1: 300M Rare-Tail Byzantine Framing T3 (mu0=0.05, mu_c=0.12, 0.11s) ---
+  f=0: count=  46885558 / 300M | emp=0.156285193 | T3_exact=0.156335183 | abs_err=5.00e-05
+  f=1: count=   3871164 / 300M | emp=0.012903880 | T3_exact=0.012912165 | abs_err=8.28e-06
+  f=2: count=    216079 / 300M | emp=0.000720263 | T3_exact=0.000721208 | abs_err=9.45e-07
+  f=3: count=      9049 / 300M | emp=0.000030163 | T3_exact=0.000030387 | abs_err=2.24e-07
+  f=4: count=       257 / 300M | emp=0.000000857 | T3_exact=0.000001027 | abs_err=1.71e-07
+  f=5: count=         6 / 300M | emp=0.000000020 | T3_exact=0.000000029 | abs_err=8.99e-09
+
+--- B2: 300M Shared Broadcast Erasure A13 Sign-Flip (75M each, 0.19s) ---
+  lam=0.005: emp=0.769854 ±0.000095 | iid_pred=0.769454 | gap=+0.000400
+  lam=0.015: emp=0.474949 ±0.000113 | iid_pred=0.466602 | gap=+0.008346
+  lam=0.030: emp=0.274398 ±0.000101 | iid_pred=0.233934 | gap=+0.040465
+  lam=0.050: emp=0.209424 ±0.000092 | iid_pred=0.104188 | gap=+0.105236
+
+--- B3: 200M GNSS Noise Remark 1 (100M honest + 100M attacker, 0.65s) ---
+  Honest FPR: 0 / 100,000,000 (0.000000000, 95% upper < 3.0e-8)
+  Attacker f=0: emp=0.090732 ±0.000056 <= Remark1=0.165299
+  Attacker f=1: emp=0.308440 ±0.000091 <= Remark1=0.462837
+  Attacker f=2: emp=0.569693 ±0.000097 <= Remark1=0.730621
+
+--- B4a: 190M Exact 1-D T2' Unknown Power (mu=3.0, 0.75s total B4) ---
+  1-D f=0: emp=0.199163 ±0.000057 | T2'_bound(Pois<=f+1)=0.199148 | gap=+0.000015 (PASS=0)
+  1-D f=1: emp=0.545141 ±0.000071 | T2'_bound(Pois<=f+1)=0.423190 | gap=+0.121951 (PASS=0)
+  1-D f=2: emp=0.817885 ±0.000055 | T2'_bound(Pois<=f+1)=0.647232 | gap=+0.170654 (PASS=0)
+
+--- B4b: 10M Exact 2-D T2' Unknown Power (mu=2.24153) ---
+  2-D f=0: emp=0.298208 ±0.000284 | Pois<=f+1=0.344560 (gap=-0.046352) | Pois<=f+2=0.611599 (gap=-0.313391)
+  2-D f=1: emp=0.676484 ±0.000290 | Pois<=f+1=0.611599 (gap=+0.064885) | Pois<=f+2=0.811125 (gap=-0.134641)
+  2-D f=2: emp=0.897242 ±0.000188 | Pois<=f+1=0.811125 (gap=+0.086117) | Pois<=f+2=0.922936 (gap=-0.025694)
+EXIT 0

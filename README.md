@@ -12,8 +12,10 @@ This repository holds the code, the pre-registration and the result tables for R
 | `src/run_ng_data.py`, `src/run_ext_data.py` | Drivers for VeReMi NextGen and VeReMi Extension |
 | `src/adaptive.py`, `stress.py`, `stress_corr.py`, `recal.py`, `recal_robust.py`, `replay_diag.py`, `ext_defs.py`, `recal_ext.py`, `recal_a10.py`, `dense_adv.py`, `robust_a12.py`, `density_a13.py` | Add-on drivers, one per experiment (see the table below) |
 | `src/analyze.py`, `src/analyze_a9.py`, `src/analyze_a11.py`, `src/analyze_a12.py`, `src/analyze_a13.py`, `src/fig_pub.py` | Aggregation into summary tables, and figures |
+| `src/run_1billion_campaign.c` | Monte Carlo checks of the bounds T2$'$, T3, Remark 1 and a shared-erasure model ($10^9$ synthetic Poisson trials; Supplementary Section S-XI) |
 | `src/fetch.py` | Downloads the dataset archives from Zenodo and checks each against Zenodo's MD5 |
 | `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A13 summaries) |
+| `results/montecarlo/` | Output of `run_1billion_campaign.c`: our run (`h200_*`, 16-core Xeon, gcc 13.3) and an independent run on another machine (`gemini_sandbox_*`) |
 | `results/runs/<run>/` | Per-seed raw outputs of every run (`*_main.csv`, `*_a3_main.csv`, colluder/loss CSVs, `*_data.json`, `*_overhead.json`) |
 | `SHA256SUMS` | Checksums of every file in this repository |
 
@@ -50,6 +52,16 @@ python src/fetch.py data        # several GB
 | Dense-traffic offset sweep, T2 bound, colluders against GBDT+rcv-dist (A11) | `run_ng_data.py dense_adv.py` | `RXW_ATTACKS=` `RXW_FAMS=` (both empty), `RXW_SCEN`, `RXW_A10_CFGDIR` (as A10). Per-message bound dumps (`*_a11_bound_raw.csv`) are not included; `analyze_a11.py` summarizes them |
 | Trimmed receiver learner, bound with train-area p(d) (A12) | `run_ng_data.py robust_a12.py`; seeds 3-4 of A11: `run_ng_data.py dense_adv.py` with `RXW_SEEDS=3,4` | as A11 |
 | Witness-density sweep (A13) | `run_ng_data.py density_a13.py` | as A11, plus `RXW_KEEP` (fraction of witness vehicles kept) and `RXW_SEEDS=0,1,2,3,4` |
+
+The Monte Carlo checks need no dataset and run in seconds on a multicore CPU:
+
+```bash
+mkdir -p rxwitness_campaigns/data
+gcc -O3 -march=native -fopenmp src/run_1billion_campaign.c -lm -o b1e9
+./b1e9 > run.log   # also writes rxwitness_campaigns/data/campaign_1billion_results.json
+```
+
+Seeds are fixed per thread, so the exact counts depend on the number of OpenMP threads; runs with different thread counts agree within their 95% intervals. These checks use synthetic Poisson witnesses, not VeReMi traces, and were not pre-registered.
 
 Example:
 
