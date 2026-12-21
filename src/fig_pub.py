@@ -144,3 +144,29 @@ ax.set_yscale("log"); ax.set_xticks(x); ax.set_xticklabels([l for l, _ in rows])
 ax.legend(frameon=False, fontsize=5.6, loc="upper left")
 fig.tight_layout(); fig.savefig(f"{OUT}/fig_overhead.pdf"); plt.close(fig)
 print("vm figures redrawn")
+
+# ---------------- witness-density sweep (A13) ----------------
+# results/a13_summary_sweep.csv: per scenario x keep x method x delta, means over 5 seeds (auroc_sd = seed SD)
+D13 = pd.read_csv(f"{R}/a13_summary_sweep.csv"); D13["delta"] = D13.delta.astype(str)
+fig, axs = plt.subplots(1, 2, figsize=(3.5, 2.0))
+LS = {"highway_7": ("-", "o", "highway"), "urban_7": ("--", "s", "urban")}
+for sc, (ls, mk, nm) in LS.items():
+    for m, c, lab in (("rxw", BLUE, "RxWitness"), ("gbdt_rcv", RED, "GBDT+rcv-dist")):
+        d = D13[(D13.scen == sc) & (D13.method == m) & (D13.delta == "all")].sort_values("rpm")
+        axs[0].plot(d.rpm, d.auroc, ls=ls, marker=mk, ms=2.5, lw=0.9, color=c, label=f"{lab}, {nm}")
+        axs[0].fill_between(d.rpm, d.auroc - d.auroc_sd, d.auroc + d.auroc_sd, color=c, alpha=0.12, lw=0)
+    for m, c in (("count_f1", TEAL), ("rxw", BLUE), ("gbdt_rcv", RED)):
+        d = D13[(D13.scen == sc) & (D13.method == m) & (D13.delta == "50")].sort_values("keep")
+        x = D13[(D13.scen == sc) & (D13.method == "rxw") & (D13.delta == "all")].sort_values("keep").rpm.values
+        axs[1].plot(x, d.tpr, ls=ls, marker=mk, ms=2.5, lw=0.9, color=c)
+for ax in axs:
+    ax.set_xscale("log"); ax.set_xticks([2, 5, 10, 20, 50]); ax.set_xticklabels(["2", "5", "10", "20", "50"])
+    ax.set_xlabel("Receivers per message")
+axs[0].set_ylabel("AUROC (rigid offset)"); axs[0].set_title("(a) ranking", fontsize=7, loc="left")
+axs[1].set_ylabel("TPR at $\\delta=50$ m"); axs[1].set_title("(b) detection at 50 m", fontsize=7, loc="left")
+from matplotlib.lines import Line2D
+hd = [Line2D([], [], color=BLUE, lw=0.9, label="RxWitness"), Line2D([], [], color=RED, lw=0.9, label="GBDT+rcv-dist"),
+      Line2D([], [], color=TEAL, lw=0.9, label="count rule, $f=1$"), Line2D([], [], color=GREY, ls="-", marker="o", ms=2.5, lw=0.9, label="highway (7 AM)"),
+      Line2D([], [], color=GREY, ls="--", marker="s", ms=2.5, lw=0.9, label="urban (7 AM)")]
+fig.legend(handles=hd, ncol=3, frameon=False, loc="upper center", bbox_to_anchor=(0.5, 1.0), fontsize=6, handlelength=1.8, columnspacing=0.8)
+fig.tight_layout(rect=(0, 0, 1, 0.80), w_pad=0.8); fig.savefig(f"{OUT}/fig_density.pdf"); fig.savefig(f"{OUT}/fig_density.png", dpi=250); plt.close(fig)
