@@ -17,6 +17,8 @@ This repository holds the code, the pre-registration and the result tables for R
 | `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A13 summaries) |
 | `results/montecarlo/` | Output of `run_1billion_campaign.c`: our run (`h200_*`, 16-core Xeon, gcc 13.3) and an independent run on another machine (`gemini_sandbox_*`) |
 | `results/runs/<run>/` | Per-seed raw outputs of every run (`*_main.csv`, `*_a3_main.csv`, colluder/loss CSVs, `*_data.json`, `*_overhead.json`) |
+| `cupcarbon/` | The CupCarbon 8.3 illustration (Supplementary Section S-III): SenScript sources (`scripts/`), the headless driver and generators (`tools/`), the generated projects (`sim/`), logs and `detection_sweep.csv` (`results/`) and the figures (`snapshots/`). See `cupcarbon/README.md` and `cupcarbon/SIM_REPORT.md` |
+| `veremi-audit-repro/` | Our reproduction of the VeReMi audit (Muzammil, Zenodo 10.5281/zenodo.22397725): the VM scripts, the headline comparison tables and `REPRO_REPORT.md`. The audit's own code and the datasets are not redistributed; `vm_scripts/fetch_data.py` downloads them |
 | `SHA256SUMS` | Checksums of every file in this repository |
 
 The per-message bound dumps (`*_bound_raw.csv`, about 250 MB) and the ROC point files are not included. The drivers regenerate them.

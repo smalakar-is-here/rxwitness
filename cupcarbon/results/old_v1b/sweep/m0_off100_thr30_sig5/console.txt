@@ -1,0 +1,52 @@
+--- TextArea id=textOut
+Mobility: true
+Generate Restul File: false
+Initialization ... 
+End of Initialization.
+Start Simulation ... 
+0.4150392961465793 0.0
+111320.0
+0.9151004759774767
+111320.0
+0.9151004759774767
+S7 >> S 7  SUSPECTS S 13  err=  79.2742587235438 m 
+S8 >> S 8  SUSPECTS S 13  err=  37.70232408778624 m 
+S9 >> S 9  SUSPECTS S 13  err=  42.28597250433313 m 
+S12 >> S 12  SUSPECTS S 13  err=  99.07549211806942 m 
+S14 >> S 14  SUSPECTS S 13  err=  99.51967570513334 m 
+S17 >> S 17  SUSPECTS S 13  err=  82.43567060952387 m 
+S18 >> S 18  SUSPECTS S 13  err=  43.9785517718409 m 
+S19 >> S 19  SUSPECTS S 13  err=  39.68964579226919 m 
+S2 >> S 2  CONFIRMS S 13   ( 2.0  accusers) 
+S3 >> S 3  CONFIRMS S 13   ( 2.0  accusers) 
+S4 >> S 4  CONFIRMS S 13   ( 2.0  accusers) 
+S6 >> S 6  CONFIRMS S 13   ( 2.0  accusers) 
+S7 >> S 7  CONFIRMS S 13   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 13   ( 2.0  accusers) 
+S9 >> S 9  CONFIRMS S 13   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 13   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 13   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 13   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 13   ( 2.0  accusers) 
+S15 >> S 15  CONFIRMS S 13   ( 2.0  accusers) 
+S16 >> S 16  CONFIRMS S 13   ( 2.0  accusers) 
+S17 >> S 17  CONFIRMS S 13   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 13   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 13   ( 2.0  accusers) 
+S20 >> S 20  CONFIRMS S 13   ( 2.0  accusers) 
+S22 >> S 22  CONFIRMS S 13   ( 2.0  accusers) 
+S23 >> S 23  CONFIRMS S 13   ( 2.0  accusers) 
+S24 >> S 24  CONFIRMS S 13   ( 2.0  accusers) 
+Infinite Times!
+
+End of Simulation.
+12.623 sec
+Time: 19.9570 s
+Number of SENT messages: 508.0 [12073.0 Bytes]
+Number of RECEIVED messages: 2944.0 [69224.0  Bytes]
+Number of SENT & RECEIVED messages: 3452.0 [81297.0  Bytes]
+Number of ACK messages: 0.0 [0.0  Bytes]
+Number of LOST messages: 0.0 [0.0  Bytes]
+Number of Marked Sensors: 0
+Simulation stopped A
+

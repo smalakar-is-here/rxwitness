@@ -1,0 +1,20 @@
+== A A_static_const
+saved <project>\snapshots\A_static_const_00_start.png 1920x974
+sim t=1.63 saved <project>\snapshots\A_static_const_t01_first_checks.png 1920x974
+sim t=10.03 saved <project>\snapshots\A_static_const_t10_detection.png 1920x974
+saved <project>\snapshots\A_static_const_console.png
+== A_arrows A_static_const_arrows
+saved <project>\snapshots\A_static_const_arrows_00_start.png 1920x974
+sim t=0.95 saved <project>\snapshots\A_static_const_arrows_t00_beacons.png 1920x974
+sim t=3.03 saved <project>\snapshots\A_static_const_arrows_t02_beacons_accusations.png 1920x974
+== B B_static_random
+saved <project>\snapshots\B_static_random_00_start.png 1920x974
+sim t=3.03 saved <project>\snapshots\B_static_random_t03.png 1920x974
+sim t=15.03 saved <project>\snapshots\B_static_random_t15.png 1920x974
+saved <project>\snapshots\B_static_random_console.png
+== C C_static_drift
+saved <project>\snapshots\C_static_drift_00_start.png 1920x974
+sim t=6.03 saved <project>\snapshots\C_static_drift_t06_below_thr.png 1920x974
+sim t=18.03 saved <project>\snapshots\C_static_drift_t18_first_detection.png 1920x974
+sim t=45.03 saved <project>\snapshots\C_static_drift_t45_confirmed.png 1920x974
+saved <project>\snapshots\C_static_drift_console.png

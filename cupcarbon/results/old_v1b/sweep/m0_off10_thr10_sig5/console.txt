@@ -1,0 +1,249 @@
+--- TextArea id=textOut
+Mobility: true
+Generate Restul File: false
+Initialization ... 
+End of Initialization.
+Start Simulation ... 
+0.4150392961465793 0.0
+111320.0
+0.9151004759774767
+111320.0
+0.9151004759774767
+S7 >> S 7  SUSPECTS S 13  err=  17.414954460223555 m 
+S14 >> S 14  SUSPECTS S 13  err=  13.77327849068196 m 
+S19 >> S 19  SUSPECTS S 13  err=  14.984867188017262 m 
+S8 >> S 8  CONFIRMS S 13   ( 2.0  accusers) 
+S15 >> S 15  CONFIRMS S 13   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 13   ( 2.0  accusers) 
+S20 >> S 20  CONFIRMS S 13   ( 2.0  accusers) 
+S21 >> S 21  SUSPECTS S 16  err=  11.149273007742195 m 
+S8 >> S 8  SUSPECTS S 12  err=  12.707010884780573 m 
+S20 >> S 20  SUSPECTS S 19  err=  10.875046329529155 m 
+S9 >> S 9  SUSPECTS S 15  err=  10.060297628007817 m 
+S17 >> S 17  SUSPECTS S 12  err=  14.04460285292241 m 
+S12 >> S 12  SUSPECTS S 13  err=  12.092158373480743 m 
+S17 >> S 17  SUSPECTS S 13  err=  14.201379356200135 m 
+S6 >> S 6  CONFIRMS S 13   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 13   ( 2.0  accusers) 
+S23 >> S 23  CONFIRMS S 13   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 12   ( 2.0  accusers) 
+S16 >> S 16  CONFIRMS S 13   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 13   ( 2.0  accusers) 
+S15 >> S 15  SUSPECTS S 9  err=  10.050485825164543 m 
+S18 >> S 18  SUSPECTS S 23  err=  13.671925350812174 m 
+S17 >> S 17  SUSPECTS S 11  err=  10.504428054402041 m 
+S12 >> S 12  SUSPECTS S 6  err=  11.399781673986865 m 
+S18 >> S 18  SUSPECTS S 24  err=  11.037443730687357 m 
+S16 >> S 16  SUSPECTS S 11  err=  10.109256792015572 m 
+S4 >> S 4  SUSPECTS S 8  err=  12.27696324740566 m 
+S2 >> S 2  SUSPECTS S 1  err=  11.18706999835355 m 
+S21 >> S 21  CONFIRMS S 11   ( 2.0  accusers) 
+S7 >> S 7  SUSPECTS S 1  err=  11.041469917931892 m 
+S1 >> S 1  CONFIRMS S 1   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 11   ( 2.0  accusers) 
+S22 >> S 22  CONFIRMS S 11   ( 2.0  accusers) 
+S7 >> S 7  SUSPECTS S 2  err=  12.032074271312695 m 
+S6 >> S 6  CONFIRMS S 1   ( 2.0  accusers) 
+S3 >> S 3  CONFIRMS S 1   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 1   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 11   ( 2.0  accusers) 
+S6 >> S 6  SUSPECTS S 1  err=  12.995999785091001 m 
+S14 >> S 14  SUSPECTS S 15  err=  10.633823515374786 m 
+S3 >> S 3  SUSPECTS S 7  err=  10.281509219156447 m 
+S10 >> S 10  SUSPECTS S 5  err=  10.657291602483056 m 
+S20 >> S 20  SUSPECTS S 25  err=  10.433230265898615 m 
+S24 >> S 24  SUSPECTS S 25  err=  10.302415450197856 m 
+S2 >> S 2  CONFIRMS S 1   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 15   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 1   ( 2.0  accusers) 
+S15 >> S 15  CONFIRMS S 15   ( 2.0  accusers) 
+S25 >> S 25  CONFIRMS S 25   ( 2.0  accusers) 
+S7 >> S 7  CONFIRMS S 1   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 15   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 25   ( 2.0  accusers) 
+S4 >> S 4  SUSPECTS S 3  err=  11.15133766219654 m 
+S22 >> S 22  SUSPECTS S 18  err=  12.899081412882111 m 
+S25 >> S 25  SUSPECTS S 19  err=  13.244117009024393 m 
+S12 >> S 12  CONFIRMS S 1   ( 2.0  accusers) 
+S25 >> S 25  SUSPECTS S 20  err=  14.913133085691584 m 
+S1 >> S 1  SUSPECTS S 7  err=  10.118962025803654 m 
+S2 >> S 2  CONFIRMS S 7   ( 2.0  accusers) 
+S24 >> S 24  CONFIRMS S 19   ( 2.0  accusers) 
+S7 >> S 7  SUSPECTS S 6  err=  11.899915895904272 m 
+S6 >> S 6  CONFIRMS S 6   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 6   ( 2.0  accusers) 
+S7 >> S 7  CONFIRMS S 7   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 19   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 6   ( 2.0  accusers) 
+S2 >> S 2  SUSPECTS S 8  err=  11.21016077426978 m 
+S9 >> S 9  SUSPECTS S 14  err=  10.680802058042929 m 
+S25 >> S 25  SUSPECTS S 24  err=  13.944878666862792 m 
+S4 >> S 4  SUSPECTS S 9  err=  10.429028448720771 m 
+S3 >> S 3  CONFIRMS S 8   ( 2.0  accusers) 
+S24 >> S 24  CONFIRMS S 24   ( 2.0  accusers) 
+S14 >> S 14  SUSPECTS S 19  err=  11.189420024309783 m 
+S10 >> S 10  CONFIRMS S 9   ( 2.0  accusers) 
+S15 >> S 15  CONFIRMS S 19   ( 2.0  accusers) 
+S20 >> S 20  CONFIRMS S 19   ( 2.0  accusers) 
+S12 >> S 12  SUSPECTS S 16  err=  13.135269836598809 m 
+S16 >> S 16  CONFIRMS S 16   ( 2.0  accusers) 
+S9 >> S 9  CONFIRMS S 9   ( 2.0  accusers) 
+S17 >> S 17  CONFIRMS S 16   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 24   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 8   ( 2.0  accusers) 
+S1 >> S 1  SUSPECTS S 2  err=  10.334619999157738 m 
+S11 >> S 11  SUSPECTS S 6  err=  10.177120145455575 m 
+S12 >> S 12  SUSPECTS S 18  err=  10.214960627011862 m 
+S24 >> S 24  SUSPECTS S 23  err=  10.016838483188735 m 
+S15 >> S 15  SUSPECTS S 19  err=  11.555972393041344 m 
+S15 >> S 15  SUSPECTS S 20  err=  15.798637905605801 m 
+S2 >> S 2  CONFIRMS S 2   ( 2.0  accusers) 
+S6 >> S 6  CONFIRMS S 2   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 19   ( 2.0  accusers) 
+S16 >> S 16  CONFIRMS S 6   ( 2.0  accusers) 
+S23 >> S 23  CONFIRMS S 23   ( 2.0  accusers) 
+S16 >> S 16  CONFIRMS S 18   ( 2.0  accusers) 
+S20 >> S 20  CONFIRMS S 20   ( 2.0  accusers) 
+S18 >> S 18  SUSPECTS S 13  err=  11.434832342051905 m 
+S9 >> S 9  CONFIRMS S 19   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 6   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 19   ( 2.0  accusers) 
+S17 >> S 17  CONFIRMS S 6   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 18   ( 2.0  accusers) 
+S22 >> S 22  CONFIRMS S 13   ( 2.0  accusers) 
+S24 >> S 24  CONFIRMS S 13   ( 2.0  accusers) 
+S7 >> S 7  CONFIRMS S 6   ( 2.0  accusers) 
+S17 >> S 17  CONFIRMS S 18   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 23   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 13   ( 2.0  accusers) 
+S17 >> S 17  CONFIRMS S 13   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 20   ( 2.0  accusers) 
+S22 >> S 22  SUSPECTS S 23  err=  15.296071076942681 m 
+S23 >> S 23  SUSPECTS S 17  err=  10.233968195268062 m 
+S19 >> S 19  CONFIRMS S 13   ( 2.0  accusers) 
+S7 >> S 7  SUSPECTS S 11  err=  10.003109241744028 m 
+S24 >> S 24  SUSPECTS S 20  err=  13.833041202271886 m 
+S18 >> S 18  CONFIRMS S 23   ( 2.0  accusers) 
+S8 >> S 8  SUSPECTS S 4  err=  10.682575552109142 m 
+S17 >> S 17  CONFIRMS S 23   ( 2.0  accusers) 
+S20 >> S 20  SUSPECTS S 14  err=  12.74859113663723 m 
+S15 >> S 15  CONFIRMS S 14   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 14   ( 2.0  accusers) 
+S9 >> S 9  SUSPECTS S 13  err=  10.049319461549942 m 
+S3 >> S 3  CONFIRMS S 13   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 13   ( 2.0  accusers) 
+S19 >> S 19  SUSPECTS S 24  err=  18.42708624130745 m 
+S23 >> S 23  CONFIRMS S 24   ( 2.0  accusers) 
+S8 >> S 8  SUSPECTS S 9  err=  10.740634478189591 m 
+S20 >> S 20  CONFIRMS S 24   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 24   ( 2.0  accusers) 
+S24 >> S 24  SUSPECTS S 18  err=  16.89546926281504 m 
+S3 >> S 3  CONFIRMS S 9   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 9   ( 2.0  accusers) 
+S22 >> S 22  SUSPECTS S 21  err=  12.518852907275374 m 
+S23 >> S 23  CONFIRMS S 18   ( 2.0  accusers) 
+S19 >> S 19  SUSPECTS S 15  err=  10.242991994736968 m 
+S20 >> S 20  CONFIRMS S 15   ( 2.0  accusers) 
+S9 >> S 9  SUSPECTS S 5  err=  10.538915653089589 m 
+S4 >> S 4  CONFIRMS S 5   ( 2.0  accusers) 
+S5 >> S 5  CONFIRMS S 5   ( 2.0  accusers) 
+S15 >> S 15  CONFIRMS S 5   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 15   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 15   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 5   ( 2.0  accusers) 
+S19 >> S 19  SUSPECTS S 23  err=  11.878286853959793 m 
+S25 >> S 25  CONFIRMS S 23   ( 2.0  accusers) 
+S20 >> S 20  CONFIRMS S 23   ( 2.0  accusers) 
+S24 >> S 24  CONFIRMS S 23   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 23   ( 2.0  accusers) 
+S15 >> S 15  SUSPECTS S 14  err=  10.697931729760228 m 
+S4 >> S 4  SUSPECTS S 5  err=  11.37802252601412 m 
+S18 >> S 18  SUSPECTS S 17  err=  10.438178178681213 m 
+S3 >> S 3  CONFIRMS S 5   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 14   ( 2.0  accusers) 
+S22 >> S 22  CONFIRMS S 17   ( 2.0  accusers) 
+S24 >> S 24  CONFIRMS S 17   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 5   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 14   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 5   ( 2.0  accusers) 
+S17 >> S 17  CONFIRMS S 17   ( 2.0  accusers) 
+S9 >> S 9  CONFIRMS S 5   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 17   ( 2.0  accusers) 
+S6 >> S 6  SUSPECTS S 11  err=  10.81869638849345 m 
+S12 >> S 12  SUSPECTS S 11  err=  10.051208125878716 m 
+S1 >> S 1  CONFIRMS S 11   ( 2.0  accusers) 
+S2 >> S 2  SUSPECTS S 6  err=  10.213076221094099 m 
+S8 >> S 8  SUSPECTS S 2  err=  11.480419420777423 m 
+S7 >> S 7  SUSPECTS S 12  err=  11.674393313279296 m 
+S1 >> S 1  CONFIRMS S 6   ( 2.0  accusers) 
+S2 >> S 2  CONFIRMS S 11   ( 2.0  accusers) 
+S3 >> S 3  CONFIRMS S 6   ( 2.0  accusers) 
+S6 >> S 6  CONFIRMS S 11   ( 2.0  accusers) 
+S16 >> S 16  CONFIRMS S 11   ( 2.0  accusers) 
+S3 >> S 3  CONFIRMS S 2   ( 2.0  accusers) 
+S2 >> S 2  CONFIRMS S 12   ( 2.0  accusers) 
+S3 >> S 3  CONFIRMS S 12   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 12   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 11   ( 2.0  accusers) 
+S17 >> S 17  CONFIRMS S 11   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 11   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 2   ( 2.0  accusers) 
+S7 >> S 7  CONFIRMS S 11   ( 2.0  accusers) 
+S9 >> S 9  SUSPECTS S 3  err=  10.059830362689354 m 
+S7 >> S 7  CONFIRMS S 2   ( 2.0  accusers) 
+S5 >> S 5  CONFIRMS S 3   ( 2.0  accusers) 
+S3 >> S 3  CONFIRMS S 3   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 3   ( 2.0  accusers) 
+S18 >> S 18  SUSPECTS S 22  err=  11.83334003520227 m 
+S8 >> S 8  CONFIRMS S 3   ( 2.0  accusers) 
+S17 >> S 17  SUSPECTS S 18  err=  11.062154708385009 m 
+S5 >> S 5  SUSPECTS S 9  err=  12.350460703988915 m 
+S11 >> S 11  SUSPECTS S 7  err=  10.343170585590485 m 
+S24 >> S 24  SUSPECTS S 19  err=  14.032640857690026 m 
+S21 >> S 21  CONFIRMS S 18   ( 2.0  accusers) 
+S25 >> S 25  CONFIRMS S 19   ( 2.0  accusers) 
+S3 >> S 3  SUSPECTS S 9  err=  10.288535180193293 m 
+S16 >> S 16  SUSPECTS S 22  err=  10.811342173390727 m 
+S2 >> S 2  CONFIRMS S 9   ( 2.0  accusers) 
+S4 >> S 4  CONFIRMS S 9   ( 2.0  accusers) 
+S6 >> S 6  CONFIRMS S 7   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 18   ( 2.0  accusers) 
+S22 >> S 22  CONFIRMS S 22   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 9   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 19   ( 2.0  accusers) 
+S7 >> S 7  CONFIRMS S 9   ( 2.0  accusers) 
+S17 >> S 17  CONFIRMS S 22   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 22   ( 2.0  accusers) 
+S19 >> S 19  SUSPECTS S 20  err=  12.895692594288064 m 
+S23 >> S 23  CONFIRMS S 20   ( 2.0  accusers) 
+S24 >> S 24  CONFIRMS S 20   ( 2.0  accusers) 
+S25 >> S 25  CONFIRMS S 20   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 20   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 20   ( 2.0  accusers) 
+S8 >> S 8  SUSPECTS S 14  err=  11.1382463866166 m 
+S3 >> S 3  CONFIRMS S 14   ( 2.0  accusers) 
+S4 >> S 4  CONFIRMS S 14   ( 2.0  accusers) 
+S9 >> S 9  CONFIRMS S 14   ( 2.0  accusers) 
+S14 >> S 14  SUSPECTS S 9  err=  10.579390283535531 m 
+S14 >> S 14  SUSPECTS S 10  err=  11.484602596453811 m 
+S20 >> S 20  CONFIRMS S 9   ( 2.0  accusers) 
+S9 >> S 9  SUSPECTS S 10  err=  15.875477666107301 m 
+S14 >> S 14  SUSPECTS S 20  err=  15.123247832268362 m 
+S10 >> S 10  CONFIRMS S 10   ( 2.0  accusers) 
+S15 >> S 15  CONFIRMS S 10   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 20   ( 2.0  accusers) 
+S15 >> S 15  CONFIRMS S 20   ( 2.0  accusers) 
+S19 >> S 19  CONFIRMS S 9   ( 2.0  accusers) 
+Infinite Times!
+
+End of Simulation.
+15.735 sec
+Time: 19.9570 s
+Number of SENT messages: 581.0 [12509.0 Bytes]
+Number of RECEIVED messages: 3397.0 [71900.0  Bytes]
+Number of SENT & RECEIVED messages: 3978.0 [84409.0  Bytes]
+Number of ACK messages: 0.0 [0.0  Bytes]
+Number of LOST messages: 0.0 [0.0  Bytes]
+Number of Marked Sensors: 0
+Simulation stopped A
+

@@ -1,0 +1,34 @@
+--- TextArea id=textOut
+Mobility: true
+Generate Restul File: false
+Initialization ... 
+End of Initialization.
+Start Simulation ... 
+0.4150392961465793 0.0
+111320.0
+0.9151004759774767
+111320.0
+0.9151004759774767
+S7 >> S 7  SUSPECTS S 13  err=  38.75321137402102 m 
+S12 >> S 12  SUSPECTS S 13  err=  49.99977128597699 m 
+S14 >> S 14  SUSPECTS S 13  err=  49.99977128627532 m 
+S17 >> S 17  SUSPECTS S 13  err=  38.75358748765947 m 
+S6 >> S 6  CONFIRMS S 13   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 13   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 13   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 13   ( 2.0  accusers) 
+S16 >> S 16  CONFIRMS S 13   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 13   ( 2.0  accusers) 
+Infinite Times!
+
+End of Simulation.
+18.128 sec
+Time: 19.9570 s
+Number of SENT messages: 504.0 [12047.0 Bytes]
+Number of RECEIVED messages: 2912.0 [69016.0  Bytes]
+Number of SENT & RECEIVED messages: 3416.0 [81063.0  Bytes]
+Number of ACK messages: 0.0 [0.0  Bytes]
+Number of LOST messages: 0.0 [0.0  Bytes]
+Number of Marked Sensors: 0
+Simulation stopped A
+

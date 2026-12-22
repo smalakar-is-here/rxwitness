@@ -1,0 +1,58 @@
+--- TextArea id=textOut
+Mobility: true
+Generate Restul File: false
+Initialization ... 
+End of Initialization.
+Start Simulation ... 
+0.4150392961465793 0.0
+111320.0
+0.9151004759774767
+111320.0
+0.9151004759774767
+S7 >> S 7  SUSPECTS S 13  err=  12.8878359718355 m 
+S12 >> S 12  SUSPECTS S 13  err=  12.999558986438188 m 
+S14 >> S 14  SUSPECTS S 13  err=  13.756919661886968 m 
+S17 >> S 17  SUSPECTS S 13  err=  17.92153493504773 m 
+S6 >> S 6  CONFIRMS S 13   ( 2.0  accusers) 
+S8 >> S 8  CONFIRMS S 13   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 13   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 13   ( 2.0  accusers) 
+S16 >> S 16  CONFIRMS S 13   ( 2.0  accusers) 
+S18 >> S 18  CONFIRMS S 13   ( 2.0  accusers) 
+S8 >> S 8  SUSPECTS S 7  err=  10.566543352004416 m 
+S14 >> S 14  SUSPECTS S 20  err=  11.61249781371518 m 
+S20 >> S 20  SUSPECTS S 15  err=  14.254957480576877 m 
+S22 >> S 22  SUSPECTS S 23  err=  19.202291501672278 m 
+S9 >> S 9  SUSPECTS S 13  err=  11.231105579487576 m 
+S19 >> S 19  SUSPECTS S 13  err=  14.360580333787311 m 
+S3 >> S 3  CONFIRMS S 13   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 13   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 13   ( 2.0  accusers) 
+S15 >> S 15  CONFIRMS S 13   ( 2.0  accusers) 
+S20 >> S 20  CONFIRMS S 13   ( 2.0  accusers) 
+S23 >> S 23  CONFIRMS S 13   ( 2.0  accusers) 
+S3 >> S 3  SUSPECTS S 2  err=  11.66863059943151 m 
+S15 >> S 15  SUSPECTS S 9  err=  10.245169044135423 m 
+S11 >> S 11  SUSPECTS S 17  err=  12.14106362691453 m 
+S18 >> S 18  SUSPECTS S 17  err=  11.495080289015831 m 
+S19 >> S 19  SUSPECTS S 15  err=  11.160740839371215 m 
+S20 >> S 20  SUSPECTS S 14  err=  11.779520979444015 m 
+SEND [TO UART]
+S20 >> S 20  SUSPECTS S 19  err=  13.690982759488634 m 
+Simulation stopped A
+Simulation stopped!
+
+End of Simulation.
+3.319 sec
+Time: 2.1267 s
+Number of SENT messages: 67.0 [1334.0 Bytes]
+Number of RECEIVED messages: 370.0 [7582.0  Bytes]
+Number of SENT & RECEIVED messages: 437.0 [8916.0  Bytes]
+Number of ACK messages: 0.0 [0.0  Bytes]
+Number of LOST messages: 0.0 [0.0  Bytes]
+Number of Marked Sensors: 0
+Simulation stopped A
+
+--- TextArea id=textErr
+(S20) -> No next event -> infinite loop: add delays in your script
+

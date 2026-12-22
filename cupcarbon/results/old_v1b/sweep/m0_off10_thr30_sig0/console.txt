@@ -1,0 +1,24 @@
+--- TextArea id=textOut
+Mobility: true
+Generate Restul File: false
+Initialization ... 
+End of Initialization.
+Start Simulation ... 
+0.4150392961465793 0.0
+111320.0
+0.9151004759774767
+111320.0
+0.9151004759774767
+Infinite Times!
+
+End of Simulation.
+39.152 sec
+Time: 19.9570 s
+Number of SENT messages: 500.0 [12000.0 Bytes]
+Number of RECEIVED messages: 2880.0 [68640.0  Bytes]
+Number of SENT & RECEIVED messages: 3380.0 [80640.0  Bytes]
+Number of ACK messages: 0.0 [0.0  Bytes]
+Number of LOST messages: 0.0 [0.0  Bytes]
+Number of Marked Sensors: 0
+Simulation stopped A
+

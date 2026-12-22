@@ -1,0 +1,45 @@
+--- TextArea id=textOut
+Mobility: true
+Generate Restul File: false
+Initialization ... 
+End of Initialization.
+Start Simulation ... 
+0.4150369277347842 0.0
+111320.0
+0.9151014309798655
+111320.0
+0.9151014309798655
+S3 >> S 3  SUSPECTS S 8  err=  30.262197545985558 m 
+S4 >> S 4  SUSPECTS S 8  err=  31.356327909358555 m 
+S5 >> S 5  SUSPECTS S 8  err=  31.54975643336823 m 
+S9 >> S 9  SUSPECTS S 8  err=  31.999853623625185 m 
+S10 >> S 10  SUSPECTS S 8  err=  31.99985362339092 m 
+S11 >> S 11  SUSPECTS S 8  err=  31.99985362323872 m 
+S1 >> S 1  CONFIRMS S 8   ( 2.0  accusers) 
+S2 >> S 2  CONFIRMS S 8   ( 2.0  accusers) 
+S3 >> S 3  CONFIRMS S 8   ( 2.0  accusers) 
+S4 >> S 4  CONFIRMS S 8   ( 2.0  accusers) 
+S5 >> S 5  CONFIRMS S 8   ( 2.0  accusers) 
+S6 >> S 6  CONFIRMS S 8   ( 2.0  accusers) 
+S7 >> S 7  CONFIRMS S 8   ( 2.0  accusers) 
+S9 >> S 9  CONFIRMS S 8   ( 2.0  accusers) 
+S10 >> S 10  CONFIRMS S 8   ( 2.0  accusers) 
+S11 >> S 11  CONFIRMS S 8   ( 2.0  accusers) 
+S12 >> S 12  CONFIRMS S 8   ( 2.0  accusers) 
+S13 >> S 13  CONFIRMS S 8   ( 2.0  accusers) 
+S14 >> S 14  CONFIRMS S 8   ( 2.0  accusers) 
+S1 >> S 1  SUSPECTS S 8  err=  30.00952219571694 m 
+S2 >> S 2  SUSPECTS S 8  err=  30.77392075480696 m 
+Simulation stopped A
+Simulation stopped!
+
+End of Simulation.
+27.987 sec
+Time: 36.0267 s
+Number of SENT messages: 512.0 [16257.0 Bytes]
+Number of RECEIVED messages: 5263.0 [166800.0  Bytes]
+Number of SENT & RECEIVED messages: 5775.0 [183057.0  Bytes]
+Number of ACK messages: 0.0 [0.0  Bytes]
+Number of LOST messages: 0.0 [0.0  Bytes]
+Number of Marked Sensors: 0
+

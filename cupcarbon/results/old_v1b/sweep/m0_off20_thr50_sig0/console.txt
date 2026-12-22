@@ -1,0 +1,29 @@
+--- TextArea id=textOut
+Mobility: true
+Generate Restul File: false
+Initialization ... 
+End of Initialization.
+Start Simulation ... 
+0.4150392961465793 0.0
+111320.0
+0.9151004759774767
+111320.0
+0.9151004759774767
+[12:39:52] ✅ MQTT Connected successfully!
+[12:39:52] 📡 Command Topic: cupcarbon/session1058e14e8ddf/console/commands
+[12:39:52] 📨 Response Topic: cupcarbon/session1058e14e8ddf/console/responses
+{"clientId":"CupCarbonConsole_8bc852c6","status":"Console CupCarbonConsole_8bc852c6 connected","timestamp":1797748792869}
+[12:39:53] Status: {"clientId":"CupCarbonConsole_8bc852c6","status":"Console CupCarbonConsole_8bc852c6 connected","timestamp":1797748792869}
+Infinite Times!
+
+End of Simulation.
+17.877 sec
+Time: 19.9570 s
+Number of SENT messages: 500.0 [12020.0 Bytes]
+Number of RECEIVED messages: 2880.0 [68800.0  Bytes]
+Number of SENT & RECEIVED messages: 3380.0 [80820.0  Bytes]
+Number of ACK messages: 0.0 [0.0  Bytes]
+Number of LOST messages: 0.0 [0.0  Bytes]
+Number of Marked Sensors: 0
+Simulation stopped A
+

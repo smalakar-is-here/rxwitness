@@ -1,0 +1,19 @@
+CupCarbon v. Klaines 8.3
+----------------
+name:m0_off20_thr10_sig0
+zoom:2
+centerposition_la:23.78
+centerposition_lo:90.4
+map:1
+display_details:true
+draw_radio_links:true
+draw_sensor_arrows:true
+radio_links_color:2
+draw_marker_arrows:false
+display_rl_distance:false
+propagation:false
+display_marker_distance:false
+display_radio_messages:false
+draw_script_file_name:true
+display_print_messages:true
+display_all_routes:false

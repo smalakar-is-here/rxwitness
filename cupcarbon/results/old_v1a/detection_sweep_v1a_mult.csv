@@ -1,0 +1,6 @@
+run,mode,offset_m,thr_m,ranging_sigma_m,kv,simtime_s,status,attacker_checks,attacker_flag_rate,detecting_neighbours,detecting_ids,first_detection_s,nodes_confirming,honest_checks,false_positive_checks,false_positive_nodes,detected,confirmed
+m0_off50_thr30_sig0,0,50,30,0,2,20,ok,160,0.75,6,7 9 12 14 17 19,0.127,12,2432,0,0,1,1
+m0_off10_thr10_sig0,0,10,10,0,2,20,stopped,112,0.125,1,12,0.127,0,1687,0,0,1,0
+m0_off20_thr10_sig0,0,20,10,0,2,20,ok,160,0.75,6,7 9 12 14 17 19,0.127,12,2432,0,0,1,1
+m0_off50_thr10_sig0,0,50,10,0,2,20,ok,160,1.0,8,7 8 9 12 14 17 18 19,0.127,20,2432,0,0,1,1
+m1_off20_thr30_sig0,1,20,30,0,2,20,ok,160,0.0,0,,,0,2432,0,0,0,0
