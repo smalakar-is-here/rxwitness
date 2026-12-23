@@ -18,12 +18,13 @@ This repository holds the code, the pre-registration and the result tables for R
 | `src/a20_vm_prep.sh`, `a20_vm_fix.sh`, `a20_hz_kernel.py`, `a20_adapter.py`, `a20_reduce.py`, `a20_score.py` | A20: the public link-neighborhood Transformer pipeline of Hassanzadeh et al., run unchanged apart from the receiver-path fix and a probability adapter |
 | `src/a21_vehigan.py`, `a21_build_multi.py`, `a21_combine.py` | A21: VehiGAN (WGAN-GP sender-stream ensemble) with its data loader ported to NextGen, and the ensemble scorer |
 | `src/summarize_a8_a10.py`, `src/build_pool_kernel.sh` | A8/A10 summaries; builds a self-contained Kaggle kernel from `rxw_core.py`, `rxw_exp.py` and the named drivers |
-| `src/run_1billion_campaign.c` | Monte Carlo checks of the bounds T2$'$, T3, Remark 1 and a shared-erasure model ($10^9$ synthetic Poisson trials; Supplementary Section S-IX) |
+| `src/run_1billion_campaign.c` | Monte Carlo checks of the bounds T2$'$, T3, Remark 1 and a shared-erasure model ($10^9$ synthetic Poisson trials; Supplementary Section S-II) |
+| `src/mc_b1_fresh.py` | Fresh-seed rerun of the T3 framing check ($3\times10^9$ trials, numpy PCG64): `python src/mc_b1_fresh.py 20261223` |
 | `src/fetch.py` | Downloads the dataset archives from Zenodo and checks each against Zenodo's MD5 |
 | `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A13 summaries), plus `a14_scores.txt`, `a17_a18_scores.txt`, `a16_mc_t2p_2d.json`, `a19_mc_ranging.json`, `a20_scores.csv` and `a21_scores.csv` |
-| `results/montecarlo/` | Output of `run_1billion_campaign.c`: our run (`h200_*`, 16-core Xeon, gcc 13.3) and an independent run on another machine (`gemini_sandbox_*`) |
+| `results/montecarlo/` | Output of `run_1billion_campaign.c`: our run (`h200_*`, 16-core Xeon, gcc 13.3) and a second run on another machine (`gemini_sandbox_*`), which shares part of its random streams with the first and is therefore not independent. `b1_fresh_3e9.txt` is the output of `mc_b1_fresh.py`, with new seeds |
 | `results/runs/<run>/` | Per-seed raw outputs of every run (`*_main.csv`, `*_a3_main.csv`, colluder/loss CSVs, `*_data.json`, `*_overhead.json`) |
-| `cupcarbon/` | The CupCarbon 8.3 illustration (Supplementary Section S-III): SenScript sources (`scripts/`), the headless driver and generators (`tools/`), the generated projects (`sim/`), logs and `detection_sweep.csv` (`results/`) and the figures (`snapshots/`). See `cupcarbon/README.md` and `cupcarbon/SIM_REPORT.md` |
+| `cupcarbon/` | The CupCarbon 8.3 illustration mentioned in Section V of the paper: SenScript sources (`scripts/`), the headless driver and generators (`tools/`), the generated projects (`sim/`), logs and `detection_sweep.csv` (`results/`) and the figures (`snapshots/`). See `cupcarbon/README.md` and `cupcarbon/SIM_REPORT.md` |
 | `veremi-audit-repro/` | Our reproduction of the VeReMi audit (Muzammil, Zenodo 10.5281/zenodo.22397725): the VM scripts, the headline comparison tables and `REPRO_REPORT.md`. The audit's own code and the datasets are not redistributed; `vm_scripts/fetch_data.py` downloads them |
 | `SHA256SUMS` | Checksums of every file in this repository |
 

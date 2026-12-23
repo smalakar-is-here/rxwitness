@@ -1,0 +1,7 @@
+# python src/mc_b1_fresh.py 20261223  (3e9 trials, numpy PCG64, same inverse-CDF tables as run_1billion_campaign.c; university CPU VM, 2026-12-23)
+f=0 count=469024208 expected=469005550.2 z=0.94
+f=1 count=38726800 expected=38736493.7 z=-1.57
+f=2 count=2163040 expected=2163623.9 z=-0.40
+f=3 count=90923 expected=91161.3 z=-0.79
+f=4 count=3127 expected=3081.7 z=0.82
+f=5 count=82 expected=87.0 z=-0.53

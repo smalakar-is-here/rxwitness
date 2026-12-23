@@ -40,7 +40,7 @@ def g(df, sc, m):
     r = df[(df.scen == sc) & (df.family == fam) & (df.method == m) & ((df.subset == "all") if "subset" in df else True)]
     return float(r.auroc.iloc[0])
 ME = [("rxw", "RxWitness", BLUE, "o"), ("gbdt_rcv", "GBDT+rcv-dist", TEAL, "s"), ("lgbm", "LightGBM", RED, "^")]
-fig, axs = plt.subplots(1, 2, figsize=(3.5, 1.9), gridspec_kw={"width_ratios": [1, 1.15]})
+fig, axs = plt.subplots(1, 2, figsize=(3.5, 2.35), gridspec_kw={"width_ratios": [1, 1.15]})
 ax = axs[0]
 for sc, ls, lab in (("highway", "-", "highway"), ("urban", "--", "urban")):
     for m, mn, c, mk in ME:
@@ -50,12 +50,12 @@ ax.axhline(0.5, color=GREY, lw=0.6, ls=":")
 ax.set_xticks([0, 1]); ax.set_xticklabels(["2 AM\n(2–3 rx/msg)", "7 AM\n(43–57 rx/msg)"]); ax.set_xlim(-0.25, 1.25)
 ax.set_ylim(0.2, 1.0); ax.set_ylabel("AUROC, const. pos. offset"); ax.set_title("(a) traffic density", fontsize=7, loc="left")
 ax.plot([], [], color="k", ls="-", lw=1, label="highway"); ax.plot([], [], color="k", ls="--", lw=1, label="urban")
-ax.legend(frameon=False, fontsize=5.2, loc="lower center", ncol=2, handlelength=1.6, columnspacing=0.6, borderaxespad=0.1)
+ax.legend(frameon=False, fontsize=5.2, loc="upper center", bbox_to_anchor=(0.42, -0.24), ncol=2, handlelength=1.6, columnspacing=0.6)
 
 ax = axs[1]
-cells = [("rxw-a9-a3-highway-2", "_a3_main.csv", "dataset:constantPositionOffset", "rxw", "a3ref", "RxW, const. off.\n(hw, A3-ref)", BLUE, "o"),
-         ("rxw-a9-a3-urban-2", "_a3_main.csv", "dataset:randomPositionOffset", "rxw", "a3ref", "RxW, rand. off.\n(urban, A3-ref)", TEAL, "s"),
-         ("rxw-a9-highway-2-suddenstop", "_main.csv", "dataset:suddenStop", "lgbm", None, "LightGBM, sudden\nstop (hw)", RED, "^")]
+cells = [("rxw-a9-a3-highway-2", "_a3_main.csv", "dataset:constantPositionOffset", "rxw", "a3ref", "RxW, const. offset (hw, A3-ref)", BLUE, "o"),
+         ("rxw-a9-a3-urban-2", "_a3_main.csv", "dataset:randomPositionOffset", "rxw", "a3ref", "RxW, rand. offset (urban, A3-ref)", TEAL, "s"),
+         ("rxw-a9-highway-2-suddenstop", "_main.csv", "dataset:suddenStop", "lgbm", None, "LightGBM, sudden stop (hw)", RED, "^")]
 rows = []
 for k, suf, fm, m, proto, lab, c, mk in cells:
     f = [x for x in glob.glob(f"{R}/kaggle/{k}/results/*{suf}") if (suf != "_main.csv" or "_a3_" not in x)][0]
@@ -65,7 +65,7 @@ for k, suf, fm, m, proto, lab, c, mk in cells:
     rows.append(d.assign(cell=lab.replace("\n", " "))[["cell", "seed", "auroc", "tpr", "fpr"]])
 pd.concat(rows).to_csv(f"{R}/fig_dense_seeds_panel_b.csv", index=False)
 ax.set_xlabel("AUROC (per seed)"); ax.set_ylabel("TPR at 1% val. FPR (per seed)"); ax.set_ylim(-0.03, 1.0)
-ax.set_title("(b) five seeds", fontsize=7, loc="left"); ax.legend(frameon=False, fontsize=5.2, loc="center right", bbox_to_anchor=(1.02, 0.5), handletextpad=0.2)
+ax.set_title("(b) five seeds", fontsize=7, loc="left"); ax.legend(frameon=False, fontsize=5.2, loc="upper center", bbox_to_anchor=(0.45, -0.24), handletextpad=0.2)
 fig.tight_layout(w_pad=0.6); fig.savefig(f"{OUT}/fig_dense_seeds.pdf"); fig.savefig(f"{OUT}/fig_dense_seeds.png", dpi=200); plt.close(fig)
 print("figures done")
 
@@ -118,18 +118,18 @@ fig.tight_layout(); fig.savefig(f"{OUT}/fig_bound_ng_highway_2_s-1.pdf"); plt.cl
 
 # colluders, highway_2
 Cd = pd.read_csv(f"{R}/colluders.csv"); Cd = Cd[Cd.src == "ng_highway_2"]
-fig, axs = plt.subplots(1, 2, figsize=(3.5, 1.8))
+fig, axs = plt.subplots(1, 2, figsize=(3.5, 2.15))
 for d, c in ((50, BLUE), (100, RED)):
     s = Cd[(Cd["mode"] == "evasion") & (Cd.delta == d)].sort_values("f_trim")
     axs[0].plot(s.f_trim, s.count_rule, color=c, marker="s", ms=2.8, lw=1, label=f"count rule, $\\delta$={d} m")
     axs[0].plot(s.f_trim, s.rate, color=c, marker="o", ms=2.8, lw=0.8, ls="--", label=f"trimmed, $\\delta$={d} m")
 axs[0].set_xlabel("tolerance $f$"); axs[0].set_ylabel("evasion rate"); axs[0].set_ylim(-0.02, 1.05); axs[0].set_title("(a) evasion", fontsize=7, loc="left")
-axs[0].legend(frameon=False, fontsize=5, loc="lower right")
+axs[0].legend(frameon=False, fontsize=5, loc="upper center", bbox_to_anchor=(0.42, -0.34), ncol=2, handlelength=1.8, columnspacing=0.6)
 for f_, c in zip(range(4), cols):
     s = Cd[(Cd["mode"] == "framing") & (Cd.f_trim == f_)].sort_values("colluders")
     axs[1].plot(s.colluders, s.count_rule, color=c, marker="o", ms=2.8, lw=1, label=f"$f={f_}$")
 axs[1].set_xlabel("framing colluders $c$"); axs[1].set_ylabel("honest sender flagged"); axs[1].set_ylim(-0.02, 1.05)
-axs[1].set_title("(b) framing, count rule", fontsize=7, loc="left"); axs[1].legend(frameon=False, fontsize=5, loc="center right")
+axs[1].set_title("(b) framing, count rule", fontsize=7, loc="left"); axs[1].legend(frameon=False, fontsize=5, loc="upper center", bbox_to_anchor=(0.5, -0.34), ncol=2, handlelength=1.8, columnspacing=0.8)
 fig.tight_layout(w_pad=0.5); fig.savefig(f"{OUT}/fig_colluder_ng_highway_2.pdf"); plt.close(fig)
 
 # overhead
