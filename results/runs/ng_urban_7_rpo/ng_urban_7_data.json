@@ -2,7 +2,7 @@
  "scenario": "urban_7",
  "n_receptions": 6094061,
  "n_transmissions": 140930,
- "n_witness_rows": 14323926,
+ "n_witness_rows": 14237114,
  "n_senders": 1097,
  "Wmax": 477.24844528563483,
  "radius": 797.2484452856348,

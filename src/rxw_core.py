@@ -43,7 +43,7 @@ def parse_ng(zpath, max_files=None):
         names = [n for n in z.namelist() if n.endswith(".json")]
         if max_files: names = names[:max_files]
         for n in names:
-            rcv = os.path.basename(n)[:-5]
+            rcv = os.path.basename(n.replace("\\", "/"))[:-5]   # NextGen Test zips use Windows "\\" paths
             arr = json.loads(z.read(n))
             for r in arr:
                 R = r["receiver"]; S = r["sender"]

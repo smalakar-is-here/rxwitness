@@ -135,46 +135,46 @@
 | ng_highway_2 | dataset:suddenStop / all | RandomForest | 0.969 [0.940, 0.987] | 0.935 [0.878, 0.972] | 0.023 | 0.435 | 0.703 | 3 |
 | ng_highway_2 | dataset:suddenStop / all | LSTM | 0.949 [0.885, 0.985] | 0.915 [0.827, 0.963] | 0.066 | 0.425 | 0.607 | 3 |
 | ng_highway_2 | dataset:suddenStop / all | PAMPOS-style | 0.809 [0.773, 0.850] | 0.022 [0.009, 0.039] | 0.019 | 0.010 | 0.066 | 3 |
-| ng_urban_2 | dataset:constantPositionOffset / all | RxWitness | 0.853 [0.799, 0.885] | 1.000 [0.998, 1.000] | 1.000 | 0.030 | 0.100 | 3 |
-| ng_urban_2 | dataset:constantPositionOffset / all | RxWitness+GBDT | 0.685 [0.648, 0.719] | 0.554 [0.439, 0.720] | 0.348 | 0.046 | 0.155 | 3 |
-| ng_urban_2 | dataset:constantPositionOffset / all | RxW count rule | 0.795 [0.778, 0.812] | 0.888 [0.638, 1.000] | 0.708 | 0.063 | 0.188 | 3 |
-| ng_urban_2 | dataset:constantPositionOffset / all | Neighbour vote | 0.643 [0.611, 0.675] | 0.931 [0.816, 0.991] | 0.830 | 0.033 | 0.114 | 3 |
+| ng_urban_2 | dataset:constantPositionOffset / all | RxWitness | 0.874 [0.861, 0.886] | 0.255 [0.168, 0.326] | 0.007 | 0.528 | 0.803 | 3 |
+| ng_urban_2 | dataset:constantPositionOffset / all | RxWitness+GBDT | 0.910 [0.900, 0.919] | 0.458 [0.353, 0.559] | 0.008 | 0.641 | 0.867 | 3 |
+| ng_urban_2 | dataset:constantPositionOffset / all | RxW count rule | 0.796 [0.778, 0.813] | 0.209 [0.120, 0.291] | 0.007 | 0.489 | 0.775 | 3 |
+| ng_urban_2 | dataset:constantPositionOffset / all | Neighbour vote | 0.808 [0.792, 0.824] | 0.266 [0.175, 0.357] | 0.007 | 0.517 | 0.807 | 3 |
 | ng_urban_2 | dataset:constantPositionOffset / all | ART | 0.559 [0.534, 0.587] | 0.197 [0.169, 0.226] | 0.014 | 0.312 | 0.605 | 3 |
 | ng_urban_2 | dataset:constantPositionOffset / all | GBDT+rcv-dist | 0.764 [0.743, 0.783] | 0.230 [0.199, 0.263] | 0.017 | 0.324 | 0.615 | 3 |
 | ng_urban_2 | dataset:constantPositionOffset / all | CaTCH-style | 0.558 [0.532, 0.583] | 0.013 [0.005, 0.026] | 0.010 | 0.048 | 0.132 | 3 |
 | ng_urban_2 | dataset:constantPositionOffset / all | XGBoost | 0.499 [0.472, 0.524] | 0.017 [0.011, 0.023] | 0.017 | 0.036 | 0.103 | 3 |
 | ng_urban_2 | dataset:constantPositionOffset / all | LightGBM | 0.500 [0.470, 0.527] | 0.014 [0.008, 0.023] | 0.017 | 0.034 | 0.089 | 3 |
-| ng_urban_2 | dataset:constantPositionOffset / all | RandomForest | 0.502 [0.471, 0.531] | 0.017 [0.007, 0.027] | 0.019 | 0.025 | 0.093 | 3 |
-| ng_urban_2 | dataset:constantPositionOffset / all | LSTM | 0.498 [0.456, 0.530] | 0.017 [0.007, 0.036] | 0.023 | 0.030 | 0.091 | 3 |
+| ng_urban_2 | dataset:constantPositionOffset / all | RandomForest | 0.502 [0.472, 0.529] | 0.015 [0.007, 0.027] | 0.017 | 0.027 | 0.091 | 3 |
+| ng_urban_2 | dataset:constantPositionOffset / all | LSTM | 0.496 [0.455, 0.530] | 0.017 [0.008, 0.032] | 0.022 | 0.027 | 0.085 | 3 |
 | ng_urban_2 | dataset:constantPositionOffset / all | PAMPOS-style | 0.495 [0.473, 0.517] | 0.011 [0.007, 0.017] | 0.010 | 0.040 | 0.112 | 3 |
-| ng_urban_2 | dataset:constantSpeedOffset / all | RxWitness | 0.516 [0.485, 0.549] | 0.970 [0.887, 1.000] | 0.962 | 0.028 | 0.099 | 3 |
-| ng_urban_2 | dataset:constantSpeedOffset / all | RxWitness+GBDT | 1.000 [1.000, 1.000] | 0.994 [0.991, 0.997] | 0.009 | 0.758 | 0.923 | 3 |
-| ng_urban_2 | dataset:constantSpeedOffset / all | RxW count rule | 0.507 [0.491, 0.522] | 0.771 [0.290, 1.000] | 0.767 | 0.027 | 0.097 | 3 |
-| ng_urban_2 | dataset:constantSpeedOffset / all | Neighbour vote | 0.513 [0.477, 0.550] | 0.567 [0.411, 0.696] | 0.555 | 0.031 | 0.103 | 3 |
+| ng_urban_2 | dataset:constantSpeedOffset / all | RxWitness | 0.515 [0.484, 0.548] | 0.015 [0.003, 0.032] | 0.011 | 0.016 | 0.106 | 3 |
+| ng_urban_2 | dataset:constantSpeedOffset / all | RxWitness+GBDT | 1.000 [1.000, 1.000] | 0.995 [0.992, 0.996] | 0.009 | 0.755 | 0.922 | 3 |
+| ng_urban_2 | dataset:constantSpeedOffset / all | RxW count rule | 0.505 [0.490, 0.521] | 0.013 [0.003, 0.026] | 0.011 | 0.011 | 0.088 | 3 |
+| ng_urban_2 | dataset:constantSpeedOffset / all | Neighbour vote | 0.507 [0.493, 0.521] | 0.015 [0.005, 0.028] | 0.011 | 0.027 | 0.122 | 3 |
 | ng_urban_2 | dataset:constantSpeedOffset / all | ART | 0.499 [0.474, 0.526] | 0.012 [0.008, 0.016] | 0.014 | 0.027 | 0.096 | 3 |
 | ng_urban_2 | dataset:constantSpeedOffset / all | GBDT+rcv-dist | 1.000 [1.000, 1.000] | 0.994 [0.991, 0.996] | 0.008 | 0.769 | 0.927 | 3 |
 | ng_urban_2 | dataset:constantSpeedOffset / all | CaTCH-style | 0.968 [0.956, 0.978] | 0.591 [0.494, 0.686] | 0.009 | 0.630 | 0.879 | 3 |
 | ng_urban_2 | dataset:constantSpeedOffset / all | XGBoost | 1.000 [1.000, 1.000] | 0.993 [0.989, 0.995] | 0.008 | 0.775 | 0.929 | 3 |
 | ng_urban_2 | dataset:constantSpeedOffset / all | LightGBM | 1.000 [1.000, 1.000] | 0.994 [0.990, 0.997] | 0.008 | 0.775 | 0.929 | 3 |
-| ng_urban_2 | dataset:constantSpeedOffset / all | RandomForest | 1.000 [0.999, 1.000] | 0.991 [0.985, 0.995] | 0.009 | 0.751 | 0.920 | 3 |
-| ng_urban_2 | dataset:constantSpeedOffset / all | LSTM | 1.000 [1.000, 1.000] | 0.993 [0.988, 0.998] | 0.010 | 0.744 | 0.917 | 3 |
+| ng_urban_2 | dataset:constantSpeedOffset / all | RandomForest | 1.000 [0.999, 1.000] | 0.991 [0.985, 0.995] | 0.009 | 0.748 | 0.919 | 3 |
+| ng_urban_2 | dataset:constantSpeedOffset / all | LSTM | 1.000 [0.999, 1.000] | 0.992 [0.983, 0.997] | 0.009 | 0.754 | 0.921 | 3 |
 | ng_urban_2 | dataset:constantSpeedOffset / all | PAMPOS-style | 0.941 [0.932, 0.949] | 0.054 [0.009, 0.186] | 0.010 | 0.046 | 0.268 | 3 |
-| ng_urban_2 | dataset:positionMirroring / all | RxWitness | 0.520 [0.482, 0.560] | 1.000 [1.000, 1.000] | 1.000 | 0.029 | 0.097 | 3 |
-| ng_urban_2 | dataset:positionMirroring / all | RxWitness+GBDT | 0.766 [0.743, 0.785] | 0.347 [0.321, 0.387] | 0.043 | 0.188 | 0.474 | 3 |
-| ng_urban_2 | dataset:positionMirroring / all | RxW count rule | 0.534 [0.523, 0.546] | 0.734 [0.182, 1.000] | 0.710 | 0.031 | 0.112 | 3 |
-| ng_urban_2 | dataset:positionMirroring / all | Neighbour vote | 0.522 [0.484, 0.562] | 0.855 [0.583, 0.987] | 0.847 | 0.029 | 0.098 | 3 |
+| ng_urban_2 | dataset:positionMirroring / all | RxWitness | 0.577 [0.554, 0.598] | 0.015 [0.001, 0.035] | 0.015 | 0.037 | 0.101 | 3 |
+| ng_urban_2 | dataset:positionMirroring / all | RxWitness+GBDT | 0.805 [0.790, 0.821] | 0.361 [0.336, 0.390] | 0.024 | 0.304 | 0.622 | 3 |
+| ng_urban_2 | dataset:positionMirroring / all | RxW count rule | 0.535 [0.523, 0.547] | 0.013 [0.001, 0.032] | 0.015 | 0.028 | 0.090 | 3 |
+| ng_urban_2 | dataset:positionMirroring / all | Neighbour vote | 0.535 [0.524, 0.547] | 0.015 [0.002, 0.028] | 0.015 | 0.033 | 0.098 | 3 |
 | ng_urban_2 | dataset:positionMirroring / all | ART | 0.485 [0.459, 0.511] | 0.022 [0.013, 0.035] | 0.018 | 0.034 | 0.110 | 3 |
 | ng_urban_2 | dataset:positionMirroring / all | GBDT+rcv-dist | 0.802 [0.786, 0.819] | 0.378 [0.347, 0.403] | 0.028 | 0.276 | 0.592 | 3 |
 | ng_urban_2 | dataset:positionMirroring / all | CaTCH-style | 0.628 [0.608, 0.648] | 0.018 [0.008, 0.031] | 0.017 | 0.023 | 0.086 | 3 |
 | ng_urban_2 | dataset:positionMirroring / all | XGBoost | 0.801 [0.787, 0.816] | 0.370 [0.337, 0.408] | 0.024 | 0.311 | 0.632 | 3 |
 | ng_urban_2 | dataset:positionMirroring / all | LightGBM | 0.797 [0.781, 0.816] | 0.359 [0.331, 0.392] | 0.023 | 0.305 | 0.625 | 3 |
-| ng_urban_2 | dataset:positionMirroring / all | RandomForest | 0.772 [0.756, 0.789] | 0.317 [0.287, 0.348] | 0.023 | 0.285 | 0.602 | 3 |
+| ng_urban_2 | dataset:positionMirroring / all | RandomForest | 0.771 [0.756, 0.788] | 0.318 [0.284, 0.348] | 0.023 | 0.283 | 0.601 | 3 |
 | ng_urban_2 | dataset:positionMirroring / all | LSTM | 0.954 [0.946, 0.964] | 0.721 [0.692, 0.750] | 0.024 | 0.464 | 0.762 | 3 |
 | ng_urban_2 | dataset:positionMirroring / all | PAMPOS-style | 0.744 [0.728, 0.762] | 0.019 [0.010, 0.030] | 0.009 | 0.054 | 0.183 | 3 |
-| ng_urban_2 | dataset:randomPositionOffset / all | RxWitness | 0.903 [0.860, 0.927] | 1.000 [1.000, 1.000] | 1.000 | 0.028 | 0.094 | 3 |
-| ng_urban_2 | dataset:randomPositionOffset / all | RxWitness+GBDT | 1.000 [1.000, 1.000] | 1.000 [1.000, 1.000] | 0.030 | 0.487 | 0.775 | 3 |
-| ng_urban_2 | dataset:randomPositionOffset / all | RxW count rule | 0.844 [0.826, 0.861] | 0.921 [0.732, 1.000] | 0.710 | 0.059 | 0.189 | 3 |
-| ng_urban_2 | dataset:randomPositionOffset / all | Neighbour vote | 0.667 [0.634, 0.698] | 0.953 [0.853, 0.996] | 0.792 | 0.035 | 0.113 | 3 |
+| ng_urban_2 | dataset:randomPositionOffset / all | RxWitness | 0.919 [0.911, 0.928] | 0.243 [0.119, 0.342] | 0.010 | 0.394 | 0.697 | 3 |
+| ng_urban_2 | dataset:randomPositionOffset / all | RxWitness+GBDT | 1.000 [1.000, 1.000] | 0.999 [0.998, 1.000] | 0.008 | 0.780 | 0.928 | 3 |
+| ng_urban_2 | dataset:randomPositionOffset / all | RxW count rule | 0.845 [0.826, 0.861] | 0.160 [0.062, 0.257] | 0.010 | 0.301 | 0.592 | 3 |
+| ng_urban_2 | dataset:randomPositionOffset / all | Neighbour vote | 0.857 [0.840, 0.872] | 0.236 [0.124, 0.332] | 0.010 | 0.426 | 0.716 | 3 |
 | ng_urban_2 | dataset:randomPositionOffset / all | ART | 0.542 [0.517, 0.568] | 0.124 [0.105, 0.145] | 0.016 | 0.183 | 0.440 | 3 |
 | ng_urban_2 | dataset:randomPositionOffset / all | GBDT+rcv-dist | 1.000 [1.000, 1.000] | 0.998 [0.997, 0.999] | 0.008 | 0.781 | 0.928 | 3 |
 | ng_urban_2 | dataset:randomPositionOffset / all | CaTCH-style | 0.996 [0.995, 0.996] | 0.991 [0.990, 0.991] | 0.007 | 0.800 | 0.935 | 3 |
@@ -183,16 +183,16 @@
 | ng_urban_2 | dataset:randomPositionOffset / all | RandomForest | 1.000 [1.000, 1.000] | 0.996 [0.995, 0.998] | 0.008 | 0.775 | 0.926 | 3 |
 | ng_urban_2 | dataset:randomPositionOffset / all | LSTM | 1.000 [1.000, 1.000] | 0.997 [0.996, 0.999] | 0.007 | 0.794 | 0.933 | 3 |
 | ng_urban_2 | dataset:randomPositionOffset / all | PAMPOS-style | 0.981 [0.980, 0.983] | 0.979 [0.976, 0.981] | 0.011 | 0.717 | 0.901 | 3 |
-| ng_urban_2 | dataset:suddenStop / all | RxWitness | 0.902 [0.887, 0.914] | 0.995 [0.984, 1.000] | 0.972 | 0.017 | 0.061 | 3 |
-| ng_urban_2 | dataset:suddenStop / all | RxWitness+GBDT | 0.994 [0.991, 0.997] | 0.993 [0.988, 0.997] | 0.308 | 0.054 | 0.172 | 3 |
-| ng_urban_2 | dataset:suddenStop / all | RxW count rule | 0.884 [0.864, 0.900] | 0.995 [0.989, 0.999] | 0.999 | 0.017 | 0.059 | 3 |
-| ng_urban_2 | dataset:suddenStop / all | Neighbour vote | 0.871 [0.853, 0.886] | 0.989 [0.964, 1.000] | 0.915 | 0.019 | 0.065 | 3 |
+| ng_urban_2 | dataset:suddenStop / all | RxWitness | 0.938 [0.927, 0.947] | 0.782 [0.718, 0.833] | 0.013 | 0.526 | 0.800 | 3 |
+| ng_urban_2 | dataset:suddenStop / all | RxWitness+GBDT | 0.993 [0.989, 0.996] | 0.984 [0.976, 0.991] | 0.009 | 0.707 | 0.890 | 3 |
+| ng_urban_2 | dataset:suddenStop / all | RxW count rule | 0.917 [0.903, 0.929] | 0.748 [0.686, 0.804] | 0.013 | 0.508 | 0.791 | 3 |
+| ng_urban_2 | dataset:suddenStop / all | Neighbour vote | 0.922 [0.909, 0.933] | 0.784 [0.732, 0.821] | 0.013 | 0.536 | 0.805 | 3 |
 | ng_urban_2 | dataset:suddenStop / all | ART | 0.848 [0.822, 0.870] | 0.717 [0.678, 0.752] | 0.015 | 0.468 | 0.759 | 3 |
 | ng_urban_2 | dataset:suddenStop / all | GBDT+rcv-dist | 0.994 [0.991, 0.997] | 0.983 [0.974, 0.991] | 0.005 | 0.803 | 0.931 | 3 |
 | ng_urban_2 | dataset:suddenStop / all | CaTCH-style | 0.947 [0.922, 0.967] | 0.411 [0.274, 0.582] | 0.016 | 0.337 | 0.653 | 3 |
 | ng_urban_2 | dataset:suddenStop / all | XGBoost | 0.993 [0.990, 0.996] | 0.983 [0.974, 0.991] | 0.004 | 0.856 | 0.949 | 3 |
 | ng_urban_2 | dataset:suddenStop / all | LightGBM | 0.992 [0.988, 0.996] | 0.983 [0.974, 0.990] | 0.006 | 0.781 | 0.922 | 3 |
-| ng_urban_2 | dataset:suddenStop / all | RandomForest | 0.994 [0.990, 0.996] | 0.983 [0.974, 0.991] | 0.009 | 0.683 | 0.883 | 3 |
+| ng_urban_2 | dataset:suddenStop / all | RandomForest | 0.993 [0.989, 0.996] | 0.983 [0.974, 0.991] | 0.008 | 0.722 | 0.899 | 3 |
 | ng_urban_2 | dataset:suddenStop / all | LSTM | 0.993 [0.988, 0.996] | 0.984 [0.976, 0.991] | 0.012 | 0.621 | 0.853 | 3 |
 | ng_urban_2 | dataset:suddenStop / all | PAMPOS-style | 0.907 [0.895, 0.917] | 0.013 [0.007, 0.021] | 0.010 | 0.029 | 0.065 | 3 |
 
@@ -540,217 +540,217 @@
 | ng_highway_2 | replay / replay=5 | RandomForest | 0.629 [0.566, 0.696] | 0.175 [0.113, 0.263] | 0.015 | 0.215 | 0.504 | 3 |
 | ng_highway_2 | replay / replay=5 | LSTM | 0.781 [0.725, 0.841] | 0.435 [0.281, 0.624] | 0.056 | 0.223 | 0.470 | 3 |
 | ng_highway_2 | replay / replay=5 | PAMPOS-style | 0.664 [0.548, 0.777] | 0.104 [0.051, 0.208] | 0.012 | 0.185 | 0.466 | 3 |
-| ng_urban_2 | drift / all | RxWitness | 0.809 [0.792, 0.825] | 1.000 [0.998, 1.000] | 1.000 | 0.030 | 0.104 | 3 |
-| ng_urban_2 | drift / all | RxWitness+GBDT | 0.642 [0.602, 0.702] | 0.339 [0.280, 0.445] | 0.084 | 0.139 | 0.352 | 3 |
-| ng_urban_2 | drift / all | RxW count rule | 0.729 [0.708, 0.755] | 0.860 [0.554, 1.000] | 0.710 | 0.058 | 0.183 | 3 |
-| ng_urban_2 | drift / all | Neighbour vote | 0.586 [0.530, 0.643] | 0.910 [0.753, 0.997] | 0.841 | 0.032 | 0.113 | 3 |
+| ng_urban_2 | drift / all | RxWitness | 0.810 [0.793, 0.826] | 0.131 [0.066, 0.179] | 0.012 | 0.240 | 0.548 | 3 |
+| ng_urban_2 | drift / all | RxWitness+GBDT | 0.877 [0.866, 0.887] | 0.382 [0.315, 0.452] | 0.007 | 0.652 | 0.872 | 3 |
+| ng_urban_2 | drift / all | RxW count rule | 0.730 [0.710, 0.756] | 0.101 [0.052, 0.145] | 0.011 | 0.194 | 0.489 | 3 |
+| ng_urban_2 | drift / all | Neighbour vote | 0.738 [0.718, 0.763] | 0.122 [0.065, 0.187] | 0.010 | 0.279 | 0.556 | 3 |
 | ng_urban_2 | drift / all | ART | 0.524 [0.489, 0.559] | 0.123 [0.106, 0.148] | 0.012 | 0.241 | 0.545 | 3 |
 | ng_urban_2 | drift / all | GBDT+rcv-dist | 0.691 [0.671, 0.712] | 0.301 [0.281, 0.325] | 0.013 | 0.438 | 0.731 | 3 |
 | ng_urban_2 | drift / all | CaTCH-style | 0.582 [0.557, 0.608] | 0.016 [0.006, 0.027] | 0.015 | 0.037 | 0.131 | 3 |
 | ng_urban_2 | drift / all | XGBoost | 0.599 [0.570, 0.633] | 0.210 [0.194, 0.227] | 0.012 | 0.368 | 0.661 | 3 |
 | ng_urban_2 | drift / all | LightGBM | 0.603 [0.577, 0.632] | 0.209 [0.192, 0.226] | 0.011 | 0.396 | 0.691 | 3 |
-| ng_urban_2 | drift / all | RandomForest | 0.597 [0.566, 0.628] | 0.212 [0.196, 0.228] | 0.014 | 0.338 | 0.632 | 3 |
-| ng_urban_2 | drift / all | LSTM | 0.661 [0.645, 0.679] | 0.296 [0.277, 0.317] | 0.019 | 0.343 | 0.638 | 3 |
+| ng_urban_2 | drift / all | RandomForest | 0.597 [0.566, 0.628] | 0.212 [0.196, 0.228] | 0.014 | 0.338 | 0.633 | 3 |
+| ng_urban_2 | drift / all | LSTM | 0.660 [0.644, 0.679] | 0.294 [0.275, 0.317] | 0.019 | 0.346 | 0.641 | 3 |
 | ng_urban_2 | drift / all | PAMPOS-style | 0.595 [0.564, 0.620] | 0.012 [0.006, 0.019] | 0.010 | 0.047 | 0.126 | 3 |
-| ng_urban_2 | drift / drift=20 | RxWitness | 0.763 [0.744, 0.782] | 1.000 [0.999, 1.000] | 1.000 | 0.031 | 0.101 | 3 |
-| ng_urban_2 | drift / drift=20 | RxWitness+GBDT | 0.609 [0.563, 0.652] | 0.257 [0.189, 0.371] | 0.084 | 0.102 | 0.277 | 3 |
-| ng_urban_2 | drift / drift=20 | RxW count rule | 0.681 [0.652, 0.712] | 0.834 [0.469, 1.000] | 0.710 | 0.056 | 0.164 | 3 |
-| ng_urban_2 | drift / drift=20 | Neighbour vote | 0.549 [0.484, 0.616] | 0.882 [0.684, 0.994] | 0.841 | 0.031 | 0.109 | 3 |
+| ng_urban_2 | drift / drift=20 | RxWitness | 0.764 [0.745, 0.782] | 0.044 [0.008, 0.087] | 0.012 | 0.091 | 0.280 | 3 |
+| ng_urban_2 | drift / drift=20 | RxWitness+GBDT | 0.832 [0.817, 0.846] | 0.260 [0.197, 0.331] | 0.007 | 0.549 | 0.817 | 3 |
+| ng_urban_2 | drift / drift=20 | RxW count rule | 0.681 [0.653, 0.712] | 0.039 [0.010, 0.081] | 0.011 | 0.067 | 0.255 | 3 |
+| ng_urban_2 | drift / drift=20 | Neighbour vote | 0.686 [0.660, 0.715] | 0.047 [0.013, 0.084] | 0.010 | 0.130 | 0.346 | 3 |
 | ng_urban_2 | drift / drift=20 | ART | 0.509 [0.478, 0.541] | 0.077 [0.065, 0.093] | 0.012 | 0.175 | 0.413 | 3 |
 | ng_urban_2 | drift / drift=20 | GBDT+rcv-dist | 0.648 [0.616, 0.677] | 0.231 [0.213, 0.248] | 0.013 | 0.356 | 0.669 | 3 |
 | ng_urban_2 | drift / drift=20 | CaTCH-style | 0.526 [0.500, 0.554] | 0.016 [0.006, 0.031] | 0.015 | 0.031 | 0.063 | 3 |
 | ng_urban_2 | drift / drift=20 | XGBoost | 0.596 [0.555, 0.635] | 0.187 [0.163, 0.210] | 0.012 | 0.309 | 0.632 | 3 |
 | ng_urban_2 | drift / drift=20 | LightGBM | 0.596 [0.559, 0.628] | 0.185 [0.160, 0.208] | 0.011 | 0.336 | 0.660 | 3 |
-| ng_urban_2 | drift / drift=20 | RandomForest | 0.592 [0.551, 0.631] | 0.189 [0.166, 0.210] | 0.014 | 0.282 | 0.600 | 3 |
-| ng_urban_2 | drift / drift=20 | LSTM | 0.654 [0.633, 0.675] | 0.281 [0.256, 0.309] | 0.019 | 0.314 | 0.624 | 3 |
+| ng_urban_2 | drift / drift=20 | RandomForest | 0.592 [0.551, 0.631] | 0.189 [0.165, 0.210] | 0.014 | 0.282 | 0.601 | 3 |
+| ng_urban_2 | drift / drift=20 | LSTM | 0.653 [0.633, 0.675] | 0.279 [0.253, 0.310] | 0.019 | 0.317 | 0.626 | 3 |
 | ng_urban_2 | drift / drift=20 | PAMPOS-style | 0.572 [0.532, 0.616] | 0.013 [0.003, 0.025] | 0.010 | 0.051 | 0.122 | 3 |
-| ng_urban_2 | drift / drift=50 | RxWitness | 0.855 [0.837, 0.871] | 1.000 [0.997, 1.000] | 1.000 | 0.031 | 0.107 | 3 |
-| ng_urban_2 | drift / drift=50 | RxWitness+GBDT | 0.676 [0.617, 0.755] | 0.419 [0.346, 0.524] | 0.084 | 0.161 | 0.404 | 3 |
-| ng_urban_2 | drift / drift=50 | RxW count rule | 0.777 [0.754, 0.806] | 0.886 [0.628, 1.000] | 0.710 | 0.061 | 0.197 | 3 |
-| ng_urban_2 | drift / drift=50 | Neighbour vote | 0.622 [0.565, 0.680] | 0.938 [0.800, 1.000] | 0.841 | 0.035 | 0.120 | 3 |
+| ng_urban_2 | drift / drift=50 | RxWitness | 0.856 [0.838, 0.872] | 0.217 [0.125, 0.281] | 0.012 | 0.393 | 0.680 | 3 |
+| ng_urban_2 | drift / drift=50 | RxWitness+GBDT | 0.920 [0.910, 0.932] | 0.503 [0.436, 0.574] | 0.007 | 0.712 | 0.897 | 3 |
+| ng_urban_2 | drift / drift=50 | RxW count rule | 0.778 [0.754, 0.806] | 0.162 [0.091, 0.216] | 0.011 | 0.347 | 0.623 | 3 |
+| ng_urban_2 | drift / drift=50 | Neighbour vote | 0.789 [0.767, 0.814] | 0.195 [0.117, 0.290] | 0.010 | 0.403 | 0.679 | 3 |
 | ng_urban_2 | drift / drift=50 | ART | 0.539 [0.492, 0.587] | 0.169 [0.140, 0.208] | 0.012 | 0.322 | 0.615 | 3 |
 | ng_urban_2 | drift / drift=50 | GBDT+rcv-dist | 0.734 [0.714, 0.753] | 0.371 [0.334, 0.412] | 0.013 | 0.487 | 0.770 | 3 |
 | ng_urban_2 | drift / drift=50 | CaTCH-style | 0.638 [0.597, 0.670] | 0.015 [0.002, 0.032] | 0.015 | 0.037 | 0.083 | 3 |
 | ng_urban_2 | drift / drift=50 | XGBoost | 0.603 [0.573, 0.637] | 0.233 [0.214, 0.253] | 0.012 | 0.374 | 0.688 | 3 |
 | ng_urban_2 | drift / drift=50 | LightGBM | 0.610 [0.583, 0.641] | 0.233 [0.212, 0.254] | 0.011 | 0.405 | 0.716 | 3 |
-| ng_urban_2 | drift / drift=50 | RandomForest | 0.602 [0.570, 0.633] | 0.235 [0.214, 0.256] | 0.014 | 0.344 | 0.660 | 3 |
-| ng_urban_2 | drift / drift=50 | LSTM | 0.668 [0.645, 0.690] | 0.311 [0.284, 0.337] | 0.019 | 0.341 | 0.652 | 3 |
+| ng_urban_2 | drift / drift=50 | RandomForest | 0.602 [0.570, 0.633] | 0.236 [0.215, 0.257] | 0.014 | 0.345 | 0.661 | 3 |
+| ng_urban_2 | drift / drift=50 | LSTM | 0.668 [0.644, 0.691] | 0.309 [0.283, 0.336] | 0.019 | 0.343 | 0.656 | 3 |
 | ng_urban_2 | drift / drift=50 | PAMPOS-style | 0.618 [0.587, 0.653] | 0.011 [0.005, 0.018] | 0.010 | 0.034 | 0.122 | 3 |
-| ng_urban_2 | offset / all | RxWitness | 0.784 [0.741, 0.816] | 0.997 [0.985, 1.000] | 1.000 | 0.030 | 0.104 | 3 |
-| ng_urban_2 | offset / all | RxWitness+GBDT | 0.706 [0.648, 0.750] | 0.757 [0.647, 0.852] | 0.531 | 0.039 | 0.139 | 3 |
-| ng_urban_2 | offset / all | RxW count rule | 0.771 [0.745, 0.799] | 0.877 [0.593, 1.000] | 0.710 | 0.054 | 0.186 | 3 |
-| ng_urban_2 | offset / all | Neighbour vote | 0.690 [0.635, 0.743] | 0.902 [0.754, 0.993] | 0.789 | 0.033 | 0.117 | 3 |
+| ng_urban_2 | offset / all | RxWitness | 0.822 [0.788, 0.853] | 0.358 [0.266, 0.432] | 0.012 | 0.385 | 0.767 | 3 |
+| ng_urban_2 | offset / all | RxWitness+GBDT | 0.820 [0.782, 0.850] | 0.420 [0.333, 0.489] | 0.009 | 0.535 | 0.834 | 3 |
+| ng_urban_2 | offset / all | RxW count rule | 0.771 [0.746, 0.799] | 0.315 [0.217, 0.396] | 0.011 | 0.347 | 0.748 | 3 |
+| ng_urban_2 | offset / all | Neighbour vote | 0.773 [0.749, 0.801] | 0.364 [0.276, 0.449] | 0.011 | 0.422 | 0.775 | 3 |
 | ng_urban_2 | offset / all | ART | 0.610 [0.571, 0.652] | 0.284 [0.241, 0.334] | 0.012 | 0.370 | 0.716 | 3 |
 | ng_urban_2 | offset / all | GBDT+rcv-dist | 0.659 [0.627, 0.693] | 0.275 [0.234, 0.323] | 0.011 | 0.387 | 0.740 | 3 |
 | ng_urban_2 | offset / all | CaTCH-style | 0.598 [0.570, 0.627] | 0.010 [0.003, 0.017] | 0.008 | 0.045 | 0.148 | 3 |
 | ng_urban_2 | offset / all | XGBoost | 0.490 [0.466, 0.519] | 0.011 [0.005, 0.018] | 0.011 | 0.018 | 0.122 | 3 |
 | ng_urban_2 | offset / all | LightGBM | 0.491 [0.466, 0.519] | 0.012 [0.005, 0.019] | 0.012 | 0.023 | 0.131 | 3 |
-| ng_urban_2 | offset / all | RandomForest | 0.493 [0.460, 0.523] | 0.009 [0.003, 0.017] | 0.010 | 0.014 | 0.146 | 3 |
-| ng_urban_2 | offset / all | LSTM | 0.503 [0.474, 0.534] | 0.008 [0.004, 0.011] | 0.007 | 0.025 | 0.108 | 3 |
+| ng_urban_2 | offset / all | RandomForest | 0.493 [0.461, 0.522] | 0.010 [0.003, 0.019] | 0.010 | 0.010 | 0.149 | 3 |
+| ng_urban_2 | offset / all | LSTM | 0.503 [0.474, 0.534] | 0.008 [0.004, 0.011] | 0.007 | 0.025 | 0.107 | 3 |
 | ng_urban_2 | offset / all | PAMPOS-style | 0.508 [0.476, 0.537] | 0.011 [0.006, 0.017] | 0.010 | 0.031 | 0.103 | 3 |
-| ng_urban_2 | offset / offset=10 | RxWitness | 0.656 [0.598, 0.712] | 1.000 [0.997, 1.000] | 1.000 | 0.032 | 0.101 | 3 |
-| ng_urban_2 | offset / offset=10 | RxWitness+GBDT | 0.520 [0.372, 0.643] | 0.562 [0.309, 0.755] | 0.531 | 0.034 | 0.104 | 3 |
-| ng_urban_2 | offset / offset=10 | RxW count rule | 0.608 [0.559, 0.658] | 0.792 [0.321, 1.000] | 0.710 | 0.053 | 0.151 | 3 |
-| ng_urban_2 | offset / offset=10 | Neighbour vote | 0.512 [0.388, 0.623] | 0.787 [0.422, 0.989] | 0.789 | 0.032 | 0.098 | 3 |
+| ng_urban_2 | offset / offset=10 | RxWitness | 0.656 [0.597, 0.711] | 0.010 [0.000, 0.027] | 0.012 | 0.015 | 0.092 | 3 |
+| ng_urban_2 | offset / offset=10 | RxWitness+GBDT | 0.651 [0.574, 0.718] | 0.042 [0.012, 0.084] | 0.009 | 0.127 | 0.338 | 3 |
+| ng_urban_2 | offset / offset=10 | RxW count rule | 0.607 [0.559, 0.658] | 0.016 [0.002, 0.034] | 0.011 | 0.027 | 0.139 | 3 |
+| ng_urban_2 | offset / offset=10 | Neighbour vote | 0.608 [0.560, 0.655] | 0.025 [0.002, 0.055] | 0.011 | 0.045 | 0.190 | 3 |
 | ng_urban_2 | offset / offset=10 | ART | 0.505 [0.449, 0.561] | 0.040 [0.027, 0.060] | 0.012 | 0.102 | 0.275 | 3 |
 | ng_urban_2 | offset / offset=10 | GBDT+rcv-dist | 0.523 [0.438, 0.613] | 0.030 [0.015, 0.062] | 0.011 | 0.107 | 0.244 | 3 |
 | ng_urban_2 | offset / offset=10 | CaTCH-style | 0.503 [0.417, 0.578] | 0.007 [0.000, 0.026] | 0.008 | 0.015 | 0.072 | 3 |
 | ng_urban_2 | offset / offset=10 | XGBoost | 0.495 [0.410, 0.580] | 0.013 [0.004, 0.046] | 0.011 | 0.058 | 0.138 | 3 |
 | ng_urban_2 | offset / offset=10 | LightGBM | 0.497 [0.415, 0.581] | 0.014 [0.004, 0.047] | 0.012 | 0.055 | 0.137 | 3 |
-| ng_urban_2 | offset / offset=10 | RandomForest | 0.506 [0.439, 0.584] | 0.012 [0.001, 0.057] | 0.010 | 0.060 | 0.128 | 3 |
+| ng_urban_2 | offset / offset=10 | RandomForest | 0.505 [0.437, 0.585] | 0.012 [0.001, 0.060] | 0.010 | 0.063 | 0.134 | 3 |
 | ng_urban_2 | offset / offset=10 | LSTM | 0.505 [0.411, 0.595] | 0.008 [0.002, 0.017] | 0.007 | 0.042 | 0.132 | 3 |
 | ng_urban_2 | offset / offset=10 | PAMPOS-style | 0.522 [0.448, 0.586] | 0.010 [0.003, 0.027] | 0.010 | 0.030 | 0.100 | 3 |
-| ng_urban_2 | offset / offset=100 | RxWitness | 0.901 [0.828, 0.939] | 0.999 [0.994, 1.000] | 1.000 | 0.032 | 0.107 | 3 |
-| ng_urban_2 | offset / offset=100 | RxWitness+GBDT | 0.808 [0.763, 0.851] | 0.892 [0.800, 0.958] | 0.531 | 0.053 | 0.168 | 3 |
-| ng_urban_2 | offset / offset=100 | RxW count rule | 0.858 [0.805, 0.896] | 0.930 [0.738, 1.000] | 0.710 | 0.074 | 0.216 | 3 |
-| ng_urban_2 | offset / offset=100 | Neighbour vote | 0.759 [0.699, 0.814] | 0.967 [0.877, 1.000] | 0.789 | 0.040 | 0.130 | 3 |
+| ng_urban_2 | offset / offset=100 | RxWitness | 0.925 [0.903, 0.945] | 0.515 [0.337, 0.649] | 0.012 | 0.596 | 0.856 | 3 |
+| ng_urban_2 | offset / offset=100 | RxWitness+GBDT | 0.933 [0.914, 0.950] | 0.607 [0.495, 0.705] | 0.009 | 0.690 | 0.902 | 3 |
+| ng_urban_2 | offset / offset=100 | RxW count rule | 0.859 [0.805, 0.896] | 0.419 [0.228, 0.574] | 0.011 | 0.546 | 0.834 | 3 |
+| ng_urban_2 | offset / offset=100 | Neighbour vote | 0.862 [0.809, 0.898] | 0.506 [0.345, 0.631] | 0.011 | 0.596 | 0.860 | 3 |
 | ng_urban_2 | offset / offset=100 | ART | 0.597 [0.534, 0.654] | 0.328 [0.262, 0.419] | 0.012 | 0.462 | 0.773 | 3 |
 | ng_urban_2 | offset / offset=100 | GBDT+rcv-dist | 0.719 [0.677, 0.770] | 0.323 [0.263, 0.408] | 0.011 | 0.497 | 0.790 | 3 |
 | ng_urban_2 | offset / offset=100 | CaTCH-style | 0.597 [0.540, 0.653] | 0.011 [0.001, 0.030] | 0.008 | 0.049 | 0.153 | 3 |
 | ng_urban_2 | offset / offset=100 | XGBoost | 0.495 [0.436, 0.546] | 0.008 [0.002, 0.020] | 0.011 | 0.024 | 0.077 | 3 |
 | ng_urban_2 | offset / offset=100 | LightGBM | 0.496 [0.449, 0.541] | 0.008 [0.002, 0.021] | 0.012 | 0.029 | 0.084 | 3 |
-| ng_urban_2 | offset / offset=100 | RandomForest | 0.496 [0.436, 0.546] | 0.007 [0.000, 0.038] | 0.010 | 0.031 | 0.070 | 3 |
+| ng_urban_2 | offset / offset=100 | RandomForest | 0.496 [0.437, 0.546] | 0.007 [0.000, 0.038] | 0.010 | 0.030 | 0.071 | 3 |
 | ng_urban_2 | offset / offset=100 | LSTM | 0.506 [0.440, 0.588] | 0.011 [0.003, 0.029] | 0.007 | 0.028 | 0.155 | 3 |
 | ng_urban_2 | offset / offset=100 | PAMPOS-style | 0.509 [0.463, 0.558] | 0.011 [0.005, 0.021] | 0.010 | 0.041 | 0.126 | 3 |
-| ng_urban_2 | offset / offset=20 | RxWitness | 0.775 [0.725, 0.814] | 1.000 [0.998, 1.000] | 1.000 | 0.029 | 0.101 | 3 |
-| ng_urban_2 | offset / offset=20 | RxWitness+GBDT | 0.548 [0.416, 0.656] | 0.598 [0.369, 0.801] | 0.531 | 0.032 | 0.110 | 3 |
-| ng_urban_2 | offset / offset=20 | RxW count rule | 0.694 [0.641, 0.761] | 0.855 [0.507, 1.000] | 0.710 | 0.055 | 0.177 | 3 |
-| ng_urban_2 | offset / offset=20 | Neighbour vote | 0.551 [0.437, 0.674] | 0.835 [0.542, 0.999] | 0.789 | 0.031 | 0.105 | 3 |
+| ng_urban_2 | offset / offset=20 | RxWitness | 0.777 [0.727, 0.816] | 0.037 [0.005, 0.086] | 0.012 | 0.075 | 0.258 | 3 |
+| ng_urban_2 | offset / offset=20 | RxWitness+GBDT | 0.765 [0.720, 0.808] | 0.129 [0.060, 0.202] | 0.009 | 0.284 | 0.610 | 3 |
+| ng_urban_2 | offset / offset=20 | RxW count rule | 0.695 [0.643, 0.761] | 0.036 [0.008, 0.076] | 0.011 | 0.075 | 0.273 | 3 |
+| ng_urban_2 | offset / offset=20 | Neighbour vote | 0.697 [0.645, 0.760] | 0.053 [0.011, 0.120] | 0.011 | 0.097 | 0.334 | 3 |
 | ng_urban_2 | offset / offset=20 | ART | 0.511 [0.453, 0.562] | 0.072 [0.053, 0.093] | 0.012 | 0.137 | 0.407 | 3 |
 | ng_urban_2 | offset / offset=20 | GBDT+rcv-dist | 0.533 [0.491, 0.579] | 0.054 [0.037, 0.073] | 0.011 | 0.122 | 0.362 | 3 |
 | ng_urban_2 | offset / offset=20 | CaTCH-style | 0.531 [0.459, 0.598] | 0.012 [0.000, 0.034] | 0.008 | 0.034 | 0.131 | 3 |
 | ng_urban_2 | offset / offset=20 | XGBoost | 0.464 [0.413, 0.519] | 0.007 [0.002, 0.024] | 0.011 | 0.019 | 0.073 | 3 |
 | ng_urban_2 | offset / offset=20 | LightGBM | 0.468 [0.421, 0.513] | 0.007 [0.002, 0.020] | 0.012 | 0.017 | 0.067 | 3 |
-| ng_urban_2 | offset / offset=20 | RandomForest | 0.474 [0.423, 0.524] | 0.004 [0.000, 0.019] | 0.010 | 0.014 | 0.047 | 3 |
-| ng_urban_2 | offset / offset=20 | LSTM | 0.513 [0.407, 0.610] | 0.011 [0.001, 0.023] | 0.007 | 0.029 | 0.163 | 3 |
+| ng_urban_2 | offset / offset=20 | RandomForest | 0.476 [0.429, 0.526] | 0.004 [0.000, 0.020] | 0.010 | 0.014 | 0.047 | 3 |
+| ng_urban_2 | offset / offset=20 | LSTM | 0.513 [0.407, 0.610] | 0.011 [0.001, 0.023] | 0.007 | 0.029 | 0.162 | 3 |
 | ng_urban_2 | offset / offset=20 | PAMPOS-style | 0.505 [0.448, 0.552] | 0.013 [0.004, 0.029] | 0.010 | 0.036 | 0.126 | 3 |
-| ng_urban_2 | offset / offset=200 | RxWitness | 0.806 [0.712, 0.873] | 1.000 [0.997, 1.000] | 1.000 | 0.033 | 0.105 | 3 |
-| ng_urban_2 | offset / offset=200 | RxWitness+GBDT | 0.906 [0.876, 0.932] | 0.957 [0.917, 0.986] | 0.531 | 0.059 | 0.176 | 3 |
-| ng_urban_2 | offset / offset=200 | RxW count rule | 0.920 [0.878, 0.952] | 0.951 [0.798, 1.000] | 0.710 | 0.080 | 0.221 | 3 |
-| ng_urban_2 | offset / offset=200 | Neighbour vote | 0.876 [0.848, 0.906] | 0.995 [0.979, 1.000] | 0.789 | 0.042 | 0.132 | 3 |
+| ng_urban_2 | offset / offset=200 | RxWitness | 0.956 [0.938, 0.970] | 0.749 [0.578, 0.853] | 0.012 | 0.699 | 0.895 | 3 |
+| ng_urban_2 | offset / offset=200 | RxWitness+GBDT | 0.962 [0.941, 0.976] | 0.799 [0.694, 0.880] | 0.009 | 0.753 | 0.922 | 3 |
+| ng_urban_2 | offset / offset=200 | RxW count rule | 0.920 [0.878, 0.952] | 0.668 [0.441, 0.804] | 0.011 | 0.687 | 0.888 | 3 |
+| ng_urban_2 | offset / offset=200 | Neighbour vote | 0.924 [0.882, 0.955] | 0.772 [0.644, 0.864] | 0.011 | 0.709 | 0.901 | 3 |
 | ng_urban_2 | offset / offset=200 | ART | 0.747 [0.676, 0.798] | 0.561 [0.474, 0.630] | 0.012 | 0.613 | 0.851 | 3 |
 | ng_urban_2 | offset / offset=200 | GBDT+rcv-dist | 0.818 [0.787, 0.855] | 0.555 [0.474, 0.624] | 0.011 | 0.646 | 0.864 | 3 |
 | ng_urban_2 | offset / offset=200 | CaTCH-style | 0.709 [0.630, 0.763] | 0.010 [0.000, 0.024] | 0.008 | 0.058 | 0.124 | 3 |
 | ng_urban_2 | offset / offset=200 | XGBoost | 0.490 [0.438, 0.558] | 0.011 [0.001, 0.047] | 0.011 | 0.047 | 0.106 | 3 |
 | ng_urban_2 | offset / offset=200 | LightGBM | 0.491 [0.440, 0.556] | 0.012 [0.001, 0.052] | 0.012 | 0.049 | 0.109 | 3 |
-| ng_urban_2 | offset / offset=200 | RandomForest | 0.495 [0.435, 0.561] | 0.010 [0.001, 0.049] | 0.010 | 0.054 | 0.115 | 3 |
+| ng_urban_2 | offset / offset=200 | RandomForest | 0.495 [0.432, 0.561] | 0.010 [0.000, 0.051] | 0.010 | 0.054 | 0.112 | 3 |
 | ng_urban_2 | offset / offset=200 | LSTM | 0.536 [0.457, 0.640] | 0.007 [0.001, 0.030] | 0.007 | 0.033 | 0.110 | 3 |
 | ng_urban_2 | offset / offset=200 | PAMPOS-style | 0.516 [0.455, 0.576] | 0.008 [0.003, 0.018] | 0.010 | 0.022 | 0.085 | 3 |
-| ng_urban_2 | offset / offset=300 | RxWitness | 0.887 [0.820, 0.932] | 0.980 [0.907, 1.000] | 1.000 | 0.031 | 0.107 | 3 |
-| ng_urban_2 | offset / offset=300 | RxWitness+GBDT | 0.959 [0.928, 0.976] | 0.985 [0.962, 0.995] | 0.531 | 0.058 | 0.186 | 3 |
-| ng_urban_2 | offset / offset=300 | RxW count rule | 0.963 [0.941, 0.978] | 0.980 [0.908, 1.000] | 0.710 | 0.084 | 0.234 | 3 |
-| ng_urban_2 | offset / offset=300 | Neighbour vote | 0.947 [0.923, 0.965] | 0.999 [0.995, 1.000] | 0.789 | 0.041 | 0.136 | 3 |
+| ng_urban_2 | offset / offset=300 | RxWitness | 0.974 [0.959, 0.986] | 0.887 [0.811, 0.943] | 0.012 | 0.719 | 0.912 | 3 |
+| ng_urban_2 | offset / offset=300 | RxWitness+GBDT | 0.981 [0.966, 0.990] | 0.920 [0.878, 0.950] | 0.009 | 0.769 | 0.933 | 3 |
+| ng_urban_2 | offset / offset=300 | RxW count rule | 0.963 [0.941, 0.978] | 0.828 [0.686, 0.923] | 0.011 | 0.713 | 0.910 | 3 |
+| ng_urban_2 | offset / offset=300 | Neighbour vote | 0.966 [0.946, 0.981] | 0.909 [0.852, 0.948] | 0.011 | 0.731 | 0.916 | 3 |
 | ng_urban_2 | offset / offset=300 | ART | 0.885 [0.821, 0.935] | 0.766 [0.666, 0.838] | 0.012 | 0.667 | 0.889 | 3 |
 | ng_urban_2 | offset / offset=300 | GBDT+rcv-dist | 0.898 [0.855, 0.936] | 0.762 [0.660, 0.835] | 0.011 | 0.697 | 0.899 | 3 |
 | ng_urban_2 | offset / offset=300 | CaTCH-style | 0.823 [0.777, 0.858] | 0.006 [0.000, 0.020] | 0.008 | 0.022 | 0.079 | 3 |
 | ng_urban_2 | offset / offset=300 | XGBoost | 0.498 [0.440, 0.561] | 0.013 [0.002, 0.034] | 0.011 | 0.041 | 0.128 | 3 |
 | ng_urban_2 | offset / offset=300 | LightGBM | 0.503 [0.446, 0.567] | 0.013 [0.004, 0.028] | 0.012 | 0.040 | 0.131 | 3 |
-| ng_urban_2 | offset / offset=300 | RandomForest | 0.502 [0.431, 0.577] | 0.013 [0.003, 0.033] | 0.010 | 0.043 | 0.153 | 3 |
+| ng_urban_2 | offset / offset=300 | RandomForest | 0.504 [0.433, 0.578] | 0.013 [0.002, 0.033] | 0.010 | 0.043 | 0.145 | 3 |
 | ng_urban_2 | offset / offset=300 | LSTM | 0.480 [0.422, 0.556] | 0.006 [0.000, 0.021] | 0.007 | 0.039 | 0.089 | 3 |
 | ng_urban_2 | offset / offset=300 | PAMPOS-style | 0.493 [0.453, 0.540] | 0.009 [0.003, 0.024] | 0.010 | 0.036 | 0.106 | 3 |
-| ng_urban_2 | offset / offset=5 | RxWitness | 0.569 [0.476, 0.670] | 1.000 [0.995, 1.000] | 1.000 | 0.030 | 0.101 | 3 |
-| ng_urban_2 | offset / offset=5 | RxWitness+GBDT | 0.499 [0.420, 0.578] | 0.528 [0.363, 0.727] | 0.531 | 0.031 | 0.098 | 3 |
-| ng_urban_2 | offset / offset=5 | RxW count rule | 0.544 [0.498, 0.588] | 0.724 [0.134, 1.000] | 0.710 | 0.035 | 0.110 | 3 |
-| ng_urban_2 | offset / offset=5 | Neighbour vote | 0.508 [0.419, 0.612] | 0.788 [0.501, 0.992] | 0.789 | 0.031 | 0.099 | 3 |
+| ng_urban_2 | offset / offset=5 | RxWitness | 0.569 [0.477, 0.669] | 0.015 [0.000, 0.057] | 0.012 | 0.025 | 0.107 | 3 |
+| ng_urban_2 | offset / offset=5 | RxWitness+GBDT | 0.546 [0.469, 0.635] | 0.019 [0.001, 0.067] | 0.009 | 0.047 | 0.165 | 3 |
+| ng_urban_2 | offset / offset=5 | RxW count rule | 0.543 [0.499, 0.586] | 0.015 [0.000, 0.055] | 0.011 | 0.026 | 0.111 | 3 |
+| ng_urban_2 | offset / offset=5 | Neighbour vote | 0.543 [0.500, 0.585] | 0.016 [0.000, 0.060] | 0.011 | 0.033 | 0.116 | 3 |
 | ng_urban_2 | offset / offset=5 | ART | 0.492 [0.435, 0.548] | 0.021 [0.012, 0.031] | 0.012 | 0.046 | 0.165 | 3 |
 | ng_urban_2 | offset / offset=5 | GBDT+rcv-dist | 0.493 [0.419, 0.564] | 0.016 [0.004, 0.031] | 0.011 | 0.037 | 0.140 | 3 |
 | ng_urban_2 | offset / offset=5 | CaTCH-style | 0.493 [0.441, 0.552] | 0.013 [0.002, 0.030] | 0.008 | 0.041 | 0.161 | 3 |
 | ng_urban_2 | offset / offset=5 | XGBoost | 0.504 [0.459, 0.558] | 0.013 [0.003, 0.039] | 0.011 | 0.029 | 0.117 | 3 |
 | ng_urban_2 | offset / offset=5 | LightGBM | 0.497 [0.448, 0.555] | 0.014 [0.003, 0.042] | 0.012 | 0.032 | 0.119 | 3 |
-| ng_urban_2 | offset / offset=5 | RandomForest | 0.497 [0.421, 0.586] | 0.013 [0.002, 0.043] | 0.010 | 0.035 | 0.114 | 3 |
+| ng_urban_2 | offset / offset=5 | RandomForest | 0.499 [0.426, 0.584] | 0.012 [0.001, 0.045] | 0.010 | 0.033 | 0.104 | 3 |
 | ng_urban_2 | offset / offset=5 | LSTM | 0.493 [0.419, 0.559] | 0.007 [0.000, 0.016] | 0.007 | 0.024 | 0.103 | 3 |
 | ng_urban_2 | offset / offset=5 | PAMPOS-style | 0.505 [0.451, 0.576] | 0.012 [0.004, 0.030] | 0.010 | 0.039 | 0.111 | 3 |
-| ng_urban_2 | offset / offset=50 | RxWitness | 0.885 [0.853, 0.909] | 1.000 [1.000, 1.000] | 1.000 | 0.031 | 0.100 | 3 |
-| ng_urban_2 | offset / offset=50 | RxWitness+GBDT | 0.677 [0.609, 0.759] | 0.757 [0.638, 0.893] | 0.531 | 0.044 | 0.135 | 3 |
-| ng_urban_2 | offset / offset=50 | RxW count rule | 0.792 [0.730, 0.851] | 0.906 [0.666, 1.000] | 0.710 | 0.072 | 0.188 | 3 |
-| ng_urban_2 | offset / offset=50 | Neighbour vote | 0.657 [0.591, 0.723] | 0.941 [0.790, 1.000] | 0.789 | 0.037 | 0.116 | 3 |
+| ng_urban_2 | offset / offset=50 | RxWitness | 0.885 [0.855, 0.909] | 0.234 [0.116, 0.364] | 0.012 | 0.432 | 0.685 | 3 |
+| ng_urban_2 | offset / offset=50 | RxWitness+GBDT | 0.885 [0.851, 0.911] | 0.367 [0.272, 0.469] | 0.009 | 0.586 | 0.820 | 3 |
+| ng_urban_2 | offset / offset=50 | RxW count rule | 0.792 [0.731, 0.850] | 0.171 [0.077, 0.302] | 0.011 | 0.378 | 0.631 | 3 |
+| ng_urban_2 | offset / offset=50 | Neighbour vote | 0.796 [0.734, 0.852] | 0.210 [0.114, 0.314] | 0.011 | 0.419 | 0.671 | 3 |
 | ng_urban_2 | offset / offset=50 | ART | 0.512 [0.443, 0.584] | 0.156 [0.119, 0.203] | 0.012 | 0.309 | 0.592 | 3 |
 | ng_urban_2 | offset / offset=50 | GBDT+rcv-dist | 0.609 [0.550, 0.650] | 0.145 [0.115, 0.178] | 0.011 | 0.334 | 0.602 | 3 |
 | ng_urban_2 | offset / offset=50 | CaTCH-style | 0.508 [0.441, 0.568] | 0.007 [0.000, 0.021] | 0.008 | 0.020 | 0.068 | 3 |
 | ng_urban_2 | offset / offset=50 | XGBoost | 0.483 [0.419, 0.554] | 0.010 [0.001, 0.038] | 0.011 | 0.028 | 0.084 | 3 |
 | ng_urban_2 | offset / offset=50 | LightGBM | 0.484 [0.427, 0.546] | 0.012 [0.003, 0.043] | 0.012 | 0.034 | 0.102 | 3 |
-| ng_urban_2 | offset / offset=50 | RandomForest | 0.479 [0.414, 0.543] | 0.008 [0.001, 0.019] | 0.010 | 0.031 | 0.097 | 3 |
+| ng_urban_2 | offset / offset=50 | RandomForest | 0.479 [0.415, 0.544] | 0.009 [0.001, 0.025] | 0.010 | 0.033 | 0.103 | 3 |
 | ng_urban_2 | offset / offset=50 | LSTM | 0.490 [0.406, 0.558] | 0.004 [0.000, 0.010] | 0.007 | 0.027 | 0.066 | 3 |
 | ng_urban_2 | offset / offset=50 | PAMPOS-style | 0.507 [0.448, 0.579] | 0.012 [0.004, 0.025] | 0.010 | 0.043 | 0.111 | 3 |
-| ng_urban_2 | power / power0.5|offset=100 | RxWitness | 0.968 [0.916, 0.990] | 1.000 [1.000, 1.000] | 1.000 | 0.023 | 0.079 | 3 |
-| ng_urban_2 | power / power0.5|offset=100 | RxWitness+GBDT | 0.917 [0.880, 0.946] | 0.995 [0.983, 1.000] | 0.580 | 0.039 | 0.130 | 3 |
-| ng_urban_2 | power / power0.5|offset=100 | RxW count rule | 0.944 [0.895, 0.977] | 0.968 [0.855, 1.000] | 0.710 | 0.059 | 0.175 | 3 |
-| ng_urban_2 | power / power0.5|offset=100 | Neighbour vote | 0.885 [0.849, 0.918] | 0.998 [0.988, 1.000] | 0.789 | 0.030 | 0.101 | 3 |
+| ng_urban_2 | power / power0.5|offset=100 | RxWitness | 0.980 [0.966, 0.990] | 0.778 [0.582, 0.900] | 0.012 | 0.620 | 0.851 | 3 |
+| ng_urban_2 | power / power0.5|offset=100 | RxWitness+GBDT | 0.986 [0.975, 0.993] | 0.863 [0.753, 0.949] | 0.010 | 0.682 | 0.882 | 3 |
+| ng_urban_2 | power / power0.5|offset=100 | RxW count rule | 0.943 [0.894, 0.976] | 0.728 [0.511, 0.869] | 0.011 | 0.617 | 0.842 | 3 |
+| ng_urban_2 | power / power0.5|offset=100 | Neighbour vote | 0.947 [0.898, 0.979] | 0.812 [0.664, 0.907] | 0.011 | 0.642 | 0.854 | 3 |
 | ng_urban_2 | power / power0.5|offset=100 | ART | 0.199 [0.170, 0.235] | 0.000 [0.000, 0.000] | 0.012 | 0.000 | 0.000 | 3 |
 | ng_urban_2 | power / power0.5|offset=100 | GBDT+rcv-dist | 0.760 [0.702, 0.808] | 0.011 [0.003, 0.019] | 0.005 | 0.047 | 0.160 | 3 |
 | ng_urban_2 | power / power0.5|offset=100 | CaTCH-style | 0.226 [0.163, 0.327] | 0.005 [0.000, 0.024] | 0.008 | 0.016 | 0.057 | 3 |
 | ng_urban_2 | power / power0.5|offset=100 | LightGBM | 0.491 [0.450, 0.527] | 0.008 [0.002, 0.020] | 0.012 | 0.021 | 0.064 | 3 |
-| ng_urban_2 | power / power0.5|offset=50 | RxWitness | 0.980 [0.965, 0.990] | 1.000 [1.000, 1.000] | 1.000 | 0.023 | 0.077 | 3 |
-| ng_urban_2 | power / power0.5|offset=50 | RxWitness+GBDT | 0.932 [0.905, 0.961] | 0.999 [0.996, 1.000] | 0.580 | 0.039 | 0.124 | 3 |
-| ng_urban_2 | power / power0.5|offset=50 | RxW count rule | 0.935 [0.873, 0.971] | 0.975 [0.887, 1.000] | 0.710 | 0.061 | 0.174 | 3 |
-| ng_urban_2 | power / power0.5|offset=50 | Neighbour vote | 0.890 [0.857, 0.918] | 0.998 [0.989, 1.000] | 0.789 | 0.030 | 0.096 | 3 |
+| ng_urban_2 | power / power0.5|offset=50 | RxWitness | 0.979 [0.965, 0.990] | 0.756 [0.617, 0.887] | 0.012 | 0.618 | 0.858 | 3 |
+| ng_urban_2 | power / power0.5|offset=50 | RxWitness+GBDT | 0.987 [0.978, 0.994] | 0.875 [0.769, 0.943] | 0.010 | 0.686 | 0.901 | 3 |
+| ng_urban_2 | power / power0.5|offset=50 | RxW count rule | 0.935 [0.873, 0.971] | 0.713 [0.564, 0.856] | 0.011 | 0.618 | 0.859 | 3 |
+| ng_urban_2 | power / power0.5|offset=50 | Neighbour vote | 0.939 [0.876, 0.973] | 0.805 [0.691, 0.910] | 0.011 | 0.642 | 0.876 | 3 |
 | ng_urban_2 | power / power0.5|offset=50 | ART | 0.125 [0.105, 0.154] | 0.000 [0.000, 0.000] | 0.012 | 0.000 | 0.000 | 3 |
 | ng_urban_2 | power / power0.5|offset=50 | GBDT+rcv-dist | 0.813 [0.774, 0.852] | 0.016 [0.005, 0.031] | 0.005 | 0.057 | 0.198 | 3 |
 | ng_urban_2 | power / power0.5|offset=50 | CaTCH-style | 0.174 [0.110, 0.258] | 0.001 [0.000, 0.008] | 0.008 | 0.004 | 0.013 | 3 |
 | ng_urban_2 | power / power0.5|offset=50 | LightGBM | 0.479 [0.419, 0.540] | 0.011 [0.002, 0.038] | 0.012 | 0.024 | 0.074 | 3 |
-| ng_urban_2 | power / power0.75|offset=100 | RxWitness | 0.894 [0.795, 0.948] | 1.000 [1.000, 1.000] | 1.000 | 0.028 | 0.094 | 3 |
-| ng_urban_2 | power / power0.75|offset=100 | RxWitness+GBDT | 0.760 [0.696, 0.812] | 0.905 [0.791, 0.973] | 0.584 | 0.043 | 0.141 | 3 |
-| ng_urban_2 | power / power0.75|offset=100 | RxW count rule | 0.863 [0.810, 0.911] | 0.919 [0.695, 1.000] | 0.710 | 0.063 | 0.185 | 3 |
-| ng_urban_2 | power / power0.75|offset=100 | Neighbour vote | 0.769 [0.711, 0.820] | 0.969 [0.878, 1.000] | 0.789 | 0.035 | 0.116 | 3 |
+| ng_urban_2 | power / power0.75|offset=100 | RxWitness | 0.919 [0.885, 0.948] | 0.541 [0.339, 0.708] | 0.012 | 0.580 | 0.827 | 3 |
+| ng_urban_2 | power / power0.75|offset=100 | RxWitness+GBDT | 0.930 [0.899, 0.956] | 0.560 [0.388, 0.721] | 0.009 | 0.641 | 0.862 | 3 |
+| ng_urban_2 | power / power0.75|offset=100 | RxW count rule | 0.862 [0.809, 0.911] | 0.494 [0.294, 0.677] | 0.011 | 0.571 | 0.817 | 3 |
+| ng_urban_2 | power / power0.75|offset=100 | Neighbour vote | 0.865 [0.813, 0.913] | 0.560 [0.399, 0.694] | 0.011 | 0.601 | 0.833 | 3 |
 | ng_urban_2 | power / power0.75|offset=100 | ART | 0.354 [0.304, 0.402] | 0.012 [0.007, 0.018] | 0.012 | 0.026 | 0.094 | 3 |
 | ng_urban_2 | power / power0.75|offset=100 | GBDT+rcv-dist | 0.649 [0.600, 0.696] | 0.010 [0.004, 0.020] | 0.006 | 0.045 | 0.147 | 3 |
 | ng_urban_2 | power / power0.75|offset=100 | CaTCH-style | 0.352 [0.282, 0.421] | 0.006 [0.000, 0.022] | 0.008 | 0.024 | 0.080 | 3 |
 | ng_urban_2 | power / power0.75|offset=100 | LightGBM | 0.497 [0.457, 0.544] | 0.008 [0.002, 0.021] | 0.012 | 0.022 | 0.073 | 3 |
-| ng_urban_2 | power / power0.75|offset=50 | RxWitness | 0.955 [0.939, 0.973] | 1.000 [1.000, 1.000] | 1.000 | 0.028 | 0.089 | 3 |
-| ng_urban_2 | power / power0.75|offset=50 | RxWitness+GBDT | 0.805 [0.751, 0.845] | 0.959 [0.901, 0.992] | 0.584 | 0.045 | 0.137 | 3 |
-| ng_urban_2 | power / power0.75|offset=50 | RxW count rule | 0.883 [0.815, 0.931] | 0.951 [0.805, 1.000] | 0.710 | 0.071 | 0.184 | 3 |
-| ng_urban_2 | power / power0.75|offset=50 | Neighbour vote | 0.793 [0.738, 0.836] | 0.991 [0.961, 1.000] | 0.789 | 0.035 | 0.110 | 3 |
+| ng_urban_2 | power / power0.75|offset=50 | RxWitness | 0.956 [0.939, 0.973] | 0.535 [0.379, 0.655] | 0.012 | 0.583 | 0.824 | 3 |
+| ng_urban_2 | power / power0.75|offset=50 | RxWitness+GBDT | 0.967 [0.952, 0.979] | 0.637 [0.524, 0.736] | 0.009 | 0.677 | 0.878 | 3 |
+| ng_urban_2 | power / power0.75|offset=50 | RxW count rule | 0.883 [0.815, 0.931] | 0.501 [0.355, 0.615] | 0.011 | 0.582 | 0.824 | 3 |
+| ng_urban_2 | power / power0.75|offset=50 | Neighbour vote | 0.887 [0.819, 0.934] | 0.582 [0.466, 0.710] | 0.011 | 0.613 | 0.845 | 3 |
 | ng_urban_2 | power / power0.75|offset=50 | ART | 0.233 [0.203, 0.266] | 0.000 [0.000, 0.000] | 0.012 | 0.000 | 0.000 | 3 |
 | ng_urban_2 | power / power0.75|offset=50 | GBDT+rcv-dist | 0.706 [0.666, 0.745] | 0.012 [0.005, 0.024] | 0.006 | 0.053 | 0.171 | 3 |
 | ng_urban_2 | power / power0.75|offset=50 | CaTCH-style | 0.251 [0.180, 0.339] | 0.004 [0.000, 0.014] | 0.008 | 0.013 | 0.036 | 3 |
 | ng_urban_2 | power / power0.75|offset=50 | LightGBM | 0.484 [0.427, 0.541] | 0.012 [0.003, 0.038] | 0.012 | 0.033 | 0.085 | 3 |
-| ng_urban_2 | replay / all | RxWitness | 0.838 [0.817, 0.856] | 1.000 [0.997, 1.000] | 1.000 | 0.027 | 0.098 | 3 |
-| ng_urban_2 | replay / all | RxWitness+GBDT | 0.678 [0.623, 0.729] | 0.651 [0.449, 0.764] | 0.433 | 0.039 | 0.140 | 3 |
-| ng_urban_2 | replay / all | RxW count rule | 0.799 [0.778, 0.826] | 0.898 [0.667, 1.000] | 0.709 | 0.060 | 0.189 | 3 |
-| ng_urban_2 | replay / all | Neighbour vote | 0.661 [0.614, 0.714] | 0.943 [0.841, 0.997] | 0.839 | 0.031 | 0.111 | 3 |
+| ng_urban_2 | replay / all | RxWitness | 0.872 [0.858, 0.886] | 0.316 [0.222, 0.382] | 0.011 | 0.421 | 0.755 | 3 |
+| ng_urban_2 | replay / all | RxWitness+GBDT | 0.900 [0.889, 0.914] | 0.401 [0.319, 0.469] | 0.007 | 0.605 | 0.861 | 3 |
+| ng_urban_2 | replay / all | RxW count rule | 0.800 [0.779, 0.826] | 0.256 [0.180, 0.314] | 0.011 | 0.369 | 0.726 | 3 |
+| ng_urban_2 | replay / all | Neighbour vote | 0.810 [0.790, 0.835] | 0.308 [0.224, 0.397] | 0.010 | 0.440 | 0.767 | 3 |
 | ng_urban_2 | replay / all | ART | 0.576 [0.536, 0.623] | 0.205 [0.167, 0.258] | 0.019 | 0.244 | 0.544 | 3 |
 | ng_urban_2 | replay / all | GBDT+rcv-dist | 0.710 [0.688, 0.730] | 0.262 [0.232, 0.301] | 0.009 | 0.435 | 0.752 | 3 |
 | ng_urban_2 | replay / all | CaTCH-style | 0.623 [0.596, 0.651] | 0.073 [0.041, 0.097] | 0.008 | 0.167 | 0.482 | 3 |
 | ng_urban_2 | replay / all | XGBoost | 0.539 [0.516, 0.565] | 0.062 [0.050, 0.074] | 0.010 | 0.159 | 0.429 | 3 |
 | ng_urban_2 | replay / all | LightGBM | 0.538 [0.514, 0.567] | 0.062 [0.050, 0.075] | 0.009 | 0.180 | 0.452 | 3 |
-| ng_urban_2 | replay / all | RandomForest | 0.539 [0.510, 0.570] | 0.060 [0.050, 0.073] | 0.008 | 0.166 | 0.447 | 3 |
-| ng_urban_2 | replay / all | LSTM | 0.631 [0.611, 0.656] | 0.162 [0.142, 0.181] | 0.010 | 0.313 | 0.626 | 3 |
+| ng_urban_2 | replay / all | RandomForest | 0.539 [0.509, 0.570] | 0.060 [0.049, 0.073] | 0.008 | 0.181 | 0.470 | 3 |
+| ng_urban_2 | replay / all | LSTM | 0.635 [0.603, 0.658] | 0.145 [0.127, 0.162] | 0.006 | 0.425 | 0.726 | 3 |
 | ng_urban_2 | replay / all | PAMPOS-style | 0.581 [0.552, 0.604] | 0.020 [0.009, 0.041] | 0.009 | 0.033 | 0.164 | 3 |
-| ng_urban_2 | replay / replay=10 | RxWitness | 0.834 [0.796, 0.873] | 1.000 [1.000, 1.000] | 1.000 | 0.028 | 0.097 | 3 |
-| ng_urban_2 | replay / replay=10 | RxWitness+GBDT | 0.773 [0.698, 0.823] | 0.769 [0.564, 0.892] | 0.435 | 0.047 | 0.160 | 3 |
-| ng_urban_2 | replay / replay=10 | RxW count rule | 0.872 [0.842, 0.901] | 0.934 [0.760, 1.000] | 0.710 | 0.064 | 0.196 | 3 |
-| ng_urban_2 | replay / replay=10 | Neighbour vote | 0.781 [0.741, 0.826] | 0.983 [0.940, 1.000] | 0.838 | 0.033 | 0.113 | 3 |
+| ng_urban_2 | replay / replay=10 | RxWitness | 0.930 [0.915, 0.943] | 0.583 [0.453, 0.678] | 0.012 | 0.591 | 0.845 | 3 |
+| ng_urban_2 | replay / replay=10 | RxWitness+GBDT | 0.949 [0.937, 0.961] | 0.599 [0.477, 0.689] | 0.007 | 0.700 | 0.899 | 3 |
+| ng_urban_2 | replay / replay=10 | RxW count rule | 0.872 [0.842, 0.901] | 0.496 [0.378, 0.589] | 0.011 | 0.565 | 0.833 | 3 |
+| ng_urban_2 | replay / replay=10 | Neighbour vote | 0.881 [0.852, 0.909] | 0.587 [0.481, 0.674] | 0.010 | 0.619 | 0.860 | 3 |
 | ng_urban_2 | replay / replay=10 | ART | 0.659 [0.589, 0.718] | 0.395 [0.316, 0.477] | 0.018 | 0.361 | 0.702 | 3 |
 | ng_urban_2 | replay / replay=10 | GBDT+rcv-dist | 0.789 [0.761, 0.811] | 0.426 [0.366, 0.489] | 0.010 | 0.535 | 0.824 | 3 |
 | ng_urban_2 | replay / replay=10 | CaTCH-style | 0.690 [0.633, 0.732] | 0.086 [0.040, 0.150] | 0.008 | 0.245 | 0.527 | 3 |
 | ng_urban_2 | replay / replay=10 | XGBoost | 0.550 [0.500, 0.614] | 0.076 [0.054, 0.104] | 0.010 | 0.198 | 0.473 | 3 |
 | ng_urban_2 | replay / replay=10 | LightGBM | 0.551 [0.498, 0.621] | 0.076 [0.054, 0.104] | 0.009 | 0.215 | 0.495 | 3 |
-| ng_urban_2 | replay / replay=10 | RandomForest | 0.554 [0.499, 0.622] | 0.075 [0.053, 0.100] | 0.008 | 0.203 | 0.493 | 3 |
-| ng_urban_2 | replay / replay=10 | LSTM | 0.638 [0.595, 0.673] | 0.173 [0.138, 0.223] | 0.011 | 0.324 | 0.635 | 3 |
+| ng_urban_2 | replay / replay=10 | RandomForest | 0.554 [0.497, 0.625] | 0.075 [0.053, 0.100] | 0.008 | 0.219 | 0.514 | 3 |
+| ng_urban_2 | replay / replay=10 | LSTM | 0.638 [0.592, 0.680] | 0.159 [0.128, 0.207] | 0.006 | 0.442 | 0.740 | 3 |
 | ng_urban_2 | replay / replay=10 | PAMPOS-style | 0.574 [0.533, 0.615] | 0.025 [0.006, 0.062] | 0.010 | 0.055 | 0.188 | 3 |
-| ng_urban_2 | replay / replay=2 | RxWitness | 0.807 [0.780, 0.832] | 0.999 [0.991, 1.000] | 1.000 | 0.033 | 0.105 | 3 |
-| ng_urban_2 | replay / replay=2 | RxWitness+GBDT | 0.588 [0.530, 0.663] | 0.540 [0.320, 0.702] | 0.435 | 0.040 | 0.128 | 3 |
-| ng_urban_2 | replay / replay=2 | RxW count rule | 0.726 [0.697, 0.750] | 0.854 [0.525, 1.000] | 0.710 | 0.068 | 0.185 | 3 |
-| ng_urban_2 | replay / replay=2 | Neighbour vote | 0.557 [0.491, 0.644] | 0.891 [0.704, 0.997] | 0.838 | 0.036 | 0.111 | 3 |
+| ng_urban_2 | replay / replay=2 | RxWitness | 0.809 [0.783, 0.835] | 0.089 [0.033, 0.142] | 0.012 | 0.202 | 0.460 | 3 |
+| ng_urban_2 | replay / replay=2 | RxWitness+GBDT | 0.841 [0.826, 0.858] | 0.207 [0.144, 0.276] | 0.007 | 0.518 | 0.774 | 3 |
+| ng_urban_2 | replay / replay=2 | RxW count rule | 0.727 [0.700, 0.750] | 0.068 [0.026, 0.104] | 0.011 | 0.146 | 0.418 | 3 |
+| ng_urban_2 | replay / replay=2 | Neighbour vote | 0.737 [0.711, 0.760] | 0.080 [0.029, 0.148] | 0.010 | 0.185 | 0.444 | 3 |
 | ng_urban_2 | replay / replay=2 | ART | 0.521 [0.475, 0.569] | 0.065 [0.035, 0.093] | 0.018 | 0.141 | 0.289 | 3 |
 | ng_urban_2 | replay / replay=2 | GBDT+rcv-dist | 0.636 [0.606, 0.662] | 0.133 [0.112, 0.161] | 0.010 | 0.341 | 0.624 | 3 |
 | ng_urban_2 | replay / replay=2 | CaTCH-style | 0.574 [0.532, 0.608] | 0.059 [0.024, 0.092] | 0.008 | 0.174 | 0.446 | 3 |
 | ng_urban_2 | replay / replay=2 | XGBoost | 0.518 [0.489, 0.550] | 0.046 [0.036, 0.064] | 0.010 | 0.145 | 0.378 | 3 |
 | ng_urban_2 | replay / replay=2 | LightGBM | 0.516 [0.484, 0.552] | 0.045 [0.036, 0.061] | 0.009 | 0.158 | 0.397 | 3 |
-| ng_urban_2 | replay / replay=2 | RandomForest | 0.519 [0.487, 0.554] | 0.046 [0.035, 0.065] | 0.008 | 0.156 | 0.396 | 3 |
-| ng_urban_2 | replay / replay=2 | LSTM | 0.609 [0.576, 0.642] | 0.142 [0.115, 0.169] | 0.011 | 0.310 | 0.614 | 3 |
+| ng_urban_2 | replay / replay=2 | RandomForest | 0.520 [0.488, 0.554] | 0.046 [0.035, 0.063] | 0.008 | 0.168 | 0.415 | 3 |
+| ng_urban_2 | replay / replay=2 | LSTM | 0.615 [0.570, 0.657] | 0.121 [0.100, 0.150] | 0.006 | 0.415 | 0.708 | 3 |
 | ng_urban_2 | replay / replay=2 | PAMPOS-style | 0.572 [0.521, 0.628] | 0.017 [0.004, 0.037] | 0.010 | 0.051 | 0.145 | 3 |
-| ng_urban_2 | replay / replay=5 | RxWitness | 0.875 [0.854, 0.895] | 1.000 [1.000, 1.000] | 1.000 | 0.029 | 0.099 | 3 |
-| ng_urban_2 | replay / replay=5 | RxWitness+GBDT | 0.680 [0.615, 0.739] | 0.660 [0.445, 0.799] | 0.435 | 0.044 | 0.143 | 3 |
-| ng_urban_2 | replay / replay=5 | RxW count rule | 0.810 [0.772, 0.855] | 0.912 [0.701, 1.000] | 0.710 | 0.069 | 0.194 | 3 |
-| ng_urban_2 | replay / replay=5 | Neighbour vote | 0.669 [0.616, 0.720] | 0.962 [0.868, 0.998] | 0.838 | 0.033 | 0.113 | 3 |
+| ng_urban_2 | replay / replay=5 | RxWitness | 0.886 [0.859, 0.910] | 0.308 [0.190, 0.405] | 0.012 | 0.471 | 0.751 | 3 |
+| ng_urban_2 | replay / replay=5 | RxWitness+GBDT | 0.916 [0.898, 0.934] | 0.423 [0.344, 0.509] | 0.007 | 0.650 | 0.867 | 3 |
+| ng_urban_2 | replay / replay=5 | RxW count rule | 0.809 [0.772, 0.855] | 0.232 [0.138, 0.315] | 0.011 | 0.425 | 0.712 | 3 |
+| ng_urban_2 | replay / replay=5 | Neighbour vote | 0.822 [0.787, 0.864] | 0.291 [0.186, 0.393] | 0.010 | 0.464 | 0.756 | 3 |
 | ng_urban_2 | replay / replay=5 | ART | 0.558 [0.501, 0.629] | 0.179 [0.120, 0.251] | 0.018 | 0.265 | 0.535 | 3 |
 | ng_urban_2 | replay / replay=5 | GBDT+rcv-dist | 0.708 [0.675, 0.736] | 0.248 [0.204, 0.298] | 0.010 | 0.469 | 0.743 | 3 |
 | ng_urban_2 | replay / replay=5 | CaTCH-style | 0.612 [0.569, 0.655] | 0.075 [0.042, 0.118] | 0.008 | 0.218 | 0.497 | 3 |
 | ng_urban_2 | replay / replay=5 | XGBoost | 0.537 [0.502, 0.576] | 0.065 [0.049, 0.089] | 0.010 | 0.184 | 0.440 | 3 |
 | ng_urban_2 | replay / replay=5 | LightGBM | 0.538 [0.498, 0.582] | 0.066 [0.049, 0.092] | 0.009 | 0.199 | 0.461 | 3 |
-| ng_urban_2 | replay / replay=5 | RandomForest | 0.536 [0.492, 0.584] | 0.061 [0.045, 0.083] | 0.008 | 0.190 | 0.444 | 3 |
-| ng_urban_2 | replay / replay=5 | LSTM | 0.624 [0.591, 0.671] | 0.173 [0.146, 0.207] | 0.011 | 0.347 | 0.641 | 3 |
+| ng_urban_2 | replay / replay=5 | RandomForest | 0.535 [0.492, 0.583] | 0.061 [0.045, 0.083] | 0.008 | 0.207 | 0.467 | 3 |
+| ng_urban_2 | replay / replay=5 | LSTM | 0.631 [0.574, 0.672] | 0.158 [0.134, 0.192] | 0.006 | 0.467 | 0.741 | 3 |
 | ng_urban_2 | replay / replay=5 | PAMPOS-style | 0.580 [0.542, 0.620] | 0.019 [0.008, 0.039] | 0.010 | 0.053 | 0.159 | 3 |
 
 ### Table S: channel stress (log-normal shadowing re-draw of receptions)
@@ -862,111 +862,111 @@
 | ng_highway_2 | stress_sigma6 / offset=50 | Neighbour vote | 0.540 [0.457, 0.613] | 0.016 [0.000, 0.050] | 0.010 | 0.053 | 0.144 | 3 |
 | ng_highway_2 | stress_sigma6 / offset=50 | ART | 0.499 [0.356, 0.611] | 0.005 [0.000, 0.023] | 0.005 | 0.033 | 0.097 | 3 |
 | ng_highway_2 | stress_sigma6 / offset=50 | GBDT+rcv-dist | 0.500 [0.400, 0.608] | 0.010 [0.000, 0.060] | 0.006 | 0.026 | 0.129 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=10 | RxWitness | 0.516 [0.425, 0.598] | 0.005 [0.000, 0.014] | 0.005 | 0.035 | 0.124 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=10 | RxW count rule | 0.501 [0.459, 0.539] | 0.007 [0.000, 0.021] | 0.007 | 0.016 | 0.114 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=10 | Neighbour vote | 0.504 [0.473, 0.534] | 0.000 [0.000, 0.001] | 0.001 | 0.000 | 0.006 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=10 | ART | 0.538 [0.439, 0.641] | 0.000 [0.000, 0.000] | 0.000 | 0.000 | 0.000 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=10 | GBDT+rcv-dist | 0.467 [0.358, 0.633] | 0.002 [0.000, 0.008] | 0.001 | 0.095 | 0.251 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=100 | RxWitness | 0.542 [0.440, 0.626] | 0.058 [0.015, 0.100] | 0.005 | 0.306 | 0.598 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=100 | RxW count rule | 0.674 [0.615, 0.743] | 0.152 [0.065, 0.264] | 0.007 | 0.456 | 0.729 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=100 | Neighbour vote | 0.682 [0.630, 0.735] | 0.060 [0.035, 0.097] | 0.001 | 0.624 | 0.839 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=100 | ART | 0.687 [0.642, 0.734] | 0.000 [0.000, 0.003] | 0.000 | 0.148 | 0.289 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=100 | GBDT+rcv-dist | 0.732 [0.675, 0.789] | 0.031 [0.016, 0.049] | 0.001 | 0.620 | 0.845 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=20 | RxWitness | 0.494 [0.398, 0.584] | 0.009 [0.002, 0.022] | 0.005 | 0.101 | 0.194 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=20 | RxW count rule | 0.511 [0.476, 0.552] | 0.014 [0.001, 0.056] | 0.007 | 0.054 | 0.169 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=20 | Neighbour vote | 0.515 [0.492, 0.546] | 0.002 [0.000, 0.006] | 0.001 | 0.068 | 0.117 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=20 | ART | 0.526 [0.426, 0.609] | 0.000 [0.000, 0.000] | 0.000 | 0.000 | 0.000 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=20 | GBDT+rcv-dist | 0.455 [0.319, 0.573] | 0.005 [0.002, 0.011] | 0.001 | 0.204 | 0.515 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=200 | RxWitness | 0.714 [0.622, 0.774] | 0.272 [0.193, 0.353] | 0.005 | 0.673 | 0.879 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=200 | RxW count rule | 0.750 [0.679, 0.805] | 0.337 [0.230, 0.490] | 0.007 | 0.648 | 0.857 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=200 | Neighbour vote | 0.739 [0.674, 0.787] | 0.190 [0.130, 0.246] | 0.001 | 0.831 | 0.942 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=200 | ART | 0.875 [0.841, 0.898] | 0.001 [0.000, 0.004] | 0.000 | 0.500 | 0.823 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=200 | GBDT+rcv-dist | 0.789 [0.712, 0.838] | 0.079 [0.053, 0.137] | 0.001 | 0.801 | 0.928 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=300 | RxWitness | 0.919 [0.867, 0.945] | 0.550 [0.436, 0.644] | 0.005 | 0.796 | 0.938 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=300 | RxW count rule | 0.754 [0.706, 0.797] | 0.373 [0.268, 0.491] | 0.007 | 0.642 | 0.870 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=300 | Neighbour vote | 0.759 [0.717, 0.798] | 0.275 [0.191, 0.356] | 0.001 | 0.871 | 0.960 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=300 | ART | 0.970 [0.959, 0.978] | 0.035 [0.007, 0.077] | 0.000 | 0.935 | 0.987 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=300 | GBDT+rcv-dist | 0.840 [0.788, 0.874] | 0.143 [0.109, 0.174] | 0.001 | 0.874 | 0.961 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=5 | RxWitness | 0.496 [0.433, 0.559] | 0.004 [0.000, 0.014] | 0.005 | 0.018 | 0.082 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=5 | RxW count rule | 0.509 [0.481, 0.534] | 0.006 [0.000, 0.019] | 0.007 | 0.017 | 0.078 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=5 | Neighbour vote | 0.510 [0.487, 0.542] | 0.001 [0.000, 0.006] | 0.001 | 0.006 | 0.059 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=5 | ART | 0.484 [0.409, 0.556] | 0.000 [0.000, 0.000] | 0.000 | 0.000 | 0.000 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=5 | GBDT+rcv-dist | 0.472 [0.385, 0.547] | 0.001 [0.000, 0.003] | 0.001 | 0.066 | 0.195 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=50 | RxWitness | 0.492 [0.403, 0.580] | 0.019 [0.003, 0.040] | 0.005 | 0.108 | 0.328 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=50 | RxW count rule | 0.574 [0.519, 0.632] | 0.044 [0.018, 0.070] | 0.007 | 0.206 | 0.436 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=50 | Neighbour vote | 0.579 [0.546, 0.621] | 0.015 [0.004, 0.034] | 0.001 | 0.247 | 0.543 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=50 | ART | 0.561 [0.466, 0.659] | 0.000 [0.000, 0.000] | 0.000 | 0.000 | 0.000 | 3 |
-| ng_urban_2 | stress_sigma10 / offset=50 | GBDT+rcv-dist | 0.650 [0.544, 0.732] | 0.014 [0.005, 0.031] | 0.001 | 0.416 | 0.701 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=10 | RxWitness | 0.503 [0.450, 0.542] | 0.006 [0.001, 0.014] | 0.006 | 0.047 | 0.114 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=10 | RxW count rule | 0.504 [0.451, 0.562] | 0.010 [0.001, 0.026] | 0.007 | 0.048 | 0.153 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=10 | Neighbour vote | 0.499 [0.446, 0.549] | 0.002 [0.000, 0.006] | 0.002 | 0.026 | 0.085 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=10 | ART | 0.510 [0.453, 0.572] | 0.014 [0.008, 0.026] | 0.012 | 0.038 | 0.116 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=10 | GBDT+rcv-dist | 0.500 [0.402, 0.640] | 0.002 [0.000, 0.005] | 0.002 | 0.020 | 0.090 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=100 | RxWitness | 0.865 [0.808, 0.900] | 0.606 [0.524, 0.681] | 0.006 | 0.781 | 0.926 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=100 | RxW count rule | 0.814 [0.749, 0.853] | 0.402 [0.325, 0.496] | 0.007 | 0.668 | 0.887 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=100 | Neighbour vote | 0.819 [0.748, 0.857] | 0.279 [0.206, 0.365] | 0.002 | 0.786 | 0.934 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=100 | ART | 0.600 [0.555, 0.645] | 0.127 [0.091, 0.169] | 0.012 | 0.251 | 0.557 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=100 | GBDT+rcv-dist | 0.741 [0.686, 0.804] | 0.069 [0.049, 0.092] | 0.002 | 0.479 | 0.768 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=20 | RxWitness | 0.567 [0.522, 0.608] | 0.023 [0.010, 0.041] | 0.006 | 0.090 | 0.323 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=20 | RxW count rule | 0.544 [0.498, 0.587] | 0.020 [0.005, 0.038] | 0.007 | 0.073 | 0.253 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=20 | Neighbour vote | 0.549 [0.501, 0.599] | 0.007 [0.001, 0.018] | 0.002 | 0.054 | 0.228 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=20 | ART | 0.513 [0.446, 0.572] | 0.017 [0.008, 0.024] | 0.012 | 0.033 | 0.133 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=20 | GBDT+rcv-dist | 0.471 [0.360, 0.597] | 0.003 [0.000, 0.005] | 0.002 | 0.026 | 0.121 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=200 | RxWitness | 0.895 [0.856, 0.937] | 0.823 [0.760, 0.883] | 0.006 | 0.835 | 0.943 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=200 | RxW count rule | 0.913 [0.876, 0.947] | 0.753 [0.683, 0.825] | 0.007 | 0.802 | 0.935 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=200 | Neighbour vote | 0.912 [0.873, 0.946] | 0.701 [0.632, 0.780] | 0.002 | 0.913 | 0.972 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=200 | ART | 0.834 [0.794, 0.863] | 0.415 [0.341, 0.485] | 0.012 | 0.545 | 0.802 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=200 | GBDT+rcv-dist | 0.832 [0.783, 0.880] | 0.356 [0.284, 0.441] | 0.002 | 0.842 | 0.943 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=300 | RxWitness | 1.000 [1.000, 1.000] | 1.000 [0.997, 1.000] | 0.006 | 0.854 | 0.954 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=300 | RxW count rule | 0.964 [0.930, 0.983] | 0.887 [0.801, 0.933] | 0.007 | 0.816 | 0.946 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=300 | Neighbour vote | 0.966 [0.935, 0.983] | 0.875 [0.794, 0.920] | 0.002 | 0.924 | 0.978 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=300 | ART | 0.989 [0.984, 0.992] | 0.657 [0.549, 0.736] | 0.012 | 0.628 | 0.868 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=300 | GBDT+rcv-dist | 0.969 [0.951, 0.979] | 0.686 [0.604, 0.773] | 0.002 | 0.899 | 0.971 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=5 | RxWitness | 0.524 [0.483, 0.556] | 0.006 [0.001, 0.012] | 0.006 | 0.022 | 0.107 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=5 | RxW count rule | 0.498 [0.457, 0.544] | 0.006 [0.000, 0.024] | 0.007 | 0.024 | 0.088 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=5 | Neighbour vote | 0.498 [0.453, 0.536] | 0.004 [0.000, 0.012] | 0.002 | 0.030 | 0.160 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=5 | ART | 0.494 [0.446, 0.540] | 0.012 [0.008, 0.018] | 0.012 | 0.032 | 0.103 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=5 | GBDT+rcv-dist | 0.482 [0.423, 0.555] | 0.004 [0.000, 0.017] | 0.002 | 0.046 | 0.114 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=50 | RxWitness | 0.701 [0.664, 0.740] | 0.157 [0.112, 0.220] | 0.006 | 0.442 | 0.760 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=50 | RxW count rule | 0.624 [0.566, 0.690] | 0.081 [0.043, 0.147] | 0.007 | 0.279 | 0.576 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=50 | Neighbour vote | 0.632 [0.569, 0.695] | 0.027 [0.010, 0.051] | 0.002 | 0.231 | 0.544 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=50 | ART | 0.519 [0.467, 0.576] | 0.031 [0.018, 0.058] | 0.012 | 0.074 | 0.218 | 3 |
-| ng_urban_2 | stress_sigma2 / offset=50 | GBDT+rcv-dist | 0.658 [0.577, 0.743] | 0.012 [0.006, 0.025] | 0.002 | 0.139 | 0.383 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=10 | RxWitness | 0.515 [0.445, 0.568] | 0.005 [0.001, 0.011] | 0.005 | 0.031 | 0.101 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=10 | RxW count rule | 0.498 [0.455, 0.534] | 0.005 [0.001, 0.013] | 0.003 | 0.034 | 0.140 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=10 | Neighbour vote | 0.492 [0.437, 0.527] | 0.001 [0.000, 0.004] | 0.001 | 0.038 | 0.087 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=10 | ART | 0.531 [0.466, 0.595] | 0.000 [0.000, 0.001] | 0.000 | 0.000 | 0.333 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=10 | GBDT+rcv-dist | 0.499 [0.391, 0.647] | 0.001 [0.000, 0.003] | 0.001 | 0.032 | 0.116 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=100 | RxWitness | 0.657 [0.587, 0.727] | 0.114 [0.058, 0.174] | 0.005 | 0.435 | 0.713 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=100 | RxW count rule | 0.643 [0.583, 0.703] | 0.088 [0.040, 0.146] | 0.003 | 0.470 | 0.744 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=100 | Neighbour vote | 0.618 [0.556, 0.679] | 0.019 [0.003, 0.059] | 0.001 | 0.342 | 0.711 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=100 | ART | 0.711 [0.680, 0.741] | 0.000 [0.000, 0.001] | 0.000 | 0.176 | 0.349 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=100 | GBDT+rcv-dist | 0.717 [0.654, 0.780] | 0.003 [0.000, 0.007] | 0.001 | 0.124 | 0.280 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=20 | RxWitness | 0.523 [0.468, 0.576] | 0.010 [0.003, 0.023] | 0.005 | 0.082 | 0.186 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=20 | RxW count rule | 0.508 [0.469, 0.540] | 0.003 [0.000, 0.010] | 0.003 | 0.044 | 0.079 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=20 | Neighbour vote | 0.520 [0.463, 0.567] | 0.001 [0.000, 0.003] | 0.001 | 0.024 | 0.095 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=20 | ART | 0.540 [0.473, 0.599] | 0.000 [0.000, 0.001] | 0.000 | 0.000 | 0.333 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=20 | GBDT+rcv-dist | 0.466 [0.370, 0.584] | 0.001 [0.000, 0.002] | 0.001 | 0.022 | 0.105 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=200 | RxWitness | 0.790 [0.717, 0.848] | 0.456 [0.357, 0.543] | 0.005 | 0.761 | 0.909 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=200 | RxW count rule | 0.771 [0.716, 0.819] | 0.319 [0.237, 0.423] | 0.003 | 0.767 | 0.914 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=200 | Neighbour vote | 0.750 [0.682, 0.809] | 0.078 [0.026, 0.146] | 0.001 | 0.773 | 0.924 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=200 | ART | 0.905 [0.886, 0.919] | 0.005 [0.002, 0.014] | 0.000 | 0.664 | 0.849 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=200 | GBDT+rcv-dist | 0.782 [0.734, 0.829] | 0.016 [0.006, 0.058] | 0.001 | 0.389 | 0.612 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=300 | RxWitness | 0.976 [0.939, 0.992] | 0.835 [0.728, 0.902] | 0.005 | 0.843 | 0.950 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=300 | RxW count rule | 0.792 [0.713, 0.843] | 0.409 [0.303, 0.506] | 0.003 | 0.795 | 0.934 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=300 | Neighbour vote | 0.791 [0.696, 0.858] | 0.193 [0.096, 0.324] | 0.001 | 0.889 | 0.970 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=300 | ART | 0.982 [0.976, 0.986] | 0.053 [0.031, 0.094] | 0.000 | 0.955 | 0.984 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=300 | GBDT+rcv-dist | 0.865 [0.818, 0.908] | 0.071 [0.034, 0.131] | 0.001 | 0.675 | 0.876 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=5 | RxWitness | 0.492 [0.447, 0.536] | 0.004 [0.001, 0.011] | 0.005 | 0.027 | 0.089 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=5 | RxW count rule | 0.494 [0.465, 0.524] | 0.004 [0.000, 0.011] | 0.003 | 0.038 | 0.125 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=5 | Neighbour vote | 0.481 [0.429, 0.528] | 0.000 [0.000, 0.001] | 0.001 | 0.000 | 0.030 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=5 | ART | 0.490 [0.432, 0.543] | 0.000 [0.000, 0.000] | 0.000 | 0.000 | 0.000 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=5 | GBDT+rcv-dist | 0.490 [0.400, 0.556] | 0.002 [0.000, 0.012] | 0.001 | 0.044 | 0.128 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=50 | RxWitness | 0.556 [0.493, 0.618] | 0.018 [0.006, 0.037] | 0.005 | 0.125 | 0.279 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=50 | RxW count rule | 0.548 [0.508, 0.589] | 0.013 [0.001, 0.033] | 0.003 | 0.138 | 0.273 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=50 | Neighbour vote | 0.532 [0.482, 0.596] | 0.003 [0.000, 0.010] | 0.001 | 0.086 | 0.308 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=50 | ART | 0.577 [0.515, 0.648] | 0.000 [0.000, 0.001] | 0.000 | 0.056 | 0.333 | 3 |
-| ng_urban_2 | stress_sigma6 / offset=50 | GBDT+rcv-dist | 0.651 [0.578, 0.740] | 0.003 [0.000, 0.013] | 0.001 | 0.053 | 0.222 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=10 | RxWitness | 0.518 [0.436, 0.598] | 0.011 [0.001, 0.032] | 0.007 | 0.042 | 0.157 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=10 | RxW count rule | 0.493 [0.458, 0.543] | 0.011 [0.001, 0.029] | 0.012 | 0.028 | 0.092 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=10 | Neighbour vote | 0.492 [0.467, 0.529] | 0.003 [0.000, 0.014] | 0.005 | 0.003 | 0.066 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=10 | ART | 0.530 [0.439, 0.641] | 0.011 [0.003, 0.023] | 0.009 | 0.032 | 0.114 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=10 | GBDT+rcv-dist | 0.517 [0.429, 0.599] | 0.015 [0.004, 0.054] | 0.011 | 0.063 | 0.139 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=100 | RxWitness | 0.624 [0.554, 0.683] | 0.099 [0.044, 0.163] | 0.007 | 0.352 | 0.626 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=100 | RxW count rule | 0.664 [0.609, 0.719] | 0.182 [0.075, 0.282] | 0.012 | 0.365 | 0.667 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=100 | Neighbour vote | 0.667 [0.615, 0.720] | 0.100 [0.055, 0.151] | 0.005 | 0.462 | 0.699 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=100 | ART | 0.576 [0.525, 0.630] | 0.017 [0.005, 0.041] | 0.009 | 0.053 | 0.171 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=100 | GBDT+rcv-dist | 0.599 [0.525, 0.664] | 0.041 [0.030, 0.055] | 0.011 | 0.119 | 0.324 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=20 | RxWitness | 0.502 [0.410, 0.577] | 0.011 [0.000, 0.024] | 0.007 | 0.070 | 0.180 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=20 | RxW count rule | 0.512 [0.463, 0.570] | 0.020 [0.003, 0.046] | 0.012 | 0.043 | 0.154 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=20 | Neighbour vote | 0.518 [0.485, 0.558] | 0.009 [0.001, 0.020] | 0.005 | 0.059 | 0.201 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=20 | ART | 0.503 [0.411, 0.572] | 0.010 [0.004, 0.022] | 0.009 | 0.046 | 0.113 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=20 | GBDT+rcv-dist | 0.510 [0.453, 0.567] | 0.013 [0.005, 0.023] | 0.011 | 0.036 | 0.128 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=200 | RxWitness | 0.764 [0.699, 0.814] | 0.321 [0.242, 0.401] | 0.007 | 0.615 | 0.844 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=200 | RxW count rule | 0.746 [0.682, 0.793] | 0.355 [0.239, 0.463] | 0.012 | 0.524 | 0.794 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=200 | Neighbour vote | 0.734 [0.684, 0.771] | 0.239 [0.183, 0.306] | 0.005 | 0.633 | 0.846 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=200 | ART | 0.707 [0.651, 0.754] | 0.037 [0.014, 0.073] | 0.009 | 0.117 | 0.306 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=200 | GBDT+rcv-dist | 0.656 [0.599, 0.710] | 0.090 [0.064, 0.147] | 0.011 | 0.237 | 0.504 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=300 | RxWitness | 0.883 [0.819, 0.925] | 0.551 [0.464, 0.632] | 0.007 | 0.724 | 0.906 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=300 | RxW count rule | 0.750 [0.705, 0.792] | 0.386 [0.254, 0.493] | 0.012 | 0.515 | 0.813 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=300 | Neighbour vote | 0.752 [0.711, 0.790] | 0.313 [0.221, 0.392] | 0.005 | 0.694 | 0.879 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=300 | ART | 0.840 [0.794, 0.876] | 0.125 [0.060, 0.212] | 0.009 | 0.310 | 0.604 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=300 | GBDT+rcv-dist | 0.722 [0.653, 0.774] | 0.144 [0.111, 0.178] | 0.011 | 0.310 | 0.628 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=5 | RxWitness | 0.497 [0.425, 0.566] | 0.005 [0.000, 0.017] | 0.007 | 0.022 | 0.082 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=5 | RxW count rule | 0.498 [0.469, 0.532] | 0.011 [0.002, 0.025] | 0.012 | 0.012 | 0.098 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=5 | Neighbour vote | 0.496 [0.480, 0.518] | 0.005 [0.000, 0.024] | 0.005 | 0.021 | 0.121 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=5 | ART | 0.476 [0.400, 0.555] | 0.007 [0.002, 0.018] | 0.009 | 0.024 | 0.078 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=5 | GBDT+rcv-dist | 0.486 [0.422, 0.547] | 0.011 [0.004, 0.030] | 0.011 | 0.022 | 0.111 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=50 | RxWitness | 0.527 [0.457, 0.596] | 0.022 [0.006, 0.053] | 0.007 | 0.081 | 0.278 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=50 | RxW count rule | 0.565 [0.512, 0.622] | 0.052 [0.019, 0.113] | 0.012 | 0.139 | 0.342 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=50 | Neighbour vote | 0.572 [0.525, 0.622] | 0.024 [0.007, 0.053] | 0.005 | 0.116 | 0.389 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=50 | ART | 0.508 [0.407, 0.608] | 0.010 [0.003, 0.019] | 0.009 | 0.036 | 0.108 | 3 |
+| ng_urban_2 | stress_sigma10 / offset=50 | GBDT+rcv-dist | 0.532 [0.462, 0.599] | 0.023 [0.012, 0.038] | 0.011 | 0.067 | 0.205 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=10 | RxWitness | 0.495 [0.459, 0.526] | 0.013 [0.003, 0.025] | 0.010 | 0.039 | 0.116 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=10 | RxW count rule | 0.500 [0.459, 0.542] | 0.007 [0.001, 0.025] | 0.006 | 0.028 | 0.119 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=10 | Neighbour vote | 0.499 [0.459, 0.537] | 0.010 [0.002, 0.020] | 0.008 | 0.038 | 0.120 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=10 | ART | 0.506 [0.454, 0.566] | 0.013 [0.006, 0.022] | 0.013 | 0.032 | 0.102 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=10 | GBDT+rcv-dist | 0.513 [0.422, 0.600] | 0.016 [0.006, 0.049] | 0.012 | 0.058 | 0.133 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=100 | RxWitness | 0.864 [0.810, 0.900] | 0.640 [0.558, 0.715] | 0.010 | 0.678 | 0.886 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=100 | RxW count rule | 0.815 [0.750, 0.859] | 0.413 [0.325, 0.502] | 0.006 | 0.700 | 0.894 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=100 | Neighbour vote | 0.813 [0.749, 0.853] | 0.371 [0.305, 0.441] | 0.008 | 0.600 | 0.859 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=100 | ART | 0.574 [0.523, 0.624] | 0.126 [0.090, 0.171] | 0.013 | 0.243 | 0.531 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=100 | GBDT+rcv-dist | 0.635 [0.563, 0.684] | 0.095 [0.063, 0.132] | 0.012 | 0.208 | 0.492 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=20 | RxWitness | 0.552 [0.512, 0.587] | 0.041 [0.014, 0.076] | 0.010 | 0.084 | 0.301 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=20 | RxW count rule | 0.536 [0.491, 0.580] | 0.019 [0.004, 0.035] | 0.006 | 0.060 | 0.264 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=20 | Neighbour vote | 0.535 [0.498, 0.572] | 0.021 [0.005, 0.053] | 0.008 | 0.058 | 0.217 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=20 | ART | 0.507 [0.438, 0.566] | 0.015 [0.008, 0.023] | 0.013 | 0.029 | 0.116 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=20 | GBDT+rcv-dist | 0.506 [0.453, 0.556] | 0.014 [0.006, 0.026] | 0.012 | 0.030 | 0.117 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=200 | RxWitness | 0.925 [0.890, 0.956] | 0.852 [0.794, 0.907] | 0.010 | 0.744 | 0.910 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=200 | RxW count rule | 0.912 [0.870, 0.946] | 0.755 [0.674, 0.834] | 0.006 | 0.820 | 0.938 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=200 | Neighbour vote | 0.910 [0.865, 0.944] | 0.755 [0.689, 0.826] | 0.008 | 0.768 | 0.924 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=200 | ART | 0.753 [0.688, 0.805] | 0.418 [0.340, 0.492] | 0.013 | 0.533 | 0.787 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=200 | GBDT+rcv-dist | 0.771 [0.728, 0.812] | 0.387 [0.320, 0.474] | 0.012 | 0.537 | 0.794 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=300 | RxWitness | 0.978 [0.934, 0.995] | 0.955 [0.889, 0.986] | 0.010 | 0.755 | 0.921 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=300 | RxW count rule | 0.962 [0.921, 0.984] | 0.883 [0.794, 0.935] | 0.006 | 0.832 | 0.948 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=300 | Neighbour vote | 0.964 [0.927, 0.985] | 0.895 [0.821, 0.943] | 0.008 | 0.786 | 0.937 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=300 | ART | 0.861 [0.784, 0.914] | 0.661 [0.551, 0.746] | 0.013 | 0.617 | 0.857 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=300 | GBDT+rcv-dist | 0.889 [0.846, 0.927] | 0.666 [0.565, 0.761] | 0.012 | 0.639 | 0.872 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=5 | RxWitness | 0.502 [0.461, 0.532] | 0.008 [0.001, 0.019] | 0.010 | 0.032 | 0.082 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=5 | RxW count rule | 0.492 [0.453, 0.537] | 0.004 [0.001, 0.016] | 0.006 | 0.026 | 0.078 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=5 | Neighbour vote | 0.490 [0.449, 0.540] | 0.007 [0.001, 0.017] | 0.008 | 0.022 | 0.085 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=5 | ART | 0.491 [0.445, 0.535] | 0.013 [0.006, 0.019] | 0.013 | 0.028 | 0.104 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=5 | GBDT+rcv-dist | 0.487 [0.422, 0.546] | 0.013 [0.004, 0.022] | 0.012 | 0.029 | 0.108 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=50 | RxWitness | 0.693 [0.654, 0.743] | 0.194 [0.143, 0.244] | 0.010 | 0.376 | 0.674 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=50 | RxW count rule | 0.621 [0.567, 0.683] | 0.075 [0.042, 0.131] | 0.006 | 0.297 | 0.583 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=50 | Neighbour vote | 0.623 [0.561, 0.690] | 0.056 [0.020, 0.100] | 0.008 | 0.167 | 0.428 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=50 | ART | 0.508 [0.456, 0.564] | 0.031 [0.021, 0.054] | 0.013 | 0.074 | 0.215 | 3 |
+| ng_urban_2 | stress_sigma2 / offset=50 | GBDT+rcv-dist | 0.543 [0.482, 0.604] | 0.022 [0.012, 0.033] | 0.012 | 0.060 | 0.169 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=10 | RxWitness | 0.510 [0.455, 0.569] | 0.013 [0.004, 0.028] | 0.009 | 0.039 | 0.144 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=10 | RxW count rule | 0.501 [0.478, 0.523] | 0.005 [0.001, 0.013] | 0.005 | 0.022 | 0.126 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=10 | Neighbour vote | 0.501 [0.477, 0.524] | 0.004 [0.000, 0.012] | 0.003 | 0.044 | 0.118 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=10 | ART | 0.520 [0.457, 0.596] | 0.013 [0.006, 0.021] | 0.009 | 0.043 | 0.144 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=10 | GBDT+rcv-dist | 0.519 [0.431, 0.596] | 0.016 [0.006, 0.045] | 0.013 | 0.054 | 0.124 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=100 | RxWitness | 0.705 [0.636, 0.756] | 0.154 [0.088, 0.214] | 0.009 | 0.391 | 0.677 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=100 | RxW count rule | 0.605 [0.558, 0.661] | 0.057 [0.015, 0.109] | 0.005 | 0.289 | 0.578 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=100 | Neighbour vote | 0.604 [0.556, 0.660] | 0.017 [0.004, 0.033] | 0.003 | 0.123 | 0.371 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=100 | ART | 0.575 [0.539, 0.609] | 0.016 [0.008, 0.025] | 0.009 | 0.054 | 0.173 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=100 | GBDT+rcv-dist | 0.588 [0.508, 0.660] | 0.025 [0.009, 0.042] | 0.013 | 0.058 | 0.188 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=20 | RxWitness | 0.517 [0.459, 0.570] | 0.010 [0.003, 0.018] | 0.009 | 0.043 | 0.111 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=20 | RxW count rule | 0.490 [0.466, 0.514] | 0.003 [0.000, 0.012] | 0.005 | 0.009 | 0.097 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=20 | Neighbour vote | 0.490 [0.465, 0.514] | 0.003 [0.000, 0.012] | 0.003 | 0.014 | 0.085 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=20 | ART | 0.511 [0.450, 0.557] | 0.010 [0.004, 0.016] | 0.009 | 0.030 | 0.110 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=20 | GBDT+rcv-dist | 0.507 [0.454, 0.564] | 0.012 [0.005, 0.024] | 0.013 | 0.025 | 0.100 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=200 | RxWitness | 0.849 [0.800, 0.896] | 0.548 [0.462, 0.630] | 0.009 | 0.683 | 0.881 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=200 | RxW count rule | 0.722 [0.655, 0.771] | 0.258 [0.149, 0.371] | 0.005 | 0.657 | 0.860 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=200 | Neighbour vote | 0.721 [0.657, 0.770] | 0.136 [0.098, 0.178] | 0.003 | 0.585 | 0.822 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=200 | ART | 0.712 [0.669, 0.753] | 0.038 [0.022, 0.057] | 0.009 | 0.116 | 0.335 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=200 | GBDT+rcv-dist | 0.659 [0.600, 0.719] | 0.054 [0.023, 0.116] | 0.013 | 0.128 | 0.325 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=300 | RxWitness | 0.944 [0.883, 0.976] | 0.794 [0.693, 0.862] | 0.009 | 0.742 | 0.917 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=300 | RxW count rule | 0.755 [0.697, 0.807] | 0.364 [0.240, 0.493] | 0.005 | 0.706 | 0.899 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=300 | Neighbour vote | 0.755 [0.699, 0.807] | 0.263 [0.191, 0.344] | 0.003 | 0.724 | 0.899 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=300 | ART | 0.834 [0.778, 0.867] | 0.128 [0.071, 0.197] | 0.009 | 0.323 | 0.631 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=300 | GBDT+rcv-dist | 0.760 [0.682, 0.824] | 0.118 [0.077, 0.179] | 0.013 | 0.234 | 0.529 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=5 | RxWitness | 0.502 [0.456, 0.553] | 0.008 [0.002, 0.017] | 0.009 | 0.029 | 0.088 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=5 | RxW count rule | 0.491 [0.469, 0.515] | 0.004 [0.000, 0.012] | 0.005 | 0.025 | 0.068 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=5 | Neighbour vote | 0.491 [0.468, 0.512] | 0.002 [0.000, 0.008] | 0.003 | 0.005 | 0.073 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=5 | ART | 0.480 [0.428, 0.528] | 0.009 [0.004, 0.017] | 0.009 | 0.033 | 0.106 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=5 | GBDT+rcv-dist | 0.486 [0.421, 0.545] | 0.015 [0.005, 0.042] | 0.013 | 0.029 | 0.114 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=50 | RxWitness | 0.543 [0.493, 0.590] | 0.023 [0.010, 0.040] | 0.009 | 0.068 | 0.223 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=50 | RxW count rule | 0.516 [0.479, 0.551] | 0.009 [0.000, 0.022] | 0.005 | 0.052 | 0.169 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=50 | Neighbour vote | 0.517 [0.478, 0.551] | 0.006 [0.000, 0.014] | 0.003 | 0.031 | 0.166 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=50 | ART | 0.511 [0.446, 0.583] | 0.009 [0.003, 0.017] | 0.009 | 0.036 | 0.105 | 3 |
+| ng_urban_2 | stress_sigma6 / offset=50 | GBDT+rcv-dist | 0.526 [0.461, 0.583] | 0.015 [0.005, 0.035] | 0.013 | 0.044 | 0.124 | 3 |
 
 ### Table A: inflation, random message split with count/ID features vs leakage-free (AUROC)
 
@@ -1511,335 +1511,335 @@
 | ng_highway_2_v2 | replay / replay=5 | vs rf | 0.802 | 0.629 | 0 |
 | ng_highway_2_v2 | replay / replay=5 | vs vote | 0.802 | 0.825 | 0.011 |
 | ng_highway_2_v2 | replay / replay=5 | vs xgb | 0.802 | 0.636 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs art | 0.853 | 0.559 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs catch | 0.853 | 0.558 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs count | 0.853 | 0.795 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs fused | 0.853 | 0.685 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs gbdt_rcv | 0.853 | 0.764 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs lgbm | 0.853 | 0.500 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs lstm | 0.853 | 0.498 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs pampos | 0.853 | 0.495 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs rf | 0.853 | 0.502 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs vote | 0.853 | 0.643 | 0 |
-| ng_urban_2_ds | dataset:constantPositionOffset / all | vs xgb | 0.853 | 0.499 | 0 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs art | 0.516 | 0.499 | 5.1e-08 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs catch | 0.516 | 0.968 | 0 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs count | 0.516 | 0.507 | 0.001 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs fused | 0.516 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs gbdt_rcv | 0.516 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs lgbm | 0.516 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs lstm | 0.516 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs pampos | 0.516 | 0.941 | 0 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs rf | 0.516 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs vote | 0.516 | 0.513 | 0.0016 |
-| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs xgb | 0.516 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs art | 0.520 | 0.485 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs catch | 0.520 | 0.628 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs count | 0.520 | 0.534 | 9e-07 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs fused | 0.520 | 0.766 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs gbdt_rcv | 0.520 | 0.802 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs lgbm | 0.520 | 0.797 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs lstm | 0.520 | 0.954 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs pampos | 0.520 | 0.744 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs rf | 0.520 | 0.772 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs vote | 0.520 | 0.522 | 0 |
-| ng_urban_2_ds | dataset:positionMirroring / all | vs xgb | 0.520 | 0.801 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs art | 0.903 | 0.542 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs catch | 0.903 | 0.996 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs count | 0.903 | 0.844 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs fused | 0.903 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs gbdt_rcv | 0.903 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs lgbm | 0.903 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs lstm | 0.903 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs pampos | 0.903 | 0.981 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs rf | 0.903 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs vote | 0.903 | 0.667 | 0 |
-| ng_urban_2_ds | dataset:randomPositionOffset / all | vs xgb | 0.903 | 1.000 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs art | 0.902 | 0.848 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs catch | 0.902 | 0.947 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs count | 0.902 | 0.884 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs fused | 0.902 | 0.994 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs gbdt_rcv | 0.902 | 0.994 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs lgbm | 0.902 | 0.992 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs lstm | 0.902 | 0.993 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs pampos | 0.902 | 0.907 | 0.59 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs rf | 0.902 | 0.994 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs vote | 0.902 | 0.871 | 0 |
-| ng_urban_2_ds | dataset:suddenStop / all | vs xgb | 0.902 | 0.993 | 0 |
-| ng_urban_2_v2 | drift / all | vs art | 0.809 | 0.524 | 0 |
-| ng_urban_2_v2 | drift / all | vs catch | 0.809 | 0.582 | 0 |
-| ng_urban_2_v2 | drift / all | vs count | 0.809 | 0.729 | 0 |
-| ng_urban_2_v2 | drift / all | vs fused | 0.809 | 0.642 | 0 |
-| ng_urban_2_v2 | drift / all | vs gbdt_rcv | 0.809 | 0.691 | 0 |
-| ng_urban_2_v2 | drift / all | vs lgbm | 0.809 | 0.603 | 0 |
-| ng_urban_2_v2 | drift / all | vs lstm | 0.809 | 0.661 | 0 |
-| ng_urban_2_v2 | drift / all | vs pampos | 0.809 | 0.595 | 0 |
-| ng_urban_2_v2 | drift / all | vs rf | 0.809 | 0.597 | 0 |
-| ng_urban_2_v2 | drift / all | vs vote | 0.809 | 0.586 | 0 |
-| ng_urban_2_v2 | drift / all | vs xgb | 0.809 | 0.599 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs art | 0.763 | 0.509 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs catch | 0.763 | 0.526 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs count | 0.763 | 0.681 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs fused | 0.763 | 0.609 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs gbdt_rcv | 0.763 | 0.648 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs lgbm | 0.763 | 0.596 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs lstm | 0.763 | 0.654 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs pampos | 0.763 | 0.572 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs rf | 0.763 | 0.592 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs vote | 0.763 | 0.549 | 0 |
-| ng_urban_2_v2 | drift / drift=20 | vs xgb | 0.763 | 0.596 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs art | 0.855 | 0.539 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs catch | 0.855 | 0.638 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs count | 0.855 | 0.777 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs fused | 0.855 | 0.676 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs gbdt_rcv | 0.855 | 0.734 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs lgbm | 0.855 | 0.610 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs lstm | 0.855 | 0.668 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs pampos | 0.855 | 0.618 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs rf | 0.855 | 0.602 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs vote | 0.855 | 0.622 | 0 |
-| ng_urban_2_v2 | drift / drift=50 | vs xgb | 0.855 | 0.603 | 0 |
-| ng_urban_2_v2 | offset / all | vs art | 0.784 | 0.610 | 0 |
-| ng_urban_2_v2 | offset / all | vs catch | 0.784 | 0.598 | 0 |
-| ng_urban_2_v2 | offset / all | vs count | 0.784 | 0.771 | 0 |
-| ng_urban_2_v2 | offset / all | vs fused | 0.784 | 0.706 | 0 |
-| ng_urban_2_v2 | offset / all | vs gbdt_rcv | 0.784 | 0.659 | 0 |
-| ng_urban_2_v2 | offset / all | vs lgbm | 0.784 | 0.491 | 0 |
-| ng_urban_2_v2 | offset / all | vs lstm | 0.784 | 0.503 | 0 |
-| ng_urban_2_v2 | offset / all | vs pampos | 0.784 | 0.508 | 0 |
-| ng_urban_2_v2 | offset / all | vs rf | 0.784 | 0.493 | 0 |
-| ng_urban_2_v2 | offset / all | vs vote | 0.784 | 0.690 | 0 |
-| ng_urban_2_v2 | offset / all | vs xgb | 0.784 | 0.490 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs art | 0.874 | 0.559 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs catch | 0.874 | 0.558 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs count | 0.874 | 0.796 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs fused | 0.874 | 0.910 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs gbdt_rcv | 0.874 | 0.764 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs lgbm | 0.874 | 0.500 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs lstm | 0.874 | 0.496 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs pampos | 0.874 | 0.495 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs rf | 0.874 | 0.502 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs vote | 0.874 | 0.808 | 0 |
+| ng_urban_2_ds | dataset:constantPositionOffset / all | vs xgb | 0.874 | 0.499 | 0 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs art | 0.515 | 0.499 | 3.7e-07 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs catch | 0.515 | 0.968 | 0 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs count | 0.515 | 0.505 | 0.00081 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs fused | 0.515 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs gbdt_rcv | 0.515 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs lgbm | 0.515 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs lstm | 0.515 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs pampos | 0.515 | 0.941 | 0 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs rf | 0.515 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs vote | 0.515 | 0.507 | 0.003 |
+| ng_urban_2_ds | dataset:constantSpeedOffset / all | vs xgb | 0.515 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs art | 0.577 | 0.485 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs catch | 0.577 | 0.628 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs count | 0.577 | 0.535 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs fused | 0.577 | 0.805 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs gbdt_rcv | 0.577 | 0.802 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs lgbm | 0.577 | 0.797 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs lstm | 0.577 | 0.954 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs pampos | 0.577 | 0.744 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs rf | 0.577 | 0.771 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs vote | 0.577 | 0.535 | 0 |
+| ng_urban_2_ds | dataset:positionMirroring / all | vs xgb | 0.577 | 0.801 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs art | 0.919 | 0.542 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs catch | 0.919 | 0.996 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs count | 0.919 | 0.845 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs fused | 0.919 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs gbdt_rcv | 0.919 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs lgbm | 0.919 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs lstm | 0.919 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs pampos | 0.919 | 0.981 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs rf | 0.919 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs vote | 0.919 | 0.857 | 0 |
+| ng_urban_2_ds | dataset:randomPositionOffset / all | vs xgb | 0.919 | 1.000 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs art | 0.938 | 0.848 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs catch | 0.938 | 0.947 | 2.4e-05 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs count | 0.938 | 0.917 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs fused | 0.938 | 0.993 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs gbdt_rcv | 0.938 | 0.994 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs lgbm | 0.938 | 0.992 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs lstm | 0.938 | 0.993 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs pampos | 0.938 | 0.907 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs rf | 0.938 | 0.993 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs vote | 0.938 | 0.922 | 0 |
+| ng_urban_2_ds | dataset:suddenStop / all | vs xgb | 0.938 | 0.993 | 0 |
+| ng_urban_2_v2 | drift / all | vs art | 0.810 | 0.524 | 0 |
+| ng_urban_2_v2 | drift / all | vs catch | 0.810 | 0.582 | 0 |
+| ng_urban_2_v2 | drift / all | vs count | 0.810 | 0.730 | 0 |
+| ng_urban_2_v2 | drift / all | vs fused | 0.810 | 0.877 | 0 |
+| ng_urban_2_v2 | drift / all | vs gbdt_rcv | 0.810 | 0.691 | 0 |
+| ng_urban_2_v2 | drift / all | vs lgbm | 0.810 | 0.603 | 0 |
+| ng_urban_2_v2 | drift / all | vs lstm | 0.810 | 0.660 | 0 |
+| ng_urban_2_v2 | drift / all | vs pampos | 0.810 | 0.595 | 0 |
+| ng_urban_2_v2 | drift / all | vs rf | 0.810 | 0.597 | 0 |
+| ng_urban_2_v2 | drift / all | vs vote | 0.810 | 0.738 | 0 |
+| ng_urban_2_v2 | drift / all | vs xgb | 0.810 | 0.599 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs art | 0.764 | 0.509 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs catch | 0.764 | 0.526 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs count | 0.764 | 0.681 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs fused | 0.764 | 0.832 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs gbdt_rcv | 0.764 | 0.648 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs lgbm | 0.764 | 0.596 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs lstm | 0.764 | 0.653 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs pampos | 0.764 | 0.572 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs rf | 0.764 | 0.592 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs vote | 0.764 | 0.686 | 0 |
+| ng_urban_2_v2 | drift / drift=20 | vs xgb | 0.764 | 0.596 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs art | 0.856 | 0.539 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs catch | 0.856 | 0.638 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs count | 0.856 | 0.778 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs fused | 0.856 | 0.920 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs gbdt_rcv | 0.856 | 0.734 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs lgbm | 0.856 | 0.610 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs lstm | 0.856 | 0.668 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs pampos | 0.856 | 0.618 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs rf | 0.856 | 0.602 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs vote | 0.856 | 0.789 | 0 |
+| ng_urban_2_v2 | drift / drift=50 | vs xgb | 0.856 | 0.603 | 0 |
+| ng_urban_2_v2 | offset / all | vs art | 0.822 | 0.610 | 0 |
+| ng_urban_2_v2 | offset / all | vs catch | 0.822 | 0.598 | 0 |
+| ng_urban_2_v2 | offset / all | vs count | 0.822 | 0.771 | 0 |
+| ng_urban_2_v2 | offset / all | vs fused | 0.822 | 0.820 | 0.00031 |
+| ng_urban_2_v2 | offset / all | vs gbdt_rcv | 0.822 | 0.659 | 0 |
+| ng_urban_2_v2 | offset / all | vs lgbm | 0.822 | 0.491 | 0 |
+| ng_urban_2_v2 | offset / all | vs lstm | 0.822 | 0.503 | 0 |
+| ng_urban_2_v2 | offset / all | vs pampos | 0.822 | 0.508 | 0 |
+| ng_urban_2_v2 | offset / all | vs rf | 0.822 | 0.493 | 0 |
+| ng_urban_2_v2 | offset / all | vs vote | 0.822 | 0.773 | 0 |
+| ng_urban_2_v2 | offset / all | vs xgb | 0.822 | 0.490 | 0 |
 | ng_urban_2_v2 | offset / offset=10 | vs art | 0.656 | 0.505 | 0 |
 | ng_urban_2_v2 | offset / offset=10 | vs catch | 0.656 | 0.503 | 0 |
-| ng_urban_2_v2 | offset / offset=10 | vs count | 0.656 | 0.608 | 0.00019 |
-| ng_urban_2_v2 | offset / offset=10 | vs fused | 0.656 | 0.520 | 0 |
+| ng_urban_2_v2 | offset / offset=10 | vs count | 0.656 | 0.607 | 0.00027 |
+| ng_urban_2_v2 | offset / offset=10 | vs fused | 0.656 | 0.651 | 8.4e-05 |
 | ng_urban_2_v2 | offset / offset=10 | vs gbdt_rcv | 0.656 | 0.523 | 0 |
 | ng_urban_2_v2 | offset / offset=10 | vs lgbm | 0.656 | 0.497 | 0 |
 | ng_urban_2_v2 | offset / offset=10 | vs lstm | 0.656 | 0.505 | 0 |
 | ng_urban_2_v2 | offset / offset=10 | vs pampos | 0.656 | 0.522 | 0 |
-| ng_urban_2_v2 | offset / offset=10 | vs rf | 0.656 | 0.506 | 0 |
-| ng_urban_2_v2 | offset / offset=10 | vs vote | 0.656 | 0.512 | 0 |
+| ng_urban_2_v2 | offset / offset=10 | vs rf | 0.656 | 0.505 | 0 |
+| ng_urban_2_v2 | offset / offset=10 | vs vote | 0.656 | 0.608 | 3.1e-05 |
 | ng_urban_2_v2 | offset / offset=10 | vs xgb | 0.656 | 0.495 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs art | 0.901 | 0.597 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs catch | 0.901 | 0.597 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs count | 0.901 | 0.858 | 2.9e-15 |
-| ng_urban_2_v2 | offset / offset=100 | vs fused | 0.901 | 0.808 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs gbdt_rcv | 0.901 | 0.719 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs lgbm | 0.901 | 0.496 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs lstm | 0.901 | 0.506 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs pampos | 0.901 | 0.509 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs rf | 0.901 | 0.496 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs vote | 0.901 | 0.759 | 0 |
-| ng_urban_2_v2 | offset / offset=100 | vs xgb | 0.901 | 0.495 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs art | 0.775 | 0.511 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs catch | 0.775 | 0.531 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs count | 0.775 | 0.694 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs fused | 0.775 | 0.548 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs gbdt_rcv | 0.775 | 0.533 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs lgbm | 0.775 | 0.468 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs lstm | 0.775 | 0.513 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs pampos | 0.775 | 0.505 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs rf | 0.775 | 0.474 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs vote | 0.775 | 0.551 | 0 |
-| ng_urban_2_v2 | offset / offset=20 | vs xgb | 0.775 | 0.464 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs art | 0.806 | 0.747 | 0.00012 |
-| ng_urban_2_v2 | offset / offset=200 | vs catch | 0.806 | 0.709 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs count | 0.806 | 0.920 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs fused | 0.806 | 0.906 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs gbdt_rcv | 0.806 | 0.818 | 0.59 |
-| ng_urban_2_v2 | offset / offset=200 | vs lgbm | 0.806 | 0.491 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs lstm | 0.806 | 0.536 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs pampos | 0.806 | 0.516 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs rf | 0.806 | 0.495 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs vote | 0.806 | 0.876 | 0 |
-| ng_urban_2_v2 | offset / offset=200 | vs xgb | 0.806 | 0.490 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs art | 0.887 | 0.885 | 0.076 |
-| ng_urban_2_v2 | offset / offset=300 | vs catch | 0.887 | 0.823 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs count | 0.887 | 0.963 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs fused | 0.887 | 0.959 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs gbdt_rcv | 0.887 | 0.898 | 0.0086 |
-| ng_urban_2_v2 | offset / offset=300 | vs lgbm | 0.887 | 0.503 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs lstm | 0.887 | 0.480 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs pampos | 0.887 | 0.493 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs rf | 0.887 | 0.502 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs vote | 0.887 | 0.947 | 0 |
-| ng_urban_2_v2 | offset / offset=300 | vs xgb | 0.887 | 0.498 | 0 |
-| ng_urban_2_v2 | offset / offset=5 | vs art | 0.569 | 0.492 | 0.022 |
-| ng_urban_2_v2 | offset / offset=5 | vs catch | 0.569 | 0.493 | 2.8e-05 |
-| ng_urban_2_v2 | offset / offset=5 | vs count | 0.569 | 0.544 | 0.35 |
-| ng_urban_2_v2 | offset / offset=5 | vs fused | 0.569 | 0.499 | 1.1e-05 |
-| ng_urban_2_v2 | offset / offset=5 | vs gbdt_rcv | 0.569 | 0.493 | 8e-06 |
-| ng_urban_2_v2 | offset / offset=5 | vs lgbm | 0.569 | 0.497 | 3.6e-09 |
-| ng_urban_2_v2 | offset / offset=5 | vs lstm | 0.569 | 0.493 | 2.9e-07 |
-| ng_urban_2_v2 | offset / offset=5 | vs pampos | 0.569 | 0.505 | 1.2e-10 |
-| ng_urban_2_v2 | offset / offset=5 | vs rf | 0.569 | 0.497 | 0 |
-| ng_urban_2_v2 | offset / offset=5 | vs vote | 0.569 | 0.508 | 0 |
-| ng_urban_2_v2 | offset / offset=5 | vs xgb | 0.569 | 0.504 | 0.00013 |
+| ng_urban_2_v2 | offset / offset=100 | vs art | 0.925 | 0.597 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs catch | 0.925 | 0.597 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs count | 0.925 | 0.859 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs fused | 0.925 | 0.933 | 6.4e-11 |
+| ng_urban_2_v2 | offset / offset=100 | vs gbdt_rcv | 0.925 | 0.719 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs lgbm | 0.925 | 0.496 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs lstm | 0.925 | 0.506 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs pampos | 0.925 | 0.509 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs rf | 0.925 | 0.496 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs vote | 0.925 | 0.862 | 0 |
+| ng_urban_2_v2 | offset / offset=100 | vs xgb | 0.925 | 0.495 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs art | 0.777 | 0.511 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs catch | 0.777 | 0.531 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs count | 0.777 | 0.695 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs fused | 0.777 | 0.765 | 0.0026 |
+| ng_urban_2_v2 | offset / offset=20 | vs gbdt_rcv | 0.777 | 0.533 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs lgbm | 0.777 | 0.468 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs lstm | 0.777 | 0.513 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs pampos | 0.777 | 0.505 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs rf | 0.777 | 0.476 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs vote | 0.777 | 0.697 | 0 |
+| ng_urban_2_v2 | offset / offset=20 | vs xgb | 0.777 | 0.464 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs art | 0.956 | 0.747 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs catch | 0.956 | 0.709 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs count | 0.956 | 0.920 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs fused | 0.956 | 0.962 | 3.5e-07 |
+| ng_urban_2_v2 | offset / offset=200 | vs gbdt_rcv | 0.956 | 0.818 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs lgbm | 0.956 | 0.491 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs lstm | 0.956 | 0.536 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs pampos | 0.956 | 0.516 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs rf | 0.956 | 0.495 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs vote | 0.956 | 0.924 | 0 |
+| ng_urban_2_v2 | offset / offset=200 | vs xgb | 0.956 | 0.490 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs art | 0.974 | 0.885 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs catch | 0.974 | 0.823 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs count | 0.974 | 0.963 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs fused | 0.974 | 0.981 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs gbdt_rcv | 0.974 | 0.898 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs lgbm | 0.974 | 0.503 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs lstm | 0.974 | 0.480 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs pampos | 0.974 | 0.493 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs rf | 0.974 | 0.504 | 0 |
+| ng_urban_2_v2 | offset / offset=300 | vs vote | 0.974 | 0.966 | 1.2e-10 |
+| ng_urban_2_v2 | offset / offset=300 | vs xgb | 0.974 | 0.498 | 0 |
+| ng_urban_2_v2 | offset / offset=5 | vs art | 0.569 | 0.492 | 0.014 |
+| ng_urban_2_v2 | offset / offset=5 | vs catch | 0.569 | 0.493 | 1.3e-05 |
+| ng_urban_2_v2 | offset / offset=5 | vs count | 0.569 | 0.543 | 0.44 |
+| ng_urban_2_v2 | offset / offset=5 | vs fused | 0.569 | 0.546 | 0.0023 |
+| ng_urban_2_v2 | offset / offset=5 | vs gbdt_rcv | 0.569 | 0.493 | 3.3e-06 |
+| ng_urban_2_v2 | offset / offset=5 | vs lgbm | 0.569 | 0.497 | 1.3e-09 |
+| ng_urban_2_v2 | offset / offset=5 | vs lstm | 0.569 | 0.493 | 9.1e-08 |
+| ng_urban_2_v2 | offset / offset=5 | vs pampos | 0.569 | 0.505 | 3.5e-11 |
+| ng_urban_2_v2 | offset / offset=5 | vs rf | 0.569 | 0.499 | 0 |
+| ng_urban_2_v2 | offset / offset=5 | vs vote | 0.569 | 0.543 | 0.4 |
+| ng_urban_2_v2 | offset / offset=5 | vs xgb | 0.569 | 0.504 | 6.7e-05 |
 | ng_urban_2_v2 | offset / offset=50 | vs art | 0.885 | 0.512 | 0 |
 | ng_urban_2_v2 | offset / offset=50 | vs catch | 0.885 | 0.508 | 0 |
 | ng_urban_2_v2 | offset / offset=50 | vs count | 0.885 | 0.792 | 0 |
-| ng_urban_2_v2 | offset / offset=50 | vs fused | 0.885 | 0.677 | 0 |
+| ng_urban_2_v2 | offset / offset=50 | vs fused | 0.885 | 0.885 | 0.89 |
 | ng_urban_2_v2 | offset / offset=50 | vs gbdt_rcv | 0.885 | 0.609 | 0 |
 | ng_urban_2_v2 | offset / offset=50 | vs lgbm | 0.885 | 0.484 | 0 |
 | ng_urban_2_v2 | offset / offset=50 | vs lstm | 0.885 | 0.490 | 0 |
 | ng_urban_2_v2 | offset / offset=50 | vs pampos | 0.885 | 0.507 | 0 |
 | ng_urban_2_v2 | offset / offset=50 | vs rf | 0.885 | 0.479 | 0 |
-| ng_urban_2_v2 | offset / offset=50 | vs vote | 0.885 | 0.657 | 0 |
+| ng_urban_2_v2 | offset / offset=50 | vs vote | 0.885 | 0.796 | 0 |
 | ng_urban_2_v2 | offset / offset=50 | vs xgb | 0.885 | 0.483 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=100 | vs art | 0.968 | 0.199 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=100 | vs catch | 0.968 | 0.226 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=100 | vs count | 0.968 | 0.944 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=100 | vs fused | 0.968 | 0.917 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=100 | vs gbdt_rcv | 0.968 | 0.760 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=100 | vs lgbm | 0.968 | 0.491 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=100 | vs vote | 0.968 | 0.885 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=50 | vs art | 0.980 | 0.125 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=50 | vs catch | 0.980 | 0.174 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=50 | vs count | 0.980 | 0.935 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=50 | vs fused | 0.980 | 0.932 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=50 | vs gbdt_rcv | 0.980 | 0.813 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=50 | vs lgbm | 0.980 | 0.479 | 0 |
-| ng_urban_2_v2 | power / power0.5|offset=50 | vs vote | 0.980 | 0.890 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=100 | vs art | 0.894 | 0.354 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=100 | vs catch | 0.894 | 0.352 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=100 | vs count | 0.894 | 0.863 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=100 | vs fused | 0.894 | 0.760 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=100 | vs gbdt_rcv | 0.894 | 0.649 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=100 | vs lgbm | 0.894 | 0.497 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=100 | vs vote | 0.894 | 0.769 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=50 | vs art | 0.955 | 0.233 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=50 | vs catch | 0.955 | 0.251 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=50 | vs count | 0.955 | 0.883 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=50 | vs fused | 0.955 | 0.805 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=50 | vs gbdt_rcv | 0.955 | 0.706 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=50 | vs lgbm | 0.955 | 0.484 | 0 |
-| ng_urban_2_v2 | power / power0.75|offset=50 | vs vote | 0.955 | 0.793 | 0 |
-| ng_urban_2_v2 | replay / all | vs art | 0.838 | 0.576 | 0 |
-| ng_urban_2_v2 | replay / all | vs catch | 0.838 | 0.623 | 0 |
-| ng_urban_2_v2 | replay / all | vs count | 0.838 | 0.799 | 0 |
-| ng_urban_2_v2 | replay / all | vs fused | 0.838 | 0.678 | 0 |
-| ng_urban_2_v2 | replay / all | vs gbdt_rcv | 0.838 | 0.710 | 0 |
-| ng_urban_2_v2 | replay / all | vs lgbm | 0.838 | 0.538 | 0 |
-| ng_urban_2_v2 | replay / all | vs lstm | 0.838 | 0.631 | 0 |
-| ng_urban_2_v2 | replay / all | vs pampos | 0.838 | 0.581 | 0 |
-| ng_urban_2_v2 | replay / all | vs rf | 0.838 | 0.539 | 0 |
-| ng_urban_2_v2 | replay / all | vs vote | 0.838 | 0.661 | 0 |
-| ng_urban_2_v2 | replay / all | vs xgb | 0.838 | 0.539 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs art | 0.834 | 0.659 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs catch | 0.834 | 0.690 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs count | 0.834 | 0.872 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs fused | 0.834 | 0.773 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs gbdt_rcv | 0.834 | 0.789 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs lgbm | 0.834 | 0.551 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs lstm | 0.834 | 0.638 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs pampos | 0.834 | 0.574 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs rf | 0.834 | 0.554 | 0 |
-| ng_urban_2_v2 | replay / replay=10 | vs vote | 0.834 | 0.781 | 3.3e-15 |
-| ng_urban_2_v2 | replay / replay=10 | vs xgb | 0.834 | 0.550 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs art | 0.807 | 0.521 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs catch | 0.807 | 0.574 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs count | 0.807 | 0.726 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs fused | 0.807 | 0.588 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs gbdt_rcv | 0.807 | 0.636 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs lgbm | 0.807 | 0.516 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs lstm | 0.807 | 0.609 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs pampos | 0.807 | 0.572 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs rf | 0.807 | 0.519 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs vote | 0.807 | 0.557 | 0 |
-| ng_urban_2_v2 | replay / replay=2 | vs xgb | 0.807 | 0.518 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs art | 0.875 | 0.558 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs catch | 0.875 | 0.612 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs count | 0.875 | 0.810 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs fused | 0.875 | 0.680 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs gbdt_rcv | 0.875 | 0.708 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs lgbm | 0.875 | 0.538 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs lstm | 0.875 | 0.624 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs pampos | 0.875 | 0.580 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs rf | 0.875 | 0.536 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs vote | 0.875 | 0.669 | 0 |
-| ng_urban_2_v2 | replay / replay=5 | vs xgb | 0.875 | 0.537 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=10 | vs art | 0.516 | 0.538 | 0.03 |
-| ub2_stress_v2 | stress_sigma10 / offset=10 | vs count | 0.516 | 0.501 | 0.012 |
-| ub2_stress_v2 | stress_sigma10 / offset=10 | vs gbdt_rcv | 0.516 | 0.467 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=10 | vs vote | 0.516 | 0.504 | 0.0039 |
-| ub2_stress_v2 | stress_sigma10 / offset=100 | vs art | 0.542 | 0.687 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=100 | vs count | 0.542 | 0.674 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=100 | vs gbdt_rcv | 0.542 | 0.732 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=100 | vs vote | 0.542 | 0.682 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=20 | vs art | 0.494 | 0.526 | 1.9e-12 |
-| ub2_stress_v2 | stress_sigma10 / offset=20 | vs count | 0.494 | 0.511 | 0.049 |
-| ub2_stress_v2 | stress_sigma10 / offset=20 | vs gbdt_rcv | 0.494 | 0.455 | 0.59 |
-| ub2_stress_v2 | stress_sigma10 / offset=20 | vs vote | 0.494 | 0.515 | 6.6e-05 |
-| ub2_stress_v2 | stress_sigma10 / offset=200 | vs art | 0.714 | 0.875 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=200 | vs count | 0.714 | 0.750 | 0.016 |
-| ub2_stress_v2 | stress_sigma10 / offset=200 | vs gbdt_rcv | 0.714 | 0.789 | 1.1e-08 |
-| ub2_stress_v2 | stress_sigma10 / offset=200 | vs vote | 0.714 | 0.739 | 0.67 |
-| ub2_stress_v2 | stress_sigma10 / offset=300 | vs art | 0.919 | 0.970 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=300 | vs count | 0.919 | 0.754 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=300 | vs gbdt_rcv | 0.919 | 0.840 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=300 | vs vote | 0.919 | 0.759 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=5 | vs art | 0.496 | 0.484 | 0.093 |
-| ub2_stress_v2 | stress_sigma10 / offset=5 | vs count | 0.496 | 0.509 | 0.25 |
-| ub2_stress_v2 | stress_sigma10 / offset=5 | vs gbdt_rcv | 0.496 | 0.472 | 0.76 |
-| ub2_stress_v2 | stress_sigma10 / offset=5 | vs vote | 0.496 | 0.510 | 0.036 |
-| ub2_stress_v2 | stress_sigma10 / offset=50 | vs art | 0.492 | 0.561 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=50 | vs count | 0.492 | 0.574 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=50 | vs gbdt_rcv | 0.492 | 0.650 | 0 |
-| ub2_stress_v2 | stress_sigma10 / offset=50 | vs vote | 0.492 | 0.579 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=10 | vs art | 0.503 | 0.510 | 0.067 |
-| ub2_stress_v2 | stress_sigma2 / offset=10 | vs count | 0.503 | 0.504 | 0.15 |
-| ub2_stress_v2 | stress_sigma2 / offset=10 | vs gbdt_rcv | 0.503 | 0.500 | 0.0052 |
-| ub2_stress_v2 | stress_sigma2 / offset=10 | vs vote | 0.503 | 0.499 | 0.39 |
-| ub2_stress_v2 | stress_sigma2 / offset=100 | vs art | 0.865 | 0.600 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=100 | vs count | 0.865 | 0.814 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=100 | vs gbdt_rcv | 0.865 | 0.741 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=100 | vs vote | 0.865 | 0.819 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=20 | vs art | 0.567 | 0.513 | 3.4e-07 |
-| ub2_stress_v2 | stress_sigma2 / offset=20 | vs count | 0.567 | 0.544 | 7.7e-05 |
-| ub2_stress_v2 | stress_sigma2 / offset=20 | vs gbdt_rcv | 0.567 | 0.471 | 0.22 |
-| ub2_stress_v2 | stress_sigma2 / offset=20 | vs vote | 0.567 | 0.549 | 0.046 |
-| ub2_stress_v2 | stress_sigma2 / offset=200 | vs art | 0.895 | 0.834 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=200 | vs count | 0.895 | 0.913 | 8.9e-16 |
-| ub2_stress_v2 | stress_sigma2 / offset=200 | vs gbdt_rcv | 0.895 | 0.832 | 1.5e-13 |
-| ub2_stress_v2 | stress_sigma2 / offset=200 | vs vote | 0.895 | 0.912 | 4.6e-13 |
-| ub2_stress_v2 | stress_sigma2 / offset=300 | vs art | 1.000 | 0.989 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=300 | vs count | 1.000 | 0.964 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=300 | vs gbdt_rcv | 1.000 | 0.969 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=300 | vs vote | 1.000 | 0.966 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=5 | vs art | 0.524 | 0.494 | 8.4e-06 |
-| ub2_stress_v2 | stress_sigma2 / offset=5 | vs count | 0.524 | 0.498 | 1.2e-09 |
-| ub2_stress_v2 | stress_sigma2 / offset=5 | vs gbdt_rcv | 0.524 | 0.482 | 0.14 |
-| ub2_stress_v2 | stress_sigma2 / offset=5 | vs vote | 0.524 | 0.498 | 2.4e-10 |
-| ub2_stress_v2 | stress_sigma2 / offset=50 | vs art | 0.701 | 0.519 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=50 | vs count | 0.701 | 0.624 | 0 |
-| ub2_stress_v2 | stress_sigma2 / offset=50 | vs gbdt_rcv | 0.701 | 0.658 | 0.87 |
-| ub2_stress_v2 | stress_sigma2 / offset=50 | vs vote | 0.701 | 0.632 | 0 |
-| ub2_stress_v2 | stress_sigma6 / offset=10 | vs art | 0.515 | 0.531 | 0.93 |
-| ub2_stress_v2 | stress_sigma6 / offset=10 | vs count | 0.515 | 0.498 | 0.83 |
-| ub2_stress_v2 | stress_sigma6 / offset=10 | vs gbdt_rcv | 0.515 | 0.499 | 0.3 |
-| ub2_stress_v2 | stress_sigma6 / offset=10 | vs vote | 0.515 | 0.492 | 0.042 |
-| ub2_stress_v2 | stress_sigma6 / offset=100 | vs art | 0.657 | 0.711 | 3e-08 |
-| ub2_stress_v2 | stress_sigma6 / offset=100 | vs count | 0.657 | 0.643 | 0.66 |
-| ub2_stress_v2 | stress_sigma6 / offset=100 | vs gbdt_rcv | 0.657 | 0.717 | 7.2e-11 |
-| ub2_stress_v2 | stress_sigma6 / offset=100 | vs vote | 0.657 | 0.618 | 0.0006 |
-| ub2_stress_v2 | stress_sigma6 / offset=20 | vs art | 0.523 | 0.540 | 0.081 |
-| ub2_stress_v2 | stress_sigma6 / offset=20 | vs count | 0.523 | 0.508 | 0.016 |
-| ub2_stress_v2 | stress_sigma6 / offset=20 | vs gbdt_rcv | 0.523 | 0.466 | 0.043 |
-| ub2_stress_v2 | stress_sigma6 / offset=20 | vs vote | 0.523 | 0.520 | 0.2 |
-| ub2_stress_v2 | stress_sigma6 / offset=200 | vs art | 0.790 | 0.905 | 0 |
-| ub2_stress_v2 | stress_sigma6 / offset=200 | vs count | 0.790 | 0.771 | 0.0043 |
-| ub2_stress_v2 | stress_sigma6 / offset=200 | vs gbdt_rcv | 0.790 | 0.782 | 0.72 |
-| ub2_stress_v2 | stress_sigma6 / offset=200 | vs vote | 0.790 | 0.750 | 3.1e-07 |
-| ub2_stress_v2 | stress_sigma6 / offset=300 | vs art | 0.976 | 0.982 | 0.00057 |
-| ub2_stress_v2 | stress_sigma6 / offset=300 | vs count | 0.976 | 0.792 | 0 |
-| ub2_stress_v2 | stress_sigma6 / offset=300 | vs gbdt_rcv | 0.976 | 0.865 | 0 |
-| ub2_stress_v2 | stress_sigma6 / offset=300 | vs vote | 0.976 | 0.791 | 0 |
-| ub2_stress_v2 | stress_sigma6 / offset=5 | vs art | 0.492 | 0.490 | 0.29 |
-| ub2_stress_v2 | stress_sigma6 / offset=5 | vs count | 0.492 | 0.494 | 0.91 |
-| ub2_stress_v2 | stress_sigma6 / offset=5 | vs gbdt_rcv | 0.492 | 0.490 | 0.56 |
-| ub2_stress_v2 | stress_sigma6 / offset=5 | vs vote | 0.492 | 0.481 | 0.77 |
-| ub2_stress_v2 | stress_sigma6 / offset=50 | vs art | 0.556 | 0.577 | 0.042 |
-| ub2_stress_v2 | stress_sigma6 / offset=50 | vs count | 0.556 | 0.548 | 0.0042 |
-| ub2_stress_v2 | stress_sigma6 / offset=50 | vs gbdt_rcv | 0.556 | 0.651 | 0 |
-| ub2_stress_v2 | stress_sigma6 / offset=50 | vs vote | 0.556 | 0.532 | 2.8e-06 |
+| ng_urban_2_v2 | power / power0.5|offset=100 | vs art | 0.980 | 0.199 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=100 | vs catch | 0.980 | 0.226 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=100 | vs count | 0.980 | 0.943 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=100 | vs fused | 0.980 | 0.986 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=100 | vs gbdt_rcv | 0.980 | 0.760 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=100 | vs lgbm | 0.980 | 0.491 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=100 | vs vote | 0.980 | 0.947 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=50 | vs art | 0.979 | 0.125 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=50 | vs catch | 0.979 | 0.174 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=50 | vs count | 0.979 | 0.935 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=50 | vs fused | 0.979 | 0.987 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=50 | vs gbdt_rcv | 0.979 | 0.813 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=50 | vs lgbm | 0.979 | 0.479 | 0 |
+| ng_urban_2_v2 | power / power0.5|offset=50 | vs vote | 0.979 | 0.939 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=100 | vs art | 0.919 | 0.354 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=100 | vs catch | 0.919 | 0.352 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=100 | vs count | 0.919 | 0.862 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=100 | vs fused | 0.919 | 0.930 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=100 | vs gbdt_rcv | 0.919 | 0.649 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=100 | vs lgbm | 0.919 | 0.497 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=100 | vs vote | 0.919 | 0.865 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=50 | vs art | 0.956 | 0.233 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=50 | vs catch | 0.956 | 0.251 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=50 | vs count | 0.956 | 0.883 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=50 | vs fused | 0.956 | 0.967 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=50 | vs gbdt_rcv | 0.956 | 0.706 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=50 | vs lgbm | 0.956 | 0.484 | 0 |
+| ng_urban_2_v2 | power / power0.75|offset=50 | vs vote | 0.956 | 0.887 | 0 |
+| ng_urban_2_v2 | replay / all | vs art | 0.872 | 0.576 | 0 |
+| ng_urban_2_v2 | replay / all | vs catch | 0.872 | 0.623 | 0 |
+| ng_urban_2_v2 | replay / all | vs count | 0.872 | 0.800 | 0 |
+| ng_urban_2_v2 | replay / all | vs fused | 0.872 | 0.900 | 0 |
+| ng_urban_2_v2 | replay / all | vs gbdt_rcv | 0.872 | 0.710 | 0 |
+| ng_urban_2_v2 | replay / all | vs lgbm | 0.872 | 0.538 | 0 |
+| ng_urban_2_v2 | replay / all | vs lstm | 0.872 | 0.635 | 0 |
+| ng_urban_2_v2 | replay / all | vs pampos | 0.872 | 0.581 | 0 |
+| ng_urban_2_v2 | replay / all | vs rf | 0.872 | 0.539 | 0 |
+| ng_urban_2_v2 | replay / all | vs vote | 0.872 | 0.810 | 0 |
+| ng_urban_2_v2 | replay / all | vs xgb | 0.872 | 0.539 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs art | 0.930 | 0.659 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs catch | 0.930 | 0.690 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs count | 0.930 | 0.872 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs fused | 0.930 | 0.949 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs gbdt_rcv | 0.930 | 0.789 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs lgbm | 0.930 | 0.551 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs lstm | 0.930 | 0.638 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs pampos | 0.930 | 0.574 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs rf | 0.930 | 0.554 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs vote | 0.930 | 0.881 | 0 |
+| ng_urban_2_v2 | replay / replay=10 | vs xgb | 0.930 | 0.550 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs art | 0.809 | 0.521 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs catch | 0.809 | 0.574 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs count | 0.809 | 0.727 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs fused | 0.809 | 0.841 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs gbdt_rcv | 0.809 | 0.636 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs lgbm | 0.809 | 0.516 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs lstm | 0.809 | 0.615 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs pampos | 0.809 | 0.572 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs rf | 0.809 | 0.520 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs vote | 0.809 | 0.737 | 0 |
+| ng_urban_2_v2 | replay / replay=2 | vs xgb | 0.809 | 0.518 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs art | 0.886 | 0.558 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs catch | 0.886 | 0.612 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs count | 0.886 | 0.809 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs fused | 0.886 | 0.916 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs gbdt_rcv | 0.886 | 0.708 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs lgbm | 0.886 | 0.538 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs lstm | 0.886 | 0.631 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs pampos | 0.886 | 0.580 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs rf | 0.886 | 0.535 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs vote | 0.886 | 0.822 | 0 |
+| ng_urban_2_v2 | replay / replay=5 | vs xgb | 0.886 | 0.537 | 0 |
+| ub2_stress_v2 | stress_sigma10 / offset=10 | vs art | 0.518 | 0.530 | 8.4e-06 |
+| ub2_stress_v2 | stress_sigma10 / offset=10 | vs count | 0.518 | 0.493 | 0.49 |
+| ub2_stress_v2 | stress_sigma10 / offset=10 | vs gbdt_rcv | 0.518 | 0.517 | 1.3e-07 |
+| ub2_stress_v2 | stress_sigma10 / offset=10 | vs vote | 0.518 | 0.492 | 0.027 |
+| ub2_stress_v2 | stress_sigma10 / offset=100 | vs art | 0.624 | 0.576 | 3.2e-13 |
+| ub2_stress_v2 | stress_sigma10 / offset=100 | vs count | 0.624 | 0.664 | 1.8e-13 |
+| ub2_stress_v2 | stress_sigma10 / offset=100 | vs gbdt_rcv | 0.624 | 0.599 | 0.0099 |
+| ub2_stress_v2 | stress_sigma10 / offset=100 | vs vote | 0.624 | 0.667 | 0 |
+| ub2_stress_v2 | stress_sigma10 / offset=20 | vs art | 0.502 | 0.503 | 0.34 |
+| ub2_stress_v2 | stress_sigma10 / offset=20 | vs count | 0.502 | 0.512 | 0.036 |
+| ub2_stress_v2 | stress_sigma10 / offset=20 | vs gbdt_rcv | 0.502 | 0.510 | 0.025 |
+| ub2_stress_v2 | stress_sigma10 / offset=20 | vs vote | 0.502 | 0.518 | 0.78 |
+| ub2_stress_v2 | stress_sigma10 / offset=200 | vs art | 0.764 | 0.707 | 0 |
+| ub2_stress_v2 | stress_sigma10 / offset=200 | vs count | 0.764 | 0.746 | 0.26 |
+| ub2_stress_v2 | stress_sigma10 / offset=200 | vs gbdt_rcv | 0.764 | 0.656 | 0 |
+| ub2_stress_v2 | stress_sigma10 / offset=200 | vs vote | 0.764 | 0.734 | 2.4e-10 |
+| ub2_stress_v2 | stress_sigma10 / offset=300 | vs art | 0.883 | 0.840 | 0 |
+| ub2_stress_v2 | stress_sigma10 / offset=300 | vs count | 0.883 | 0.750 | 0 |
+| ub2_stress_v2 | stress_sigma10 / offset=300 | vs gbdt_rcv | 0.883 | 0.722 | 0 |
+| ub2_stress_v2 | stress_sigma10 / offset=300 | vs vote | 0.883 | 0.752 | 0 |
+| ub2_stress_v2 | stress_sigma10 / offset=5 | vs art | 0.497 | 0.476 | 0.44 |
+| ub2_stress_v2 | stress_sigma10 / offset=5 | vs count | 0.497 | 0.498 | 0.61 |
+| ub2_stress_v2 | stress_sigma10 / offset=5 | vs gbdt_rcv | 0.497 | 0.486 | 0.23 |
+| ub2_stress_v2 | stress_sigma10 / offset=5 | vs vote | 0.497 | 0.496 | 0.16 |
+| ub2_stress_v2 | stress_sigma10 / offset=50 | vs art | 0.527 | 0.508 | 0.23 |
+| ub2_stress_v2 | stress_sigma10 / offset=50 | vs count | 0.527 | 0.565 | 2.8e-13 |
+| ub2_stress_v2 | stress_sigma10 / offset=50 | vs gbdt_rcv | 0.527 | 0.532 | 0.68 |
+| ub2_stress_v2 | stress_sigma10 / offset=50 | vs vote | 0.527 | 0.572 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=10 | vs art | 0.495 | 0.506 | 0.45 |
+| ub2_stress_v2 | stress_sigma2 / offset=10 | vs count | 0.495 | 0.500 | 0.00051 |
+| ub2_stress_v2 | stress_sigma2 / offset=10 | vs gbdt_rcv | 0.495 | 0.513 | 0.00011 |
+| ub2_stress_v2 | stress_sigma2 / offset=10 | vs vote | 0.495 | 0.499 | 0.015 |
+| ub2_stress_v2 | stress_sigma2 / offset=100 | vs art | 0.864 | 0.574 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=100 | vs count | 0.864 | 0.815 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=100 | vs gbdt_rcv | 0.864 | 0.635 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=100 | vs vote | 0.864 | 0.813 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=20 | vs art | 0.552 | 0.507 | 0.00044 |
+| ub2_stress_v2 | stress_sigma2 / offset=20 | vs count | 0.552 | 0.536 | 0.25 |
+| ub2_stress_v2 | stress_sigma2 / offset=20 | vs gbdt_rcv | 0.552 | 0.506 | 5.9e-09 |
+| ub2_stress_v2 | stress_sigma2 / offset=20 | vs vote | 0.552 | 0.535 | 1.4e-05 |
+| ub2_stress_v2 | stress_sigma2 / offset=200 | vs art | 0.925 | 0.753 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=200 | vs count | 0.925 | 0.912 | 5.3e-07 |
+| ub2_stress_v2 | stress_sigma2 / offset=200 | vs gbdt_rcv | 0.925 | 0.771 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=200 | vs vote | 0.925 | 0.910 | 3e-14 |
+| ub2_stress_v2 | stress_sigma2 / offset=300 | vs art | 0.978 | 0.861 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=300 | vs count | 0.978 | 0.962 | 2.4e-15 |
+| ub2_stress_v2 | stress_sigma2 / offset=300 | vs gbdt_rcv | 0.978 | 0.889 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=300 | vs vote | 0.978 | 0.964 | 7.8e-10 |
+| ub2_stress_v2 | stress_sigma2 / offset=5 | vs art | 0.502 | 0.491 | 0.41 |
+| ub2_stress_v2 | stress_sigma2 / offset=5 | vs count | 0.502 | 0.492 | 0.055 |
+| ub2_stress_v2 | stress_sigma2 / offset=5 | vs gbdt_rcv | 0.502 | 0.487 | 0.94 |
+| ub2_stress_v2 | stress_sigma2 / offset=5 | vs vote | 0.502 | 0.490 | 0.56 |
+| ub2_stress_v2 | stress_sigma2 / offset=50 | vs art | 0.693 | 0.508 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=50 | vs count | 0.693 | 0.621 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=50 | vs gbdt_rcv | 0.693 | 0.543 | 0 |
+| ub2_stress_v2 | stress_sigma2 / offset=50 | vs vote | 0.693 | 0.623 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=10 | vs art | 0.510 | 0.520 | 0.018 |
+| ub2_stress_v2 | stress_sigma6 / offset=10 | vs count | 0.510 | 0.501 | 0.0077 |
+| ub2_stress_v2 | stress_sigma6 / offset=10 | vs gbdt_rcv | 0.510 | 0.519 | 0.079 |
+| ub2_stress_v2 | stress_sigma6 / offset=10 | vs vote | 0.510 | 0.501 | 0.0017 |
+| ub2_stress_v2 | stress_sigma6 / offset=100 | vs art | 0.705 | 0.575 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=100 | vs count | 0.705 | 0.605 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=100 | vs gbdt_rcv | 0.705 | 0.588 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=100 | vs vote | 0.705 | 0.604 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=20 | vs art | 0.517 | 0.511 | 0.55 |
+| ub2_stress_v2 | stress_sigma6 / offset=20 | vs count | 0.517 | 0.490 | 0.00019 |
+| ub2_stress_v2 | stress_sigma6 / offset=20 | vs gbdt_rcv | 0.517 | 0.507 | 0.56 |
+| ub2_stress_v2 | stress_sigma6 / offset=20 | vs vote | 0.517 | 0.490 | 0.0012 |
+| ub2_stress_v2 | stress_sigma6 / offset=200 | vs art | 0.849 | 0.712 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=200 | vs count | 0.849 | 0.722 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=200 | vs gbdt_rcv | 0.849 | 0.659 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=200 | vs vote | 0.849 | 0.721 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=300 | vs art | 0.944 | 0.834 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=300 | vs count | 0.944 | 0.755 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=300 | vs gbdt_rcv | 0.944 | 0.760 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=300 | vs vote | 0.944 | 0.755 | 0 |
+| ub2_stress_v2 | stress_sigma6 / offset=5 | vs art | 0.502 | 0.480 | 0.3 |
+| ub2_stress_v2 | stress_sigma6 / offset=5 | vs count | 0.502 | 0.491 | 0.36 |
+| ub2_stress_v2 | stress_sigma6 / offset=5 | vs gbdt_rcv | 0.502 | 0.486 | 0.088 |
+| ub2_stress_v2 | stress_sigma6 / offset=5 | vs vote | 0.502 | 0.491 | 0.63 |
+| ub2_stress_v2 | stress_sigma6 / offset=50 | vs art | 0.543 | 0.511 | 0.058 |
+| ub2_stress_v2 | stress_sigma6 / offset=50 | vs count | 0.543 | 0.516 | 0.019 |
+| ub2_stress_v2 | stress_sigma6 / offset=50 | vs gbdt_rcv | 0.543 | 0.526 | 0.92 |
+| ub2_stress_v2 | stress_sigma6 / offset=50 | vs vote | 0.543 | 0.517 | 0.13 |

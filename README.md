@@ -6,15 +6,21 @@ This repository holds the code, the pre-registration and the result tables for R
 
 | Path | What it is |
 |---|---|
-| `PREREG.md` | The pre-registration (frozen 2026-12-20), with dated amendments A1–A13 and the recorded outcomes |
+| `PREREG.md` | The pre-registration (frozen 2026-12-20), with dated amendments A1–A21, Erratum E1, and the recorded outcomes |
 | `src/rxw_core.py` | Data loading, witness indexing, isotonic reception curve p(d), the RxWitness likelihood and count-rule scores, and the features |
 | `src/rxw_exp.py` | Baselines, split and tuning protocol, thresholding at 1% validation FPR, bootstrap CIs, DeLong tests |
 | `src/run_ng_data.py`, `src/run_ext_data.py` | Drivers for VeReMi NextGen and VeReMi Extension |
 | `src/adaptive.py`, `stress.py`, `stress_corr.py`, `recal.py`, `recal_robust.py`, `replay_diag.py`, `ext_defs.py`, `recal_ext.py`, `recal_a10.py`, `dense_adv.py`, `robust_a12.py`, `density_a13.py` | Add-on drivers, one per experiment (see the table below) |
 | `src/analyze.py`, `src/analyze_a9.py`, `src/analyze_a11.py`, `src/analyze_a12.py`, `src/analyze_a13.py`, `src/fig_pub.py` | Aggregation into summary tables, and figures |
+| `src/a14_core.py`, `a14_ng.py`, `a14_ext.py`, `score_a14.py` | A14 context reception model and A15 p-value fusion |
+| `src/a17_privacy.py`, `a18_core.py`, `a18_ext.py`, `score_a17_a18.py` | A17 heard-list linkability, A18 location-aware reception map (Extension) |
+| `src/mc_t2p_2d.py`, `src/mc_ranging.py` | A16 2-D unknown-power bound and A19 ranging checks (synthetic, GPU) |
+| `src/a20_vm_prep.sh`, `a20_vm_fix.sh`, `a20_hz_kernel.py`, `a20_adapter.py`, `a20_reduce.py`, `a20_score.py` | A20: the public link-neighborhood Transformer pipeline of Hassanzadeh et al., run unchanged apart from the receiver-path fix and a probability adapter |
+| `src/a21_vehigan.py`, `a21_build_multi.py`, `a21_combine.py` | A21: VehiGAN (WGAN-GP sender-stream ensemble) with its data loader ported to NextGen, and the ensemble scorer |
+| `src/summarize_a8_a10.py`, `src/build_pool_kernel.sh` | A8/A10 summaries; builds a self-contained Kaggle kernel from `rxw_core.py`, `rxw_exp.py` and the named drivers |
 | `src/run_1billion_campaign.c` | Monte Carlo checks of the bounds T2$'$, T3, Remark 1 and a shared-erasure model ($10^9$ synthetic Poisson trials; Supplementary Section S-IX) |
 | `src/fetch.py` | Downloads the dataset archives from Zenodo and checks each against Zenodo's MD5 |
-| `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A13 summaries) |
+| `results/summary/` | Aggregated tables (means over seeds, CIs, DeLong/Holm, A3–A13 summaries), plus `a14_scores.txt`, `a17_a18_scores.txt`, `a16_mc_t2p_2d.json`, `a19_mc_ranging.json`, `a20_scores.csv` and `a21_scores.csv` |
 | `results/montecarlo/` | Output of `run_1billion_campaign.c`: our run (`h200_*`, 16-core Xeon, gcc 13.3) and an independent run on another machine (`gemini_sandbox_*`) |
 | `results/runs/<run>/` | Per-seed raw outputs of every run (`*_main.csv`, `*_a3_main.csv`, colluder/loss CSVs, `*_data.json`, `*_overhead.json`) |
 | `cupcarbon/` | The CupCarbon 8.3 illustration (Supplementary Section S-III): SenScript sources (`scripts/`), the headless driver and generators (`tools/`), the generated projects (`sim/`), logs and `detection_sweep.csv` (`results/`) and the figures (`snapshots/`). See `cupcarbon/README.md` and `cupcarbon/SIM_REPORT.md` |
@@ -22,6 +28,10 @@ This repository holds the code, the pre-registration and the result tables for R
 | `SHA256SUMS` | Checksums of every file in this repository |
 
 The per-message bound dumps (`*_bound_raw.csv`, about 250 MB) and the ROC point files are not included. The drivers regenerate them.
+
+## Erratum E1 (2026-12-22)
+
+VeReMi NextGen stores its Test-split receiver files under Windows paths (`\`), while Train and Validation use `/`. On Linux, `parse_ng` took the receiver id with `os.path.basename`, which does not split on `\`, so in the Test split a sender could appear as a non-receiving witness of its own messages. `src/rxw_core.py` now normalises `\` to `/` first. highway\_2 (which uses `/`) and VeReMi Extension were unaffected. Every NextGen urban\_2 and 7 AM result was rerun with the same seeds and settings, and the files in `results/` are the corrected ones; the pre-fix versions remain in the git history. See `PREREG.md` (Erratum E1 and its rerun outcome) and Supplementary Section S-XIII of the paper.
 
 ## Data
 

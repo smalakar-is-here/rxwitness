@@ -2,7 +2,7 @@
  "scenario": "highway_7",
  "n_receptions": 4948890,
  "n_transmissions": 86774,
- "n_witness_rows": 8908019,
+ "n_witness_rows": 8864628,
  "n_senders": 1167,
  "Wmax": 478.1057688927285,
  "radius": 798.1057688927285,
